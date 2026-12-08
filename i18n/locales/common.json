@@ -1,0 +1,144 @@
+{
+  "Bỏ qua đến nội dung": ["Skip to content", "跳到正文", "본문 바로가기", "本文へスキップ"],
+  "Trang chủ": ["Home", "首页", "홈", "ホーム"],
+  "Giới thiệu": ["About", "关于我们", "회사 소개", "会社紹介"],
+  "Sản phẩm": ["Products", "产品中心", "제품", "製品"],
+  "Gừng tươi": ["Fresh Ginger", "鲜生姜", "생강", "生姜"],
+  "Tỏi": ["Garlic", "大蒜", "마늘", "ニンニク"],
+  "Quế": ["Cinnamon", "肉桂", "계피", "シナモン"],
+  "Hoa hồi": ["Star Anise", "八角", "팔각", "八角"],
+  "Ớt": ["Chili", "辣椒", "고추", "唐辛子"],
+  "Nghệ": ["Turmeric", "姜黄", "강황", "ターメリック"],
+  "Dịch vụ": ["Services", "服务", "서비스", "サービス"],
+  "Tìm kiếm nguồn cung ứng": ["Product Sourcing", "货源开发", "공급처 발굴", "調達先の開拓"],
+  "Gia công và đóng gói": ["Processing & Packaging", "加工与包装", "가공 및 포장", "加工・包装"],
+  "Giám sát và quản lý chất lượng": ["Quality Supervision & Control", "质量监督与管理", "품질 감독 및 관리", "品質監督・管理"],
+  "Hỗ trợ xuất khẩu và logistics": ["Export & Logistics Support", "出口与物流支持", "수출 및 물류 지원", "輸出・物流サポート"],
+  "Thị trường xuất khẩu": ["Export Markets", "出口市场", "수출 시장", "輸出市場"],
+  "Tin tức": ["News", "新闻资讯", "뉴스", "ニュース"],
+  "Liên hệ": ["Contact", "联系我们", "문의하기", "お問い合わせ"],
+  "Nhận báo giá": ["Get a Quote", "获取报价", "견적 요청", "お見積り"],
+  "Nhận báo giá & Catalogue": ["Get Quote & Catalogue", "获取报价与产品目录", "견적 및 카탈로그 요청", "お見積り・カタログ請求"],
+
+  "VIETSPICES – Trang chủ": ["VIETSPICES – Home", "VIETSPICES – 首页", "VIETSPICES – 홈", "VIETSPICES – ホーム"],
+  "Logo VIETSPICES": ["VIETSPICES logo", "VIETSPICES 标志", "VIETSPICES 로고", "VIETSPICES ロゴ"],
+  "Điều hướng chính": ["Main navigation", "主导航", "주 메뉴", "メインナビゲーション"],
+  "Chọn ngôn ngữ": ["Select language", "选择语言", "언어 선택", "言語を選択"],
+  "Danh sách ngôn ngữ": ["Language list", "语言列表", "언어 목록", "言語一覧"],
+  "Mở menu": ["Open menu", "打开菜单", "메뉴 열기", "メニューを開く"],
+  "Menu di động": ["Mobile menu", "移动端菜单", "모바일 메뉴", "モバイルメニュー"],
+  "Điều hướng phân cấp": ["Breadcrumb", "面包屑导航", "현재 위치", "パンくずリスト"],
+
+  "Gamma FTA Việt Nam": ["Gamma FTA Vietnam", "Gamma FTA Vietnam", "Gamma FTA Vietnam", "Gamma FTA Vietnam"],
+  "Đối tác cung ứng nông sản và gia vị Việt Nam cho thị trường quốc tế. Kết nối nguồn hàng, gia công, đóng gói, quản lý chất lượng và hỗ trợ xuất khẩu.": [
+    "Your supply partner for Vietnamese agricultural products and spices in international markets: sourcing, processing, packaging, quality control and export support.",
+    "面向国际市场的越南农产品与香料供应伙伴：货源对接、加工、包装、质量管理与出口支持。",
+    "해외 시장을 위한 베트남 농산물·향신료 공급 파트너. 공급처 연결, 가공, 포장, 품질 관리, 수출 지원을 제공합니다.",
+    "国際市場向けのベトナム産農産物・スパイス供給パートナー。調達、加工、包装、品質管理、輸出サポートを行います。"
+  ],
+  "Liên kết nhanh": ["Quick Links", "快速链接", "바로가기", "クイックリンク"],
+  "Thông tin liên hệ": ["Contact Information", "联系方式", "연락처", "連絡先"],
+  "CÔNG TY CỔ PHẦN GAMMA FTA VIETNAM": ["GAMMA FTA VIETNAM JOINT STOCK COMPANY", "GAMMA FTA VIETNAM 股份公司", "GAMMA FTA VIETNAM 주식회사", "GAMMA FTA VIETNAM 株式会社"],
+  "Hotline: 0917 176 828": ["Hotline: 0917 176 828", "热线：0917 176 828", "핫라인: 0917 176 828", "ホットライン：0917 176 828"],
+  "Copyright © 2026 VIETSPICES. Bảo lưu mọi quyền.": ["Copyright © 2026 VIETSPICES. All rights reserved.", "Copyright © 2026 VIETSPICES. 版权所有。", "Copyright © 2026 VIETSPICES. All rights reserved.", "Copyright © 2026 VIETSPICES. 無断転載を禁じます。"],
+  "Hotline 0917 176 828": ["Hotline 0917 176 828", "热线 0917 176 828", "핫라인 0917 176 828", "ホットライン 0917 176 828"],
+  "Gọi hotline 0917 176 828": ["Call hotline 0917 176 828", "拨打热线 0917 176 828", "핫라인 0917 176 828 전화하기", "ホットライン 0917 176 828 に電話する"],
+  "Nhắn WhatsApp +84 971 337 387": ["Message us on WhatsApp +84 971 337 387", "通过 WhatsApp 联系 +84 971 337 387", "WhatsApp +84 971 337 387 메시지 보내기", "WhatsApp +84 971 337 387 にメッセージを送る"],
+  "Liên hệ Zalo": ["Contact via Zalo", "通过 Zalo 联系", "Zalo로 문의", "Zaloで問い合わせる"],
+  "Hotline": ["Hotline", "热线电话", "핫라인", "ホットライン"],
+  "Email": ["Email", "电子邮箱", "이메일", "メール"],
+
+  "Gửi yêu cầu": ["Send Inquiry", "提交询价", "문의 보내기", "お問い合わせを送信"],
+  "Yêu cầu báo giá": ["Request a Quote", "询价", "견적 문의", "お見積り依頼"],
+  "Gửi yêu cầu báo giá": ["Request a Quotation", "提交询价需求", "견적 요청하기", "お見積りを依頼する"],
+  "Hãy cho chúng tôi biết nhu cầu của bạn. Đội ngũ VIETSPICES sẽ tiếp nhận và trao đổi về giải pháp cung ứng phù hợp.": [
+    "Tell us what you need. The VIETSPICES team will review your request and discuss a suitable supply solution.",
+    "请告诉我们您的需求。VIETSPICES 团队将接收需求，并与您沟通合适的供应方案。",
+    "필요하신 내용을 알려 주세요. VIETSPICES 팀이 접수한 뒤 적합한 공급 방안을 상담해 드립니다.",
+    "ご要望をお聞かせください。VIETSPICESチームが内容を確認し、最適な供給方法をご相談いたします。"
+  ],
+  "Kênh Zalo đang được cập nhật. Trong thời gian này, vui lòng liên hệ hotline hoặc WhatsApp để được hỗ trợ nhanh nhất.": [
+    "Our Zalo channel is being updated. In the meantime, please reach us by hotline or WhatsApp for the fastest support.",
+    "Zalo 渠道正在更新中。在此期间，请通过热线或 WhatsApp 联系我们，以便尽快获得支持。",
+    "Zalo 채널은 업데이트 중입니다. 그동안 핫라인이나 WhatsApp으로 연락해 주시면 가장 빠르게 도와드리겠습니다.",
+    "Zaloチャンネルは現在準備中です。お急ぎの場合はホットラインまたはWhatsAppでご連絡ください。"
+  ],
+  "Họ và tên *": ["Full name *", "姓名 *", "이름 *", "お名前 *"],
+  "Tên công ty": ["Company name", "公司名称", "회사명", "会社名"],
+  "Quốc gia": ["Country", "国家/地区", "국가", "国名"],
+  "Email *": ["Email *", "电子邮箱 *", "이메일 *", "メールアドレス *"],
+  "Số điện thoại / WhatsApp": ["Phone / WhatsApp", "电话 / WhatsApp", "전화번호 / WhatsApp", "電話番号 / WhatsApp"],
+  "Sản phẩm quan tâm *": ["Product of interest *", "意向产品 *", "관심 제품 *", "ご希望の製品 *"],
+  "Chọn sản phẩm": ["Select a product", "请选择产品", "제품 선택", "製品を選択"],
+  "Sản phẩm khác": ["Other products", "其他产品", "기타 제품", "その他の製品"],
+  "Số lượng dự kiến": ["Estimated quantity", "预计数量", "예상 수량", "予定数量"],
+  "Quy cách đóng gói": ["Packaging specification", "包装规格", "포장 규격", "包装仕様"],
+  "Nội dung yêu cầu *": ["Your requirements *", "需求内容 *", "문의 내용 *", "お問い合わせ内容 *"],
+  "Thông tin của bạn được sử dụng để trao đổi về yêu cầu cung ứng. Vui lòng liên hệ hotline nếu cần hỗ trợ ngay.": [
+    "Your information is used to discuss your supply request. Please call our hotline if you need immediate assistance.",
+    "您的信息仅用于沟通供货需求。如需即时帮助，请拨打热线。",
+    "입력하신 정보는 공급 요청 상담에 사용됩니다. 즉시 도움이 필요하시면 핫라인으로 연락해 주세요.",
+    "ご入力の情報は、供給に関するご相談に利用します。お急ぎの場合はホットラインまでご連絡ください。"
+  ],
+  "Nguyễn Văn A": ["John Smith", "张伟", "홍길동", "山田 太郎"],
+  "Tên doanh nghiệp": ["Your company", "您的企业名称", "기업명", "貴社名"],
+  "Ví dụ: Hàn Quốc": ["e.g. South Korea", "例如：韩国", "예: 대한민국", "例：韓国"],
+  "email@congty.com": ["email@company.com", "email@company.com", "email@company.com", "email@company.com"],
+  "Ví dụ: 1 container 20ft": ["e.g. one 20ft container", "例如：1 个 20 尺集装箱", "예: 20ft 컨테이너 1개", "例：20フィートコンテナ1本"],
+  "Ví dụ: bao lưới 20 kg": ["e.g. 20 kg mesh bags", "例如：20 kg 网袋", "예: 20 kg 망 포대", "例：20 kgメッシュ袋"],
+  "Mô tả nhu cầu về sản phẩm, số lượng, thời gian giao hàng dự kiến...": [
+    "Describe the products, quantity and expected delivery time...",
+    "请说明所需产品、数量和预计交货时间……",
+    "필요한 제품, 수량, 희망 납기를 적어 주세요...",
+    "製品、数量、希望納期などをご記入ください…"
+  ],
+
+  "Xem chi tiết": ["View details", "查看详情", "자세히 보기", "詳しく見る"],
+  "Tìm hiểu thêm": ["Learn more", "了解更多", "더 알아보기", "もっと見る"],
+  "Đọc thêm": ["Read more", "阅读全文", "더 읽기", "続きを読む"],
+  "Gia vị": ["Spices", "香料", "향신료", "スパイス"],
+  "Nông sản": ["Produce", "农产品", "농산물", "農産物"],
+  "Liên hệ hợp tác": ["Partner with Us", "洽谈合作", "협력 문의", "お取引のご相談"],
+  "Nông sản và gia vị Việt Nam": ["Vietnamese agricultural products & spices", "越南农产品与香料", "베트남 농산물과 향신료", "ベトナム産農産物とスパイス"],
+  "Hỗ trợ xuất khẩu quốc tế": ["International export support", "国际出口支持", "해외 수출 지원", "海外輸出サポート"],
+  "Kiểm soát chất lượng": ["Quality control", "质量控制", "품질 관리", "品質管理"],
+  "Thị trường": ["Markets", "市场", "시장", "市場"],
+  "Chất lượng": ["Quality", "质量", "품질", "品質"],
+  "Kinh nghiệm": ["Insights", "经验分享", "노하우", "ノウハウ"],
+  "Tiềm năng xuất khẩu gia vị Việt Nam trên thị trường quốc tế": [
+    "The export potential of Vietnamese spices in international markets",
+    "越南香料在国际市场的出口潜力",
+    "해외 시장에서 베트남 향신료의 수출 잠재력",
+    "国際市場におけるベトナム産スパイスの輸出ポテンシャル"
+  ],
+  "Gia vị Việt Nam ngày càng được khách hàng quốc tế quan tâm nhờ hương vị đặc trưng và sự đa dạng của nguồn nguyên liệu. Bài viết điểm lại những yếu tố tạo nên tiềm năng này.": [
+    "International buyers are paying growing attention to Vietnamese spices for their distinctive flavour and diverse raw materials. This article reviews the factors behind that potential.",
+    "凭借独特的风味和多样的原料资源，越南香料越来越受到国际客户关注。本文梳理形成这一潜力的各项因素。",
+    "베트남 향신료는 고유한 풍미와 다양한 원료 덕분에 해외 바이어의 관심이 높아지고 있습니다. 이러한 잠재력을 만드는 요인을 살펴봅니다.",
+    "独特の風味と多様な原料により、ベトナム産スパイスは海外のお客様からの関心が高まっています。その可能性を支える要因を整理します。"
+  ],
+  "Những điều cần biết khi tìm kiếm nguồn cung nông sản tại Việt Nam": [
+    "What to know when sourcing agricultural products in Vietnam",
+    "在越南寻找农产品货源须知",
+    "베트남에서 농산물 공급처를 찾을 때 알아야 할 점",
+    "ベトナムで農産物の調達先を探す際に知っておきたいこと"
+  ],
+  "Tìm được nhà cung cấp phù hợp là bước quan trọng nhất trong mỗi đơn hàng nông sản. Dưới đây là những nội dung khách hàng quốc tế nên chuẩn bị trước khi bắt đầu.": [
+    "Finding the right supplier is the most important step of any produce order. Here is what international buyers should prepare before they start.",
+    "找到合适的供应商是每一笔农产品订单中最重要的一步。以下是国际客户在开始前应做好的准备。",
+    "적합한 공급업체를 찾는 일은 모든 농산물 주문에서 가장 중요한 단계입니다. 해외 바이어가 시작 전에 준비해야 할 내용을 정리했습니다.",
+    "適切なサプライヤーを見つけることは、農産物取引で最も重要なステップです。海外のお客様が始める前に準備しておきたい事項をご紹介します。"
+  ],
+  "Vai trò của kiểm soát chất lượng trong xuất khẩu nông sản": [
+    "The role of quality control in agricultural exports",
+    "质量控制在农产品出口中的作用",
+    "농산물 수출에서 품질 관리의 역할",
+    "農産物輸出における品質管理の役割"
+  ],
+  "Kiểm soát chất lượng không chỉ là bước kiểm tra cuối cùng mà là quá trình xuyên suốt từ thu mua đến khi hàng được giao. Đây là nền tảng cho quan hệ hợp tác lâu dài.": [
+    "Quality control is not just a final inspection but a continuous process from procurement to delivery. It is the foundation of a long-term partnership.",
+    "质量控制不只是最后一道检验，而是从采购到交货的全过程。这是长期合作的基础。",
+    "품질 관리는 마지막 검사에 그치지 않고 구매부터 납품까지 이어지는 과정입니다. 이는 장기 협력의 토대입니다.",
+    "品質管理は最後の検査だけではなく、調達から納品まで続くプロセスです。これは長期的な取引関係の土台となります。"
+  ]
+}

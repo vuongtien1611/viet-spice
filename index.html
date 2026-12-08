@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <script>(function(){try{var l=localStorage.getItem('vsp_lang');if(!/^(vi|zh|ko|ja)$/.test(l))return;var r=document.referrer;if(r&&r.indexOf(location.origin+'/')===0)return;var f=/index\.html$/.test(location.pathname)?'index.html':'';location.replace('./'+l+'/'+f+location.search+location.hash)}catch(e){}})();</script>
+  <link href="./images/logoVietSpices.png" rel="icon" type="image/png">
+  <link href="./images/logoVietSpices.png" rel="apple-touch-icon">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>VIETSPICES – Vietnamese Spices &amp; Agricultural Products Exporter</title>
+  <meta
+    content="VIETSPICES connects international buyers with Vietnamese spices and agricultural products: supplier sourcing, processing, packaging, quality control and export support."
+    name="description">
+  <meta content="index, follow" name="robots">
+  <meta content="VIETSPICES" property="og:site_name">
+  <meta content="website" property="og:type">
+  <meta content="VIETSPICES – Vietnamese Spices &amp; Agricultural Products Exporter" property="og:title">
+  <meta
+    content="VIETSPICES connects international buyers with Vietnamese spices and agricultural products: supplier sourcing, processing, packaging, quality control and export support."
+    property="og:description">
+  <meta content="https://viet-spice-link.base44.app/assets/images/b2fdf3b52_image-faedbb9293.png" property="og:image">
+  <meta content="summary_large_image" name="twitter:card">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap"
+    rel="stylesheet">
+
+  <script type="module">
+    if (window.self === window.top) {
+      let lastPath = "";
+      // The visitor's analytics_storage choice from window.__b44Consent; null until one is known.
+      let consentGranted = null;
+      function getPageNameFromPath(path) {
+        const segments = path.split("/").filter(Boolean);
+        return segments[0] || null;
+      }
+      // Same rules as @base44/sdk analytics. Read on every send: the server sets the meta.
+      function analyticsMode() {
+        const meta = document.querySelector('meta[name="base44-analytics"]');
+        return meta ? meta.getAttribute("content") : null;
+      }
+      function deniedBefore() {
+        try {
+          return window.localStorage.getItem("base44_analytics_denied") === "1";
+        } catch (e) {
+          return false;
+        }
+      }
+      function mayTrack() {
+        const mode = analyticsMode();
+        if (mode === "off") return false;
+        if (mode === "consent") return consentGranted === true;
+        if (mode === "on") return consentGranted === null ? !deniedBefore() : consentGranted;
+        return true;
+      }
+      function trackPageView() {
+        if (!mayTrack()) return;
+        const path = window.location.pathname;
+        if (path === lastPath) return;
+        lastPath = path;
+        const pageName = getPageNameFromPath(path) || "home";
+        const appId = "6aec5c4b48b9d55f3afecf24";
+        if (!appId) return;
+        fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+          method: "POST",
+        }).catch(() => { });
+      }
+      const originalPushState = history.pushState.bind(history);
+      history.pushState = function (...args) {
+        originalPushState(...args);
+        trackPageView();
+      };
+      const originalReplaceState = history.replaceState.bind(history);
+      history.replaceState = function (...args) {
+        originalReplaceState(...args);
+        trackPageView();
+      };
+      window.addEventListener("popstate", trackPageView);
+      // A module script runs after the head's classic scripts, so the listener exists by now.
+      // Without it, "consent" never sends and "on" relies on the saved Decline only.
+      try {
+        if (window.__b44Consent) {
+          window.__b44Consent.on(
+            "analytics_storage",
+            function () {
+              consentGranted = true;
+              trackPageView();
+            },
+            function () {
+              consentGranted = false;
+              // A later grant sends the page the visitor is on, even one they saw before.
+              lastPath = "";
+            }
+          );
+        }
+      } catch (e) { }
+      trackPageView();
+    }
+  </script>
+  <meta content="on" name="base44-analytics">
+  <script id="b44-consent-listener">
+    (function () {
+      if (window.__b44Consent) return;
+      var state = {};
+      var listeners = [];
+      function notify(listener) {
+        try {
+          (state[listener.category] === "granted" ? listener.grant : listener.revoke)();
+        } catch (e) { }
+      }
+      function read(entry) {
+        if (!entry || entry[0] !== "consent" || entry[1] !== "update" || !entry[2]) return;
+        for (var category in entry[2]) {
+          state[category] = entry[2][category];
+          for (var i = 0; i < listeners.length; i++) {
+            if (listeners[i].category === category) notify(listeners[i]);
+          }
+        }
+      }
+      var dataLayer = (window.dataLayer = window.dataLayer || []);
+      // The banner may have restored the visitor's saved choice before this script ran.
+      for (var i = 0; i < dataLayer.length; i++) read(dataLayer[i]);
+      var push = dataLayer.push;
+      dataLayer.push = function () {
+        var result = push.apply(dataLayer, arguments);
+        for (var j = 0; j < arguments.length; j++) read(arguments[j]);
+        return result;
+      };
+      window.__b44Consent = {
+        on: function (category, grant, revoke) {
+          var listener = { category: category, grant: grant, revoke: revoke };
+          listeners.push(listener);
+          if (category in state) notify(listener);
+        },
+      };
+    })();
+  </script>
+  <meta content="on" data-source="default" name="base44-visitor-tracking">
+  <script id="b44-visitor-tracking">
+    (function () {
+      try {
+        if (window.top !== window) return;
+        var CONSENT_CATEGORY = "analytics_storage";
+        var attributes = "; Path=/; Secure; SameSite=Lax";
+        var keep = "; Max-Age=2592000" + attributes;
+        // Read now: the app's router may drop ?ref= before the visitor consents.
+        var referrerId = new URLSearchParams(window.location.search).get("ref");
+        var referrerOrigin = document.referrer && new URL(document.referrer).origin;
+        function write() {
+          if (referrerId && /^[0-9a-f]{24}$/i.test(referrerId)) {
+            document.cookie = "base44_referrer_id=" + referrerId + keep;
+          }
+          // First touch: a return from a sign-in or checkout page must not replace who sent the visitor.
+          var hasOrigin = /(?:^|;\s*)base44_referrer_origin=/.test(document.cookie);
+          if (!hasOrigin && /^https?:\/\//.test(referrerOrigin) && referrerOrigin !== window.location.origin) {
+            document.cookie = "base44_referrer_origin=" + referrerOrigin + keep;
+          }
+        }
+        function clear() {
+          document.cookie = "base44_referrer_id=; Max-Age=0" + attributes;
+          document.cookie = "base44_referrer_origin=; Max-Age=0" + attributes;
+        }
+        var meta = document.querySelector('meta[name="base44-visitor-tracking"]');
+        var signal = navigator.globalPrivacyControl;
+        // Global Privacy Control opts the visitor out of tracking Base44 turned on by default.
+        var optOut = meta && meta.getAttribute("data-source") === "default" && signal;
+        if (meta && meta.getAttribute("data-privacy-signals") === "honor") {
+          optOut = signal || navigator.doNotTrack === "1";
+        }
+        if (optOut) {
+          clear();
+        } else if (meta && meta.content === "consent") {
+          window.__b44Consent.on(CONSENT_CATEGORY, write, clear);
+        } else {
+          write();
+        }
+      } catch (e) { }
+    })();
+  </script>
+  <meta content="yes" name="mobile-web-app-capable">
+  <meta content="black" name="apple-mobile-web-app-status-bar-style">
+  <meta content="VIETSPICES" name="apple-mobile-web-app-title">
+
+  <script type="application/ld+json"
+    id="page-schema">{"@context":"https://schema.org","@type":"Organization","name":"VIETSPICES","legalName":"CÔNG TY CỔ PHẦN GAMMA FTA VIETNAM","description":"VIETSPICES is a brand of GAMMA FTA VIETNAM Joint Stock Company, engaged in the trading, supply and export of Vietnamese agricultural products and spices.","url":"https://vietspices.vn","logo":"https://viet-spice-link.base44.app/images/logoVietSpices.png","email":"dqt@gammagroup.vn","telephone":"0917176828","areaServed":["United States","South Korea","Japan","China","Indonesia","Middle East","Europe"],"knowsAbout":["Vietnamese agricultural products","Vietnamese spices","Agricultural exports","Processing & Packaging"]}</script>
+  <link rel="stylesheet" href="./popup.css">
+  <link rel="stylesheet" href="./assets/css/vs.css">
+  <link rel="stylesheet" href="./assets/css/home.css">
+  <link rel="preload" as="image"
+    imagesrcset="./assets/img/hero-home-800.webp 800w, ./assets/img/hero-home-1200.webp 1200w, ./assets/img/hero-home-1672.webp 1672w"
+    imagesizes="(max-width:760px) 100vw, 76vw">
+  <meta name="theme-color" content="#05391f">
+  <script>document.documentElement.classList.add("vs-js")</script>
+
+  <meta property="og:url" content="https://viet-spice-link.base44.app/">
+  <link rel="canonical" href="https://viet-spice-link.base44.app/">
+  <link rel="alternate" hreflang="en" href="https://viet-spice-link.base44.app/">
+  <link rel="alternate" hreflang="vi" href="https://viet-spice-link.base44.app/vi/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://viet-spice-link.base44.app/zh/">
+  <link rel="alternate" hreflang="ko" href="https://viet-spice-link.base44.app/ko/">
+  <link rel="alternate" hreflang="ja" href="https://viet-spice-link.base44.app/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://viet-spice-link.base44.app/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <script>window.VSP_LANG="en";window.VSP_I18N={"illustration":"(illustration)","shot1":"Green peppercorns on the vine","shot2":"Farmed hills in the morning sun","shot3":"Plantation in a growing area","shot4":"Container ship at port","count":"Showing {n} of {total} products","prevPage":"Previous page","page":"Page {n}","nextPage":"Next page","zalo":"Our Zalo channel is being updated. In the meantime, please reach us by hotline or WhatsApp for the fastest support.","formNotice":"Thank you for your request! (Local static HTML/CSS/JS version — a backend or API must be connected to actually send the data.)"};</script>
+</head>
+
+<body>
+  <div id="root"><a class="vs-skip" href="#main-content">Skip to content</a>
+    <header class="vs-header">
+      <div class="vs-wrap vs-header__in">
+        <a class="vs-brand" href="./index.html" aria-label="VIETSPICES – Home"><img class="vs-brand__mark"
+            src="./images/logoVietSpices.png" alt="VIETSPICES logo" width="52" height="52"><span
+            class="vs-brand__name">VIETSPICES</span></a>
+        <nav class="vs-nav" aria-label="Main navigation">
+          <div class="vs-nav__item"><a class="vs-nav__link" aria-current="page" href="./index.html">Home</a></div>
+          <div class="vs-nav__item"><a class="vs-nav__link" href="./gioi-thieu/index.html">About</a></div>
+          <div class="vs-nav__item"><a class="vs-nav__link" href="./san-pham/index.html">Products<svg class="vs-ico"
+                viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="m6 9 6 6 6-6" />
+              </svg></a>
+            <div class="vs-drop"><a href="./san-pham/gung-tuoi/index.html">Fresh Ginger</a><a
+                href="./san-pham/toi/index.html">Garlic</a><a href="./san-pham/que/index.html">Cinnamon</a><a
+                href="./san-pham/hoa-hoi/index.html">Star Anise</a><a href="./san-pham/ot/index.html">Chili</a><a
+                href="./san-pham/nghe/index.html">Turmeric</a></div>
+          </div>
+          <div class="vs-nav__item"><a class="vs-nav__link" href="./dich-vu/index.html">Services<svg class="vs-ico"
+                viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="m6 9 6 6 6-6" />
+              </svg></a>
+            <div class="vs-drop"><a href="./dich-vu/tim-kiem-nguon-cung-ung/index.html">Product Sourcing</a><a
+                href="./dich-vu/gia-cong-va-dong-goi/index.html">Processing &amp; Packaging</a><a
+                href="./dich-vu/giam-sat-quan-ly-chat-luong/index.html">Quality Supervision &amp; Control</a><a
+                href="./dich-vu/ho-tro-xuat-khau-logistics/index.html">Export &amp; Logistics Support</a></div>
+          </div>
+          <div class="vs-nav__item"><a class="vs-nav__link" href="./thi-truong-xuat-khau/index.html">Export Markets</a></div>
+          <div class="vs-nav__item"><a class="vs-nav__link" href="./tin-tuc/index.html">News</a></div>
+          <div class="vs-nav__item"><a class="vs-nav__link" href="./lien-he/index.html">Contact</a></div>
+        </nav>
+        <div class="vs-tools">
+          <div class="vs-lang">
+            <button type="button" class="vs-lang__btn" aria-expanded="false" aria-label="Select language"><svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" fill="#012169"/><path d="m0 0 24 17M24 0 0 17" stroke="#fff" stroke-width="3.4"/><path d="m0 0 24 17M24 0 0 17" stroke="#C8102E" stroke-width="1.4"/><path d="M12 0v17M0 8.5h24" stroke="#fff" stroke-width="5.4"/><path d="M12 0v17M0 8.5h24" stroke="#C8102E" stroke-width="3.2"/></svg><span>EN</span><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="vs-lang__menu" hidden><ul aria-label="Language list"><li><a class="vs-lang__opt" href="./index.html" hreflang="en" lang="en" data-lang="en" aria-current="true"><svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" fill="#012169"/><path d="m0 0 24 17M24 0 0 17" stroke="#fff" stroke-width="3.4"/><path d="m0 0 24 17M24 0 0 17" stroke="#C8102E" stroke-width="1.4"/><path d="M12 0v17M0 8.5h24" stroke="#fff" stroke-width="5.4"/><path d="M12 0v17M0 8.5h24" stroke="#C8102E" stroke-width="3.2"/></svg><span>English</span><small>EN</small></a></li><li><a class="vs-lang__opt" href="./vi/index.html" hreflang="vi" lang="vi" data-lang="vi"><img src="./assets/img/flag-vn.webp" alt="" width="24" height="17" loading="lazy"><span>Tiếng Việt</span><small>VI</small></a></li><li><a class="vs-lang__opt" href="./zh/index.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="./assets/img/flag-cn.webp" alt="" width="24" height="17" loading="lazy"><span>中文</span><small>ZH</small></a></li><li><a class="vs-lang__opt" href="./ko/index.html" hreflang="ko" lang="ko" data-lang="ko"><img src="./assets/img/flag-kr.webp" alt="" width="24" height="17" loading="lazy"><span>한국어</span><small>KO</small></a></li><li><a class="vs-lang__opt" href="./ja/index.html" hreflang="ja" lang="ja" data-lang="ja"><img src="./assets/img/flag-jp.webp" alt="" width="24" height="17" loading="lazy"><span>日本語</span><small>JA</small></a></li></ul></div>
+          </div>
+          <a class="vs-header__cta btn-quote-vs" data-vsp-open-popup href="./lien-he/index.html"><svg class="vs-ico"
+              viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor" />
+              <path d="M22 2 11 13" />
+            </svg>Get a Quote</a>
+          <button type="button" class="vs-burger" aria-label="Open menu" aria-expanded="false"><svg class="vs-ico"
+              viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg></button>
+        </div>
+      </div>
+      <nav class="vs-drawer" aria-label="Mobile menu" hidden><a href="./index.html" aria-current="page">Home</a><a
+          href="./gioi-thieu/index.html">About</a><a href="./san-pham/index.html">Products</a>
+        <div class="vs-drawer__sub"><a href="./san-pham/gung-tuoi/index.html">Fresh Ginger</a><a
+            href="./san-pham/toi/index.html">Garlic</a><a href="./san-pham/que/index.html">Cinnamon</a><a
+            href="./san-pham/hoa-hoi/index.html">Star Anise</a><a href="./san-pham/ot/index.html">Chili</a><a
+            href="./san-pham/nghe/index.html">Turmeric</a></div><a href="./dich-vu/index.html">Services</a>
+        <div class="vs-drawer__sub"><a href="./dich-vu/tim-kiem-nguon-cung-ung/index.html">Product Sourcing</a><a
+            href="./dich-vu/gia-cong-va-dong-goi/index.html">Processing &amp; Packaging</a><a
+            href="./dich-vu/giam-sat-quan-ly-chat-luong/index.html">Quality Supervision &amp; Control</a><a
+            href="./dich-vu/ho-tro-xuat-khau-logistics/index.html">Export &amp; Logistics Support</a></div><a
+          href="./thi-truong-xuat-khau/index.html">Export Markets</a><a href="./tin-tuc/index.html">News</a><a
+          href="./lien-he/index.html">Contact</a><a class="vs-btn vs-btn--ivory" data-vsp-open-popup
+          href="./lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor" />
+            <path d="M22 2 11 13" />
+          </svg>Get Quote &amp; Catalogue</a>
+      </nav>
+    </header>
+    <main id="main-content" class="vs-main">
+      <section class="vs-hero" data-slider aria-roledescription="carousel" aria-label="Highlights">
+        <img class="vs-leaf vs-leaf--hide-sm" src="./assets/img/leaf-single.webp" alt="" aria-hidden="true" width="148"
+          height="176" loading="lazy" style="left:-58px;top:40px;width:110px">
+        <img class="vs-leaf vs-leaf--flip vs-leaf--soft vs-leaf--hide-sm" src="./assets/img/leaf-branch.webp" alt=""
+          aria-hidden="true" width="291" height="394" loading="lazy" style="left:-146px;top:210px;width:200px">
+        <div class="vs-hero__slides">
+          <div class="vs-slide is-active">
+            <div class="vs-slide__media"><img src="./assets/img/hero-home-1672.webp"
+                srcset="./assets/img/hero-home-800.webp 800w, ./assets/img/hero-home-1200.webp 1200w, ./assets/img/hero-home-1672.webp 1672w"
+                sizes="(max-width:760px) 100vw, 76vw"
+                alt="Black pepper, dried chili, ginger, cinnamon and star anise on a stone slab, with farmed hills, a globe, an aircraft and a container ship behind"
+                width="1672" height="941" fetchpriority="high" decoding="async"></div>
+            <div class="vs-wrap">
+              <div class="vs-slide__text">
+                <p class="vs-eyebrow vs-eyebrow--gold">Vietnamese Spices</p>
+                <h1 class="vs-slide__title"><span>Essence of</span><span>Vietnamese Spices</span><em>Connecting global markets</em></h1>
+                <span class="vs-slide__rule"></span>
+                <p class="vs-slide__lead">Supplying high-quality agricultural products and spices from Vietnam to partners and markets worldwide.</p>
+                <div class="vs-slide__actions">
+                  <a class="vs-btn vs-btn--ivory" data-vsp-open-popup href="./lien-he/index.html"><svg class="vs-ico"
+                      viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor" />
+                      <path d="M22 2 11 13" />
+                    </svg>Get Quote &amp; Catalogue</a>
+                  <a class="vs-btn vs-btn--ghost" href="./san-pham/index.html">Explore products<svg
+                      class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="vs-slide">
+            <div class="vs-slide__media"><img src="./assets/img/hero-land-1672.webp"
+                srcset="./assets/img/hero-land-800.webp 800w, ./assets/img/hero-land-1200.webp 1200w, ./assets/img/hero-land-1672.webp 1672w"
+                sizes="(max-width:760px) 100vw, 76vw" alt="Vietnamese spices on a wooden table before farmed hills in the early morning"
+                width="1672" height="941" loading="lazy" decoding="async"></div>
+            <div class="vs-wrap">
+              <div class="vs-slide__text">
+                <p class="vs-eyebrow vs-eyebrow--gold">Vietnamese agricultural products &amp; spices</p>
+                <h2 class="vs-slide__title vs-slide__title--sm">Vietnamese produce – <em>connecting quality</em>, reaching the world</h2>
+                <p class="vs-slide__badge"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.5 12.9 17 22l-5-3-5 3 1.5-9.1" />
+                  </svg>From Vietnam to the world</p>
+                <span class="vs-slide__rule"></span>
+                <p class="vs-slide__lead">VIETSPICES connects international buyers with Vietnamese spices and produce through supplier sourcing, processing, packaging, quality control and export support.</p>
+                <div class="vs-slide__actions"><a class="vs-btn vs-btn--ivory" href="./san-pham/index.html">Discover our products<svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg></a><a class="vs-btn vs-btn--ghost" href="./dich-vu/index.html">Our services</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="vs-slide">
+            <div class="vs-slide__media"><img src="./assets/img/world-full-1672.webp"
+                srcset="./assets/img/world-full-800.webp 800w, ./assets/img/world-full-1672.webp 1672w"
+                sizes="(max-width:760px) 100vw, 76vw" alt="World map with connections from Vietnam"
+                width="1672" height="941" loading="lazy" decoding="async"></div>
+            <div class="vs-wrap">
+              <div class="vs-slide__text">
+                <p class="vs-eyebrow vs-eyebrow--gold">Export Markets</p>
+                <h2 class="vs-slide__title vs-slide__title--sm">Bringing Vietnamese produce to international markets</h2>
+                <span class="vs-slide__rule"></span>
+                <p class="vs-slide__lead">VIETSPICES aims to connect Vietnamese agricultural supply with buyers and partners in many international markets, meeting their sourcing and trade cooperation needs.
+                </p>
+                <div class="vs-slide__actions"><a class="vs-btn vs-btn--ivory"
+                    href="./thi-truong-xuat-khau/index.html">View export markets<svg class="vs-ico vs-ico--go"
+                      viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg></a></div>
+              </div>
+            </div>
+          </div>
+          <div class="vs-dots">
+            <div class="vs-wrap vs-dots__in"><button type="button" class="vs-dot is-active"
+                aria-label="Go to slide 1"></button><button type="button" class="vs-dot"
+                aria-label="Go to slide 2"></button><button type="button" class="vs-dot"
+                aria-label="Go to slide 3"></button></div>
+          </div>
+        </div>
+        <div class="vs-wrap vs-usp">
+          <ul class="vs-usp__card">
+            <li class="vs-usp__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z" />
+                <path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12" />
+              </svg>
+              <div>
+                <h2>Reliable sourcing</h2>
+                <p>Matched with suitable suppliers in Vietnam</p>
+              </div>
+            </li>
+            <li class="vs-usp__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M6 3h12l4 6-10 13L2 9Z" />
+                <path d="M11 3 8 9l4 13 4-13-3-6M2 9h20" />
+              </svg>
+              <div>
+                <h2>Diverse product range</h2>
+                <p>A wide choice of produce and spices</p>
+              </div>
+            </li>
+            <li class="vs-usp__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="M11 21.7a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7z" />
+                <path d="M12 22V12M3.3 7 12 12l8.7-5M7.5 4.3l9 5.1" />
+              </svg>
+              <div>
+                <h2>Flexible processing &amp; packing</h2>
+                <p>To each order's specification</p>
+              </div>
+            </li>
+            <li class="vs-usp__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.7 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.5 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+              <div>
+                <h2>Quality control</h2>
+                <p>Goods monitored throughout the process</p>
+              </div>
+            </li>
+            <li class="vs-usp__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 10.2V14M12 2v3" />
+                <path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" />
+                <path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8" />
+                <path
+                  d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.200 1 2.5 1c2.500 0 2.500-2 5-2 1.300 0 1.900.5 2.500 1" />
+              </svg>
+              <div>
+                <h2>International export support</h2>
+                <p>From cargo preparation to logistics</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <svg class="vs-curve vs-curve--bottom" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"
+          style="transform:scaleY(-1)">
+          <path d="M0 0H1440V44C1150 6 900 2 640 24 400 46 190 50 0 16Z" fill="#f6f5e9" />
+          <path d="M0 16c190 34 400 30 640 8 260-22 510-18 800 20" fill="none" stroke="#e9d77a" stroke-width="2"
+            opacity=".75" vector-effect="non-scaling-stroke" />
+        </svg>
+      </section>
+
+      <section class="vs-feat" aria-labelledby="feat-title">
+        <img class="vs-leaf vs-leaf--flip vs-leaf--soft vs-leaf--hide-sm" src="./assets/img/leaf-branch.webp" alt=""
+          aria-hidden="true" width="291" height="394" loading="lazy" style="left:-120px;top:90px;width:180px">
+        <img class="vs-leaf vs-leaf--hide-sm" src="./assets/img/leaf-branch.webp" alt="" aria-hidden="true" width="291"
+          height="394" loading="lazy" style="right:-132px;top:150px;width:190px">
+        <div class="vs-wrap">
+          <div class="vs-feat__top">
+            <div class="vs-head">
+              <p class="vs-eyebrow">Product Catalogue</p>
+              <h2 class="vs-h2" id="feat-title">Featured products</h2><svg class="vs-orn" viewBox="0 0 88 18"
+                aria-hidden="true">
+                <path d="M4 11c16-4 30-3 46 0" stroke="currentColor" stroke-width="2.2" fill="none"
+                  stroke-linecap="round" />
+                <path d="M52 11c4-8 11-10 18-9-2 8-9 12-18 9Z" fill="currentColor" />
+                <path d="M62 13c5-4 11-4 17-2-4 5-11 6-17 2Z" fill="currentColor" opacity=".7" />
+              </svg>
+            </div>
+            <div class="vs-arrows"><button type="button" class="vs-arrow" data-rail-prev
+                aria-label="Previous product"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true"
+                  focusable="false">
+                  <path d="M19 12H5" />
+                  <path d="m12 19-7-7 7-7" />
+                </svg></button><button type="button" class="vs-arrow vs-arrow--next" data-rail-next
+                aria-label="Next product"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg></button></div>
+          </div>
+          <div class="vs-rail" data-rail data-reveal>
+            <article class="vs-pcard"><img src="./assets/img/tall-cinnamon-640.webp"
+                srcset="./assets/img/tall-cinnamon-360.webp 360w, ./assets/img/tall-cinnamon-640.webp 640w"
+                sizes="(max-width:760px) 72vw, 260px" alt="Cinnamon – Vietnamese spice from VIETSPICES" width="640"
+                height="800" loading="lazy" decoding="async">
+              <div class="vs-pcard__more" aria-hidden="true"><span class="vs-pcard__tag">Spices</span>
+                <p>Vietnamese cinnamon with a distinctive natural aroma, suited to the food, seasoning and industrial processing sectors.</p>
+              </div>
+              <div class="vs-pcard__body">
+                <h3>Cinnamon</h3><span class="vs-pcard__en" lang="en">Cinnamon</span>
+              </div>
+              <span class="vs-pcard__go" aria-hidden="true"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true"
+                  focusable="false">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg></span>
+              <a class="vs-pcard__link" href="./san-pham/que/index.html"><span class="vs-sr">View details: Cinnamon</span></a>
+            </article>
+            <article class="vs-pcard"><img src="./assets/img/tall-star-anise-640.webp"
+                srcset="./assets/img/tall-star-anise-360.webp 360w, ./assets/img/tall-star-anise-640.webp 640w"
+                sizes="(max-width:760px) 72vw, 260px" alt="Star anise – Vietnamese spice from VIETSPICES"
+                width="640" height="800" loading="lazy" decoding="async">
+              <div class="vs-pcard__more" aria-hidden="true"><span class="vs-pcard__tag">Spices</span>
+                <p>Vietnamese star anise with its characteristic shape and pronounced aroma, for food processing and seasoning production.</p>
+              </div>
+              <div class="vs-pcard__body">
+                <h3>Star Anise</h3><span class="vs-pcard__en" lang="en">Star Anise</span>
+              </div>
+              <span class="vs-pcard__go" aria-hidden="true"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true"
+                  focusable="false">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg></span>
+              <a class="vs-pcard__link" href="./san-pham/hoa-hoi/index.html"><span class="vs-sr">View details: Star Anise</span></a>
+            </article>
+            <article class="vs-pcard"><img src="./assets/img/tall-chili-640.webp"
+                srcset="./assets/img/tall-chili-360.webp 360w, ./assets/img/tall-chili-640.webp 640w"
+                sizes="(max-width:760px) 72vw, 260px" alt="Chili – Vietnamese spice from VIETSPICES" width="640"
+                height="800" loading="lazy" decoding="async">
+              <div class="vs-pcard__more" aria-hidden="true"><span class="vs-pcard__tag">Spices</span>
+                <p>Vietnamese chili varieties selected by product characteristics and buyers' intended use, for food processing and export.</p>
+              </div>
+              <div class="vs-pcard__body">
+                <h3>Chili</h3><span class="vs-pcard__en" lang="en">Chili</span>
+              </div>
+              <span class="vs-pcard__go" aria-hidden="true"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true"
+                  focusable="false">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg></span>
+              <a class="vs-pcard__link" href="./san-pham/ot/index.html"><span class="vs-sr">View details: Chili</span></a>
+            </article>
+            <article class="vs-pcard"><img src="./assets/img/tall-ginger-640.webp"
+                srcset="./assets/img/tall-ginger-360.webp 360w, ./assets/img/tall-ginger-640.webp 640w"
+                sizes="(max-width:760px) 72vw, 260px" alt="Fresh ginger – Vietnamese produce from VIETSPICES"
+                width="640" height="800" loading="lazy" decoding="async">
+              <div class="vs-pcard__more" aria-hidden="true"><span class="vs-pcard__tag">Spices</span>
+                <p>Vietnamese large-rhizome ginger: big, firm and naturally aromatic, suited to food processing and export.</p>
+              </div>
+              <div class="vs-pcard__body">
+                <h3>Fresh Ginger</h3><span class="vs-pcard__en" lang="en">Fresh Ginger</span>
+              </div>
+              <span class="vs-pcard__go" aria-hidden="true"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true"
+                  focusable="false">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg></span>
+              <a class="vs-pcard__link" href="./san-pham/gung-tuoi/index.html"><span class="vs-sr">View details: Fresh Ginger</span></a>
+            </article>
+            <article class="vs-pcard"><img src="./assets/img/tall-garlic-640.webp"
+                srcset="./assets/img/tall-garlic-360.webp 360w, ./assets/img/tall-garlic-640.webp 640w"
+                sizes="(max-width:760px) 72vw, 260px" alt="Garlic – Vietnamese produce from VIETSPICES" width="640"
+                height="900" loading="lazy" decoding="async">
+              <div class="vs-pcard__more" aria-hidden="true"><span class="vs-pcard__tag">Produce</span>
+                <p>Vietnamese garlic with a distinctive flavour, selected and graded to suit use, processing and distribution needs.</p>
+              </div>
+              <div class="vs-pcard__body">
+                <h3>Garlic</h3><span class="vs-pcard__en" lang="en">Garlic</span>
+              </div>
+              <span class="vs-pcard__go" aria-hidden="true"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true"
+                  focusable="false">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg></span>
+              <a class="vs-pcard__link" href="./san-pham/toi/index.html"><span class="vs-sr">View details: Garlic</span></a>
+            </article>
+            <article class="vs-pcard"><img src="./assets/img/tall-turmeric-640.webp"
+                srcset="./assets/img/tall-turmeric-360.webp 360w, ./assets/img/tall-turmeric-640.webp 640w"
+                sizes="(max-width:760px) 72vw, 260px" alt="Turmeric – Vietnamese produce from VIETSPICES"
+                width="640" height="900" loading="lazy" decoding="async">
+              <div class="vs-pcard__more" aria-hidden="true"><span class="vs-pcard__tag">Produce</span>
+                <p>Vietnamese turmeric supplied fresh, dried or powdered for processing and distribution.</p>
+              </div>
+              <div class="vs-pcard__body">
+                <h3>Turmeric</h3><span class="vs-pcard__en" lang="en">Turmeric</span>
+              </div>
+              <span class="vs-pcard__go" aria-hidden="true"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true"
+                  focusable="false">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg></span>
+              <a class="vs-pcard__link" href="./san-pham/nghe/index.html"><span class="vs-sr">View details: Turmeric</span></a>
+            </article>
+          </div>
+          <div class="vs-feat__foot">
+            <p>Discover the agricultural products and spices selected, supplied and presented by VIETSPICES to domestic and international buyers.</p><a class="vs-btn vs-btn--outline" href="./san-pham/index.html">View all products<svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="vs-why" aria-labelledby="why-title">
+        <svg class="vs-curve vs-curve--top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 0H1440V14C1180 52 960 58 720 34 470 9 240 12 0 52Z" fill="#f6f5e9" />
+          <path d="M0 52C240 12 470 9 720 34c240 24 460 18 720-20" fill="none" stroke="#e9d77a" stroke-width="2"
+            opacity=".75" vector-effect="non-scaling-stroke" />
+        </svg>
+        <img src="./assets/img/terraces-1448.webp"
+          srcset="./assets/img/terraces-700.webp 700w, ./assets/img/terraces-1448.webp 1448w" sizes="30vw" alt=""
+          width="1448" height="1086" loading="lazy" decoding="async" class="vs-why__land vs-why__land--l"
+          aria-hidden="true">
+        <img src="./assets/img/farm-800.webp" srcset="./assets/img/farm-480.webp 480w, ./assets/img/farm-800.webp 800w"
+          sizes="30vw" alt="" width="800" height="1067" loading="lazy" decoding="async"
+          class="vs-why__land vs-why__land--r" aria-hidden="true">
+        <div class="vs-wrap vs-why__in">
+          <div class="vs-why__title" data-reveal>
+            <h2 id="why-title"><span>Why choose</span> <b>VIETSPICES?</b></h2>
+            <svg viewBox="0 0 190 16" aria-hidden="true">
+              <path d="M2 12C50 3 120 1 188 8" fill="none" stroke="currentColor" stroke-width="2.4"
+                stroke-linecap="round" />
+            </svg>
+            <p>Five strengths that make VIETSPICES a supply partner for Vietnamese agricultural products to international buyers and partners.</p>
+          </div>
+          <div class="vs-why__item" data-reveal style="--d:0.00s"><svg class="vs-ico" viewBox="0 0 24 24"
+              aria-hidden="true" focusable="false">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.5 12.9 17 22l-5-3-5 3 1.5-9.1" />
+            </svg>
+            <h3>Sourcing in Vietnam</h3>
+            <p>We work directly with suppliers and growing areas in Vietnam to select suitable sources.
+            </p>
+          </div>
+          <div class="vs-why__item" data-reveal style="--d:0.08s"><svg class="vs-ico" viewBox="0 0 24 24"
+              aria-hidden="true" focusable="false">
+              <path d="m12 2 10 5-10 5L2 7Z" />
+              <path d="m2 17 10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+            <h3>A diverse produce range</h3>
+            <p>From ginger, garlic, cinnamon and star anise to chili and turmeric, covering a variety of processing and distribution needs.</p>
+          </div>
+          <div class="vs-why__item" data-reveal style="--d:0.16s"><svg class="vs-ico" viewBox="0 0 24 24"
+              aria-hidden="true" focusable="false">
+              <path d="M2 20V9l6 4V9l6 4V4h6v16Z" />
+              <path d="M2 20h20M6 17h1M11 17h1M16 17h1" />
+            </svg>
+            <h3>Flexible processing solutions</h3>
+            <p>Pre-processing and packing to each buyer's specification and private label.</p>
+          </div>
+          <div class="vs-why__item" data-reveal style="--d:0.24s"><svg class="vs-ico" viewBox="0 0 24 24"
+              aria-hidden="true" focusable="false">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z" />
+              <path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12" />
+            </svg>
+            <h3>Focus on quality control</h3>
+            <p>Goods are monitored during procurement, processing and delivery preparation against agreed criteria.</p>
+          </div>
+          <div class="vs-why__item" data-reveal style="--d:0.32s"><svg class="vs-ico" viewBox="0 0 24 24"
+              aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 2a15 15 0 0 0 0 20 15 15 0 0 0 0-20M2 12h20" />
+            </svg>
+            <h3>Support for international buyers</h3>
+            <p>Transparent communication and support from the first sourcing enquiry until the goods are exported.</p>
+          </div>
+        </div>
+        <svg class="vs-curve vs-curve--bottom" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"
+          style="transform:scaleY(-1)">
+          <path d="M0 0H1440V44C1150 6 900 2 640 24 400 46 190 50 0 16Z" fill="#f6f5e9" />
+          <path d="M0 16c190 34 400 30 640 8 260-22 510-18 800 20" fill="none" stroke="#e9d77a" stroke-width="2"
+            opacity=".75" vector-effect="non-scaling-stroke" />
+        </svg>
+      </section>
+
+      <section class="vs-about" aria-labelledby="about-title">
+        <svg class="vs-anise" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.2"
+          aria-hidden="true">
+          <g transform="rotate(0 100 100)">
+            <path d="M100 86C84 66 86 32 100 6c14 26 16 60 0 80Z" />
+            <path d="M100 78c-6-16-6-34 0-52 6 18 6 36 0 52Z" />
+            <ellipse cx="100" cy="54" rx="3.5" ry="9" />
+          </g>
+          <g transform="rotate(45 100 100)">
+            <path d="M100 86C84 66 86 32 100 6c14 26 16 60 0 80Z" />
+            <path d="M100 78c-6-16-6-34 0-52 6 18 6 36 0 52Z" />
+            <ellipse cx="100" cy="54" rx="3.5" ry="9" />
+          </g>
+          <g transform="rotate(90 100 100)">
+            <path d="M100 86C84 66 86 32 100 6c14 26 16 60 0 80Z" />
+            <path d="M100 78c-6-16-6-34 0-52 6 18 6 36 0 52Z" />
+            <ellipse cx="100" cy="54" rx="3.5" ry="9" />
+          </g>
+          <g transform="rotate(135 100 100)">
+            <path d="M100 86C84 66 86 32 100 6c14 26 16 60 0 80Z" />
+            <path d="M100 78c-6-16-6-34 0-52 6 18 6 36 0 52Z" />
+            <ellipse cx="100" cy="54" rx="3.5" ry="9" />
+          </g>
+          <g transform="rotate(180 100 100)">
+            <path d="M100 86C84 66 86 32 100 6c14 26 16 60 0 80Z" />
+            <path d="M100 78c-6-16-6-34 0-52 6 18 6 36 0 52Z" />
+            <ellipse cx="100" cy="54" rx="3.5" ry="9" />
+          </g>
+          <g transform="rotate(225 100 100)">
+            <path d="M100 86C84 66 86 32 100 6c14 26 16 60 0 80Z" />
+            <path d="M100 78c-6-16-6-34 0-52 6 18 6 36 0 52Z" />
+            <ellipse cx="100" cy="54" rx="3.5" ry="9" />
+          </g>
+          <g transform="rotate(270 100 100)">
+            <path d="M100 86C84 66 86 32 100 6c14 26 16 60 0 80Z" />
+            <path d="M100 78c-6-16-6-34 0-52 6 18 6 36 0 52Z" />
+            <ellipse cx="100" cy="54" rx="3.5" ry="9" />
+          </g>
+          <g transform="rotate(315 100 100)">
+            <path d="M100 86C84 66 86 32 100 6c14 26 16 60 0 80Z" />
+            <path d="M100 78c-6-16-6-34 0-52 6 18 6 36 0 52Z" />
+            <ellipse cx="100" cy="54" rx="3.5" ry="9" />
+          </g>
+          <circle cx="100" cy="100" r="14" />
+          <circle cx="100" cy="100" r="6" />
+        </svg>
+        <div class="vs-wrap vs-about__in">
+          <div class="vs-media" data-reveal>
+            <div class="vs-media__main"><img src="./assets/img/pepper-vine-1000.webp"
+                srcset="./assets/img/pepper-vine-600.webp 600w, ./assets/img/pepper-vine-1000.webp 1000w"
+                sizes="(max-width:960px) 100vw, 640px" alt="Dew-covered green peppercorns in the garden" width="1000"
+                height="750" loading="lazy" decoding="async"><button type="button" class="vs-play" data-gallery-open
+                aria-label="View image gallery"><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 4.5v15L20 12Z" />
+                </svg></button></div><img src="./assets/img/terraces-1448.webp"
+              srcset="./assets/img/terraces-700.webp 700w, ./assets/img/terraces-1448.webp 1448w" sizes="240px"
+              alt="Farmed hills in a growing area" width="1448" height="1086" loading="lazy" decoding="async"
+              class="vs-media__inset">
+          </div>
+          <div class="vs-about__text" data-reveal>
+            <h2 id="about-title"><span>About us</span> <b>VIETSPICES</b></h2>
+            <p class="vs-about__lead">A trusted partner in Vietnamese agriculture</p>
+            <p class="vs-about__company">GAMMA FTA VIETNAM JOINT STOCK COMPANY · VIETSPICES is a brand of GAMMA FTA VIETNAM</p>
+            <p class="vs-copy">VIETSPICES is a brand of GAMMA FTA VIETNAM Joint Stock Company, engaged in the trading, supply and export of Vietnamese agricultural products and spices.</p>
+            <p class="vs-copy">With the goal of connecting international buyers with agricultural supply in Vietnam, VIETSPICES focuses on tailored solutions – from supplier sourcing, processing and packaging to quality supervision and export support.</p>
+            <p class="vs-copy">We aim to build long-term, flexible and trustworthy relationships with customers and partners at home and abroad.</p>
+            <ul class="vs-badges">
+              <li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M11 21.7a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7z" />
+                  <path d="M12 22V12M3.3 7 12 12l8.7-5M7.5 4.3l9 5.1" />
+                </svg><span>Stable supply capacity</span></li>
+              <li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+                  <path
+                    d="m14 14 2.500 2.500a1 1 0 1 0 3-3l-3.900-3.900a3 3 0 0 0-4.200 0l-.900.900a1 1 0 1 1-3-3l2.800-2.800a5.800 5.800 0 0 1 7.100-.900l.5.3a2 2 0 0 0 1.400.2L21 4" />
+                  <path d="m21 3 1 11h-2M3 3 2 14l6.500 6.500a1 1 0 1 0 3-3M3 4h8" />
+                </svg><span>Experience working with international clients</span></li>
+              <li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.7 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.5 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg><span>Clear quality inspection process</span></li>
+              <li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 2a15 15 0 0 0 0 20 15 15 0 0 0 0-20M2 12h20" />
+                </svg><span>Long-term, flexible cooperation for each market</span></li>
+            </ul>
+            <a class="vs-btn vs-btn--green" href="./gioi-thieu/index.html">Learn about us<svg
+                class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="vs-market" aria-labelledby="market-title">
+        <svg class="vs-curve vs-curve--top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 0H1440V14C1180 52 960 58 720 34 470 9 240 12 0 52Z" fill="#f6f5e9" />
+          <path d="M0 52C240 12 470 9 720 34c240 24 460 18 720-20" fill="none" stroke="#e9d77a" stroke-width="2"
+            opacity=".75" vector-effect="non-scaling-stroke" />
+        </svg>
+        <div class="vs-wrap vs-market__in">
+          <div class="vs-market__text" data-reveal>
+            <p class="vs-eyebrow vs-eyebrow--gold">Export Markets</p>
+            <h2 class="vs-h2 vs-h2--light" id="market-title">Bringing Vietnamese produce to international markets</h2>
+            <p>VIETSPICES aims to connect Vietnamese agricultural supply with buyers and partners in many international markets, meeting their sourcing and trade cooperation needs.</p>
+            <div class="vs-market__actions"><a class="vs-btn vs-btn--ivory" data-vsp-open-popup
+                href="./lien-he/index.html">Start a partnership<svg class="vs-ico vs-ico--go" viewBox="0 0 24 24"
+                  aria-hidden="true" focusable="false">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg></a><a class="vs-textlink" href="./thi-truong-xuat-khau/index.html">View export markets<svg
+                  class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg></a></div>
+          </div>
+          <div class="vs-map" data-reveal><img src="./assets/img/world-map-1340.webp"
+              srcset="./assets/img/world-map-800.webp 800w, ./assets/img/world-map-1340.webp 1340w"
+              sizes="(max-width:960px) 100vw, 720px"
+              alt="World map showing Vietnamese produce connected to international markets" width="1340"
+              height="535" loading="lazy" decoding="async"><span class="vs-map__pin" aria-hidden="true"><span
+                class="vs-map__label">VIETNAM</span></span></div>
+          <ul class="vs-mlist">
+            <li><img src="./assets/img/flag-us.webp" alt="Flag of the United States" width="34" height="34" loading="lazy">
+              <div>
+                <h3>United States</h3>
+                <p>A large import market for spices and produce</p>
+              </div>
+            </li>
+            <li><img src="./assets/img/flag-kr.webp" alt="Flag of South Korea" width="34" height="34" loading="lazy">
+              <div>
+                <h3>South Korea</h3>
+                <p>Steady demand for ginger, garlic and processing spices</p>
+              </div>
+            </li>
+            <li><img src="./assets/img/flag-jp.webp" alt="Flag of Japan" width="34" height="34" loading="lazy">
+              <div>
+                <h3>Japan</h3>
+                <p>High standards for specifications and product uniformity</p>
+              </div>
+            </li>
+            <li><img src="./assets/img/flag-cn.webp" alt="Flag of China" width="34" height="34" loading="lazy">
+              <div>
+                <h3>China</h3>
+                <p>A nearby market with a broad range of produce</p>
+              </div>
+            </li>
+            <li><img src="./assets/img/flag-id.webp" alt="Flag of Indonesia" width="34" height="34" loading="lazy">
+              <div>
+                <h3>Indonesia</h3>
+                <p>Demand for spices in food processing</p>
+              </div>
+            </li>
+            <li><img src="./assets/img/flag-sa.webp" alt="Flag representing the Middle East" width="34" height="34" loading="lazy">
+              <div>
+                <h3>Middle East</h3>
+                <p>A promising market for spices and dried produce</p>
+              </div>
+            </li>
+            <li><img src="./assets/img/flag-eu.webp" alt="Flag of Europe" width="34" height="34" loading="lazy">
+              <div>
+                <h3>Europe</h3>
+                <p>Strict import standards with many partnership opportunities</p>
+              </div>
+            </li>
+            <li class="vs-mlist__more" style="display:block;background:none;border:0;padding-inline:0">VIETSPICES is also expanding into many other markets.</li>
+          </ul>
+        </div>
+        <svg class="vs-curve vs-curve--bottom" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"
+          style="transform:scaleY(-1)">
+          <path d="M0 0H1440V6C1100 62 700 66 0 22Z" fill="#f6f5e9" />
+          <path d="M0 22c700 44 1100 40 1440-16" fill="none" stroke="#e9d77a" stroke-width="2" opacity=".75"
+            vector-effect="non-scaling-stroke" />
+        </svg>
+      </section>
+
+      <section class="vs-cat" aria-labelledby="cat-title">
+        <img class="vs-leaf vs-leaf--flip" src="./assets/img/leaf-branch.webp" alt="" aria-hidden="true" width="291"
+          height="394" loading="lazy" style="left:-70px;bottom:-130px;width:210px">
+        <img class="vs-leaf" src="./assets/img/leaf-top.webp" alt="" aria-hidden="true" width="224" height="239"
+          loading="lazy" style="right:0;bottom:-6px;width:130px;transform:scaleY(-1)">
+        <div class="vs-wrap vs-cat__in" data-reveal>
+          <div class="vs-books" aria-hidden="true"><img src="./assets/img/catalogue-420.webp"
+              srcset="./assets/img/catalogue-240.webp 240w, ./assets/img/catalogue-420.webp 420w" sizes="142px" alt=""
+              width="420" height="560" loading="lazy" decoding="async"><img src="./assets/img/catalogue-420.webp"
+              srcset="./assets/img/catalogue-240.webp 240w, ./assets/img/catalogue-420.webp 420w" sizes="142px" alt=""
+              width="420" height="560" loading="lazy" decoding="async"></div>
+          <div>
+            <h2 class="vs-cat__title" id="cat-title">Get our product catalogue</h2>
+            <p class="vs-cat__text">Explore our full, detailed range of Vietnamese produce and spices.</p>
+          </div>
+          <div class="vs-cat__actions"><a class="vs-btn vs-btn--green" data-vsp-open-popup
+              href="./lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 3v12m-5-5 5 5 5-5" />
+                <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+              </svg>Request catalogue</a></div>
+        </div>
+      </section>
+
+      <section class="vs-serv" aria-labelledby="serv-title">
+        <div class="vs-wrap vs-serv__in">
+          <figure class="vs-serv__media" data-reveal><img src="./assets/img/factory-sorting-800.webp"
+              srcset="./assets/img/factory-sorting-480.webp 480w, ./assets/img/factory-sorting-800.webp 800w"
+              sizes="(max-width:960px) 100vw, 540px" alt="Illustration of pepper sorting in a processing plant"
+              width="800" height="1076" loading="lazy" decoding="async">
+            <figcaption><b>By your side</b><span>From raw materials to dispatch</span>
+            </figcaption>
+          </figure>
+          <div data-reveal>
+            <p class="vs-eyebrow">Services</p>
+            <h2 class="vs-h2" id="serv-title">Support from sourcing through export</h2>
+            <p class="vs-serv__intro">Beyond supplying produce, VIETSPICES helps buyers with sourcing, processing, packaging, quality control and export preparation in Vietnam.</p>
+            <div class="vs-serv__list"><a class="vs-scard" href="./dich-vu/tim-kiem-nguon-cung-ung/index.html"><span
+                  class="vs-scard__ico"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m21 21-4.3-4.3" />
+                  </svg></span>
+                <h3>Product Sourcing</h3>
+                <p>Matching customers with suitable agricultural suppliers in Vietnam by product, specification and quantity.</p>
+              </a><a class="vs-scard" href="./dich-vu/gia-cong-va-dong-goi/index.html"><span class="vs-scard__ico"><svg
+                    class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path
+                      d="M11 21.7a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7z" />
+                    <path d="M12 22V12M3.3 7 12 12l8.7-5M7.5 4.3l9 5.1" />
+                  </svg></span>
+                <h3>Processing &amp; Packaging</h3>
+                <p>Processing, pre-processing and packing to each customer's own specifications and requirements.</p>
+              </a><a class="vs-scard" href="./dich-vu/giam-sat-quan-ly-chat-luong/index.html"><span
+                  class="vs-scard__ico"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path
+                      d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.7 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.5 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg></span>
+                <h3>Quality Supervision &amp; Control</h3>
+                <p>Inspecting, supervising and tracking product quality during procurement, processing and delivery preparation.</p>
+              </a><a class="vs-scard" href="./dich-vu/ho-tro-xuat-khau-logistics/index.html"><span
+                  class="vs-scard__ico"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 10.2V14M12 2v3" />
+                    <path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" />
+                    <path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8" />
+                    <path
+                      d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.200 1 2.5 1c2.500 0 2.500-2 5-2 1.300 0 1.900.5 2.500 1" />
+                  </svg></span>
+                <h3>Export &amp; Logistics Support</h3>
+                <p>Support with cargo preparation, export coordination and logistics on request.</p>
+              </a></div>
+            <a class="vs-btn vs-btn--green" href="./dich-vu/index.html">View all services<svg class="vs-ico vs-ico--go"
+                viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="vs-news" aria-labelledby="news-title">
+        <div class="vs-wrap">
+          <div class="vs-head" data-reveal>
+            <p class="vs-eyebrow">News</p>
+            <h2 class="vs-h2" id="news-title">Agriculture &amp; export news</h2><svg class="vs-orn" viewBox="0 0 88 18"
+              aria-hidden="true">
+              <path d="M4 11c16-4 30-3 46 0" stroke="currentColor" stroke-width="2.2" fill="none"
+                stroke-linecap="round" />
+              <path d="M52 11c4-8 11-10 18-9-2 8-9 12-18 9Z" fill="currentColor" />
+              <path d="M62 13c5-4 11-4 17-2-4 5-11 6-17 2Z" fill="currentColor" opacity=".7" />
+            </svg>
+            <p>Updates on markets, sourcing know-how and the export process for Vietnamese agricultural products.
+            </p>
+          </div>
+          <div class="vs-news__grid">
+            <article class="vs-ncard" data-reveal style="--d:0.0s"><a class="vs-ncard__img"
+                href="./tin-tuc/tiem-nang-xuat-khau-gia-vi-viet-nam/index.html" tabindex="-1"><img
+                  src="./assets/img/news-market-800.webp"
+                  srcset="./assets/img/news-market-480.webp 480w, ./assets/img/news-market-800.webp 800w"
+                  sizes="(max-width:760px) 100vw, 420px"
+                  alt="The export potential of Vietnamese spices in international markets" width="800" height="500"
+                  loading="lazy" decoding="async"></a>
+              <div class="vs-ncard__body">
+                <div class="vs-ncard__meta"><b>Markets</b><span><svg class="vs-ico" viewBox="0 0 24 24"
+                      aria-hidden="true" focusable="false">
+                      <rect x="3" y="4" width="18" height="18" rx="2" />
+                      <path d="M16 2v4M8 2v4M3 10h18" />
+                    </svg><time datetime="2026-10-20">October 20, 2026</time></span></div>
+                <h3><a href="./tin-tuc/tiem-nang-xuat-khau-gia-vi-viet-nam/index.html">The export potential of Vietnamese spices in international markets</a></h3>
+                <p>International buyers are paying growing attention to Vietnamese spices for their distinctive flavour and diverse raw materials. This article reviews the factors behind that potential.</p><a class="vs-textlink"
+                  href="./tin-tuc/tiem-nang-xuat-khau-gia-vi-viet-nam/index.html">Read more<svg class="vs-ico"
+                    viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg></a>
+              </div>
+            </article>
+            <article class="vs-ncard" data-reveal style="--d:0.1s"><a class="vs-ncard__img"
+                href="./tin-tuc/tim-kiem-nguon-cung-nong-san-tai-viet-nam/index.html" tabindex="-1"><img
+                  src="./assets/img/news-sourcing-800.webp"
+                  srcset="./assets/img/news-sourcing-480.webp 480w, ./assets/img/news-sourcing-800.webp 800w"
+                  sizes="(max-width:760px) 100vw, 420px"
+                  alt="What to know when sourcing agricultural products in Vietnam" width="800" height="500"
+                  loading="lazy" decoding="async"></a>
+              <div class="vs-ncard__body">
+                <div class="vs-ncard__meta"><b>Insights</b><span><svg class="vs-ico" viewBox="0 0 24 24"
+                      aria-hidden="true" focusable="false">
+                      <rect x="3" y="4" width="18" height="18" rx="2" />
+                      <path d="M16 2v4M8 2v4M3 10h18" />
+                    </svg><time datetime="2026-10-12">October 12, 2026</time></span></div>
+                <h3><a href="./tin-tuc/tim-kiem-nguon-cung-nong-san-tai-viet-nam/index.html">What to know when sourcing agricultural products in Vietnam</a></h3>
+                <p>Finding the right supplier is the most important step of any produce order. Here is what international buyers should prepare before they start.</p><a class="vs-textlink"
+                  href="./tin-tuc/tim-kiem-nguon-cung-nong-san-tai-viet-nam/index.html">Read more<svg class="vs-ico"
+                    viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg></a>
+              </div>
+            </article>
+            <article class="vs-ncard" data-reveal style="--d:0.2s"><a class="vs-ncard__img"
+                href="./tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/index.html" tabindex="-1"><img
+                  src="./assets/img/news-quality-800.webp"
+                  srcset="./assets/img/news-quality-480.webp 480w, ./assets/img/news-quality-800.webp 800w"
+                  sizes="(max-width:760px) 100vw, 420px" alt="The role of quality control in agricultural exports"
+                  width="800" height="500" loading="lazy" decoding="async"></a>
+              <div class="vs-ncard__body">
+                <div class="vs-ncard__meta"><b>Quality</b><span><svg class="vs-ico" viewBox="0 0 24 24"
+                      aria-hidden="true" focusable="false">
+                      <rect x="3" y="4" width="18" height="18" rx="2" />
+                      <path d="M16 2v4M8 2v4M3 10h18" />
+                    </svg><time datetime="2026-10-02">October 2, 2026</time></span></div>
+                <h3><a href="./tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/index.html">The role of quality control in agricultural exports</a></h3>
+                <p>Quality control is not just a final inspection but a continuous process from procurement to delivery. It is the foundation of a long-term partnership.</p><a class="vs-textlink"
+                  href="./tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/index.html">Read more<svg
+                    class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg></a>
+              </div>
+            </article>
+          </div>
+          <div class="vs-news__more"><a class="vs-btn vs-btn--outline" href="./tin-tuc/index.html">View all news<svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg></a></div>
+        </div>
+      </section>
+
+      <section class="vs-quote" id="yeu-cau-bao-gia">
+        <svg class="vs-curve vs-curve--top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 0H1440V6C1100 62 700 66 0 22Z" fill="#f6f5e9" />
+          <path d="M0 22c700 44 1100 40 1440-16" fill="none" stroke="#e9d77a" stroke-width="2" opacity=".75"
+            vector-effect="non-scaling-stroke" />
+        </svg>
+        <div class="vs-wrap vs-quote__in">
+          <div data-reveal>
+            <p class="vs-eyebrow vs-eyebrow--gold">Request a Quote</p>
+            <h2 class="vs-h2 vs-h2--light">Request a Quotation</h2>
+            <p class="vs-quote__intro">Tell us what you need. The VIETSPICES team will review your request and discuss a suitable supply solution.</p>
+            <div class="vs-contacts">
+              <a href="tel:0917176828"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" />
+                </svg><span><small>Hotline</small><b>0917 176 828</b></span></a>
+              <a href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer"><svg class="vs-ico"
+                  viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg><span><small>WhatsApp</small><b>+84 971 337 387</b></span></a>
+              <a href="mailto:dqt@gammagroup.vn"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true"
+                  focusable="false">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-10 6L2 7" />
+                </svg><span><small>Email</small><b>dqt@gammagroup.vn</b></span></a>
+            </div>
+            <p class="vs-quote__zalo">Our Zalo channel is being updated. In the meantime, please reach us by hotline or WhatsApp for the fastest support.</p>
+          </div>
+          <form class="vs-form" novalidate data-reveal>
+            <div class="vs-form__grid">
+              <div class="vs-field"><label for="quote-full-name">Full name *</label><input id="quote-full-name"
+                  name="full_name" autocomplete="name" placeholder="John Smith"></div>
+              <div class="vs-field"><label for="quote-company">Company name</label><input id="quote-company"
+                  name="company" autocomplete="organization" placeholder="Your company"></div>
+              <div class="vs-field"><label for="quote-country">Country</label><input id="quote-country" name="country"
+                  autocomplete="country-name" placeholder="e.g. South Korea"></div>
+              <div class="vs-field"><label for="quote-email">Email *</label><input id="quote-email" name="email"
+                  type="email" autocomplete="email" placeholder="email@company.com"></div>
+              <div class="vs-field"><label for="quote-phone">Phone / WhatsApp</label><input id="quote-phone"
+                  name="phone" type="tel" autocomplete="tel" placeholder="+84 ..."></div>
+              <div class="vs-field"><label for="quote-product">Product of interest *</label><select id="quote-product"
+                  name="product">
+                  <option value="">Select a product</option>
+                  <option value="Gừng tươi">Fresh Ginger</option>
+                  <option value="Tỏi">Garlic</option>
+                  <option value="Quế">Cinnamon</option>
+                  <option value="Hoa hồi">Star Anise</option>
+                  <option value="Ớt">Chili</option>
+                  <option value="Nghệ">Turmeric</option>
+                  <option value="Sản phẩm khác">Other products</option>
+                </select></div>
+              <div class="vs-field"><label for="quote-quantity">Estimated quantity</label><input id="quote-quantity"
+                  name="quantity" placeholder="e.g. one 20ft container"></div>
+              <div class="vs-field"><label for="quote-packaging">Packaging specification</label><input id="quote-packaging"
+                  name="packaging" placeholder="e.g. 20 kg mesh bags"></div>
+              <div class="vs-field vs-field--full"><label for="quote-message">Your requirements *</label><textarea
+                  id="quote-message" name="message"
+                  placeholder="Describe the products, quantity and expected delivery time..."></textarea></div>
+            </div>
+            <div class="vs-form__foot">
+              <p>Your information is used to discuss your supply request. Please call our hotline if you need immediate assistance.</p><button type="submit" class="vs-btn vs-btn--green">Send Inquiry<svg class="vs-ico"
+                  viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor" />
+                  <path d="M22 2 11 13" />
+                </svg></button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <dialog class="vs-lightbox" id="vs-gallery" data-base="./assets/img/" aria-label="Image gallery">
+      <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+      <div class="vs-lightbox__bar"><span data-gallery-caption></span>
+        <div>
+          <button type="button" data-gallery-prev aria-label="Previous image"><svg class="vs-ico" viewBox="0 0 24 24"
+              aria-hidden="true" focusable="false">
+              <path d="M19 12H5" />
+              <path d="m12 19-7-7 7-7" />
+            </svg></button>
+          <button type="button" data-gallery-next aria-label="Next image"><svg class="vs-ico" viewBox="0 0 24 24"
+              aria-hidden="true" focusable="false">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg></button>
+          <button type="button" data-gallery-close aria-label="Close"><svg class="vs-ico" viewBox="0 0 24 24"
+              aria-hidden="true" focusable="false">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg></button>
+        </div>
+      </div>
+    </dialog>
+    <footer class="vs-footer">
+      <div class="vs-wrap vs-footer__grid">
+        <div>
+          <a class="vs-footer__brand" href="./index.html"><img src="./images/logoVietSpices.png" alt="VIETSPICES logo"
+              width="76" height="76" loading="lazy"><span><b>VIETSPICES</b><span>Gamma FTA Vietnam</span></span></a>
+          <p>Your supply partner for Vietnamese agricultural products and spices in international markets: sourcing, processing, packaging, quality control and export support.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./gioi-thieu/index.html">About</a></li>
+            <li><a href="./san-pham/index.html">Products</a></li>
+            <li><a href="./dich-vu/index.html">Services</a></li>
+            <li><a href="./thi-truong-xuat-khau/index.html">Export Markets</a></li>
+            <li><a href="./tin-tuc/index.html">News</a></li>
+            <li><a href="./lien-he/index.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Products</h3>
+          <ul>
+            <li><a href="./san-pham/gung-tuoi/index.html">Fresh Ginger</a></li>
+            <li><a href="./san-pham/toi/index.html">Garlic</a></li>
+            <li><a href="./san-pham/que/index.html">Cinnamon</a></li>
+            <li><a href="./san-pham/hoa-hoi/index.html">Star Anise</a></li>
+            <li><a href="./san-pham/ot/index.html">Chili</a></li>
+            <li><a href="./san-pham/nghe/index.html">Turmeric</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact Information</h3>
+          <p class="vs-footer__company">GAMMA FTA VIETNAM JOINT STOCK COMPANY</p>
+          <ul>
+            <li><a href="mailto:dqt@gammagroup.vn"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true"
+                  focusable="false">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-10 6L2 7" />
+                </svg>dqt@gammagroup.vn</a></li>
+            <li><a href="tel:0917176828"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" />
+                </svg>Hotline: 0917 176 828</a></li>
+            <li><a href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer"><svg class="vs-ico"
+                  viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg>WhatsApp: +84 971 337 387</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="vs-footer__bottom">
+        <div class="vs-wrap">
+          <p>Copyright © 2026 VIETSPICES. All rights reserved.</p>
+          <p>GAMMA FTA VIETNAM JOINT STOCK COMPANY</p>
+        </div>
+      </div>
+    </footer>
+    <div class="vs-float">
+      <a class="vs-float__phone" href="tel:0917176828" aria-label="Call hotline 0917 176 828"><span class="vs-float__media"><img class="vs-float__img" src="./images/floating/icon-dien-thoai.png" alt="" width="48" height="48"></span><span class="vs-float__tip">Hotline 0917 176 828</span></a>
+      <a class="vs-float__wa" href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer"
+        aria-label="Message us on WhatsApp +84 971 337 387"><span class="vs-float__media"><img class="vs-float__img" src="./images/floating/icon-whatsapp.png" alt="" width="48" height="48"></span><span class="vs-float__tip">WhatsApp +84 971 337 387</span></a>
+      <button type="button" class="vs-float__zalo" aria-label="Contact via Zalo"><img src="./assets/img/zalo.webp"
+          alt="Zalo" width="50" height="50" loading="lazy"><span class="vs-float__tip">Zalo</span></button>
+    </div>
+  </div>
+
+  <script src="./assets/site.js"></script>
+  <script src="./popup.js"></script>
+  <script src="./assets/js/vs.js"></script>
+</body>
+
+</html>

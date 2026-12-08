@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+  <meta charset="utf-8">
+  <link href="../../../images/logoVietSpices.png" rel="icon" type="image/png">
+  <link href="../../../images/logoVietSpices.png" rel="apple-touch-icon">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>농산물 수출의 품질 관리 | VIETSPICES</title>
+  <meta content="품질 관리는 마지막 검사에 그치지 않고 구매부터 납품까지 이어지는 과정입니다. 이는 장기 협력의 토대입니다." name="description">
+  <meta content="index, follow" name="robots">
+  <meta content="VIETSPICES" property="og:site_name">
+  <meta content="article" property="og:type">
+  <meta content="농산물 수출의 품질 관리 | VIETSPICES" property="og:title">
+  <meta content="품질 관리는 마지막 검사에 그치지 않고 구매부터 납품까지 이어지는 과정입니다. 이는 장기 협력의 토대입니다." property="og:description">
+  <meta content="https://viet-spice-link.base44.app/assets/images/e3369270f_generated_1a95ed11.p-ae807b0659.png" property="og:image">
+  <meta content="summary_large_image" name="twitter:card">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet">
+  
+  <link href="../../../assets/index-v3GAn0Ea.css" rel="stylesheet">
+  <script type="module">
+   if (window.self === window.top) {
+  let lastPath = "";
+  // The visitor's analytics_storage choice from window.__b44Consent; null until one is known.
+  let consentGranted = null;
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  // Same rules as @base44/sdk analytics. Read on every send: the server sets the meta.
+  function analyticsMode() {
+    const meta = document.querySelector('meta[name="base44-analytics"]');
+    return meta ? meta.getAttribute("content") : null;
+  }
+  function deniedBefore() {
+    try {
+      return window.localStorage.getItem("base44_analytics_denied") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+  function mayTrack() {
+    const mode = analyticsMode();
+    if (mode === "off") return false;
+    if (mode === "consent") return consentGranted === true;
+    if (mode === "on") return consentGranted === null ? !deniedBefore() : consentGranted;
+    return true;
+  }
+  function trackPageView() {
+    if (!mayTrack()) return;
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "6aec5c4b48b9d55f3afecf24";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  // A module script runs after the head's classic scripts, so the listener exists by now.
+  // Without it, "consent" never sends and "on" relies on the saved Decline only.
+  try {
+    if (window.__b44Consent) {
+      window.__b44Consent.on(
+        "analytics_storage",
+        function () {
+          consentGranted = true;
+          trackPageView();
+        },
+        function () {
+          consentGranted = false;
+          // A later grant sends the page the visitor is on, even one they saw before.
+          lastPath = "";
+        }
+      );
+    }
+  } catch (e) {}
+  trackPageView();
+}
+  </script>
+  <meta content="on" name="base44-analytics">
+  <script id="b44-consent-listener">
+   (function () {
+  if (window.__b44Consent) return;
+  var state = {};
+  var listeners = [];
+  function notify(listener) {
+    try {
+      (state[listener.category] === "granted" ? listener.grant : listener.revoke)();
+    } catch (e) {}
+  }
+  function read(entry) {
+    if (!entry || entry[0] !== "consent" || entry[1] !== "update" || !entry[2]) return;
+    for (var category in entry[2]) {
+      state[category] = entry[2][category];
+      for (var i = 0; i < listeners.length; i++) {
+        if (listeners[i].category === category) notify(listeners[i]);
+      }
+    }
+  }
+  var dataLayer = (window.dataLayer = window.dataLayer || []);
+  // The banner may have restored the visitor's saved choice before this script ran.
+  for (var i = 0; i < dataLayer.length; i++) read(dataLayer[i]);
+  var push = dataLayer.push;
+  dataLayer.push = function () {
+    var result = push.apply(dataLayer, arguments);
+    for (var j = 0; j < arguments.length; j++) read(arguments[j]);
+    return result;
+  };
+  window.__b44Consent = {
+    on: function (category, grant, revoke) {
+      var listener = { category: category, grant: grant, revoke: revoke };
+      listeners.push(listener);
+      if (category in state) notify(listener);
+    },
+  };
+})();
+  </script>
+  <meta content="on" data-source="default" name="base44-visitor-tracking">
+  <script id="b44-visitor-tracking">
+   (function () {
+  try {
+    if (window.top !== window) return;
+    var CONSENT_CATEGORY = "analytics_storage";
+    var attributes = "; Path=/; Secure; SameSite=Lax";
+    var keep = "; Max-Age=2592000" + attributes;
+    // Read now: the app's router may drop ?ref= before the visitor consents.
+    var referrerId = new URLSearchParams(window.location.search).get("ref");
+    var referrerOrigin = document.referrer && new URL(document.referrer).origin;
+    function write() {
+      if (referrerId && /^[0-9a-f]{24}$/i.test(referrerId)) {
+        document.cookie = "base44_referrer_id=" + referrerId + keep;
+      }
+      // First touch: a return from a sign-in or checkout page must not replace who sent the visitor.
+      var hasOrigin = /(?:^|;\s*)base44_referrer_origin=/.test(document.cookie);
+      if (!hasOrigin && /^https?:\/\//.test(referrerOrigin) && referrerOrigin !== window.location.origin) {
+        document.cookie = "base44_referrer_origin=" + referrerOrigin + keep;
+      }
+    }
+    function clear() {
+      document.cookie = "base44_referrer_id=; Max-Age=0" + attributes;
+      document.cookie = "base44_referrer_origin=; Max-Age=0" + attributes;
+    }
+    var meta = document.querySelector('meta[name="base44-visitor-tracking"]');
+    var signal = navigator.globalPrivacyControl;
+    // Global Privacy Control opts the visitor out of tracking Base44 turned on by default.
+    var optOut = meta && meta.getAttribute("data-source") === "default" && signal;
+    if (meta && meta.getAttribute("data-privacy-signals") === "honor") {
+      optOut = signal || navigator.doNotTrack === "1";
+    }
+    if (optOut) {
+      clear();
+    } else if (meta && meta.content === "consent") {
+      window.__b44Consent.on(CONSENT_CATEGORY, write, clear);
+    } else {
+      write();
+    }
+  } catch (e) {}
+})();
+  </script>
+  <meta content="yes" name="mobile-web-app-capable">
+  <meta content="black" name="apple-mobile-web-app-status-bar-style">
+  <meta content="VIETSPICES" name="apple-mobile-web-app-title">
+  
+<script type="application/ld+json" id="page-schema">{"@context":"https://schema.org","@type":"BlogPosting","headline":"농산물 수출에서 품질 관리의 역할","description":"품질 관리는 마지막 검사에 그치지 않고 구매부터 납품까지 이어지는 과정입니다. 이는 장기 협력의 토대입니다.","image":"https://viet-spice-link.base44.app/assets/images/e3369270f_generated_1a95ed11.p-ae807b0659.png","datePublished":"2026-10-02","author":{"@type":"Organization","name":"VIETSPICES"},"publisher":{"@type":"Organization","name":"VIETSPICES"},"inLanguage":"ko"}</script>  <link rel="stylesheet" href="../../../popup.css">
+  <link rel="stylesheet" href="../../../assets/css/vs.css">
+  <meta name="theme-color" content="#05391f">
+  <script>document.documentElement.classList.add("vs-js")</script>
+
+  <meta property="og:url" content="https://viet-spice-link.base44.app/ko/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/">
+  <link rel="canonical" href="https://viet-spice-link.base44.app/ko/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/">
+  <link rel="alternate" hreflang="en" href="https://viet-spice-link.base44.app/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/">
+  <link rel="alternate" hreflang="vi" href="https://viet-spice-link.base44.app/vi/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://viet-spice-link.base44.app/zh/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/">
+  <link rel="alternate" hreflang="ko" href="https://viet-spice-link.base44.app/ko/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/">
+  <link rel="alternate" hreflang="ja" href="https://viet-spice-link.base44.app/ja/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/">
+  <link rel="alternate" hreflang="x-default" href="https://viet-spice-link.base44.app/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;family=Noto+Serif+KR:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script>window.VSP_LANG="ko";window.VSP_I18N={"illustration":"(예시 이미지)","shot1":"덩굴에 달린 푸른 후추","shot2":"아침 햇살 속 경작지 언덕","shot3":"원료 산지의 재배 농장","shot4":"항구의 컨테이너선","count":"전체 {total}개 중 {n}개 제품 표시","prevPage":"이전 페이지","page":"{n}페이지","nextPage":"다음 페이지","zalo":"Zalo 채널은 업데이트 중입니다. 그동안 핫라인이나 WhatsApp으로 연락해 주시면 가장 빠르게 도와드리겠습니다.","formNotice":"요청해 주셔서 감사합니다! (로컬 정적 HTML/CSS/JS 버전 — 실제 데이터를 전송하려면 백엔드 또는 API 연결이 필요합니다.)"};</script>
+</head>
+ <body>
+  <div id="root"><div class="flex min-h-screen flex-col bg-cream font-body text-forest"><a class="vs-skip" href="#main-content">본문 바로가기</a>
+<header class="vs-header">
+ <div class="vs-wrap vs-header__in">
+  <a class="vs-brand" href="../../index.html" aria-label="VIETSPICES – 홈"><img class="vs-brand__mark" src="../../../images/logoVietSpices.png" alt="VIETSPICES 로고" width="52" height="52"><span class="vs-brand__name">VIETSPICES</span></a>
+  <nav class="vs-nav" aria-label="주 메뉴"><div class="vs-nav__item"><a class="vs-nav__link" href="../../index.html">홈</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../../gioi-thieu/index.html">회사 소개</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../../san-pham/index.html">제품<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../../san-pham/gung-tuoi/index.html">생강</a><a href="../../san-pham/toi/index.html">마늘</a><a href="../../san-pham/que/index.html">계피</a><a href="../../san-pham/hoa-hoi/index.html">팔각</a><a href="../../san-pham/ot/index.html">고추</a><a href="../../san-pham/nghe/index.html">강황</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" href="../../dich-vu/index.html">서비스<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../../dich-vu/tim-kiem-nguon-cung-ung/index.html">공급처 발굴</a><a href="../../dich-vu/gia-cong-va-dong-goi/index.html">가공 및 포장</a><a href="../../dich-vu/giam-sat-quan-ly-chat-luong/index.html">품질 감독 및 관리</a><a href="../../dich-vu/ho-tro-xuat-khau-logistics/index.html">수출 및 물류 지원</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" href="../../thi-truong-xuat-khau/index.html">수출 시장</a></div><div class="vs-nav__item"><a class="vs-nav__link is-active" href="../../tin-tuc/index.html">뉴스</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../../lien-he/index.html">문의하기</a></div></nav>
+  <div class="vs-tools">
+   <div class="vs-lang">
+            <button type="button" class="vs-lang__btn" aria-expanded="false" aria-label="언어 선택"><img src="../../../assets/img/flag-kr.webp" alt="" width="24" height="17"><span>KO</span><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="vs-lang__menu" hidden><ul aria-label="언어 목록"><li><a class="vs-lang__opt" href="../../../tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/index.html" hreflang="en" lang="en" data-lang="en"><svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" fill="#012169"/><path d="m0 0 24 17M24 0 0 17" stroke="#fff" stroke-width="3.4"/><path d="m0 0 24 17M24 0 0 17" stroke="#C8102E" stroke-width="1.4"/><path d="M12 0v17M0 8.5h24" stroke="#fff" stroke-width="5.4"/><path d="M12 0v17M0 8.5h24" stroke="#C8102E" stroke-width="3.2"/></svg><span>English</span><small>EN</small></a></li><li><a class="vs-lang__opt" href="../../../vi/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/index.html" hreflang="vi" lang="vi" data-lang="vi"><img src="../../../assets/img/flag-vn.webp" alt="" width="24" height="17" loading="lazy"><span>Tiếng Việt</span><small>VI</small></a></li><li><a class="vs-lang__opt" href="../../../zh/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/index.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="../../../assets/img/flag-cn.webp" alt="" width="24" height="17" loading="lazy"><span>中文</span><small>ZH</small></a></li><li><a class="vs-lang__opt" href="./index.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true"><img src="../../../assets/img/flag-kr.webp" alt="" width="24" height="17" loading="lazy"><span>한국어</span><small>KO</small></a></li><li><a class="vs-lang__opt" href="../../../ja/tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/index.html" hreflang="ja" lang="ja" data-lang="ja"><img src="../../../assets/img/flag-jp.webp" alt="" width="24" height="17" loading="lazy"><span>日本語</span><small>JA</small></a></li></ul></div>
+          </div>
+   <a class="vs-header__cta btn-quote-vs" data-vsp-open-popup href="../../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>견적 요청</a>
+   <button type="button" class="vs-burger" aria-label="메뉴 열기" aria-expanded="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+ </div>
+ <nav class="vs-drawer" aria-label="모바일 메뉴" hidden><a href="../../index.html">홈</a><a href="../../gioi-thieu/index.html">회사 소개</a><a href="../../san-pham/index.html">제품</a><div class="vs-drawer__sub"><a href="../../san-pham/gung-tuoi/index.html">생강</a><a href="../../san-pham/toi/index.html">마늘</a><a href="../../san-pham/que/index.html">계피</a><a href="../../san-pham/hoa-hoi/index.html">팔각</a><a href="../../san-pham/ot/index.html">고추</a><a href="../../san-pham/nghe/index.html">강황</a></div><a href="../../dich-vu/index.html">서비스</a><div class="vs-drawer__sub"><a href="../../dich-vu/tim-kiem-nguon-cung-ung/index.html">공급처 발굴</a><a href="../../dich-vu/gia-cong-va-dong-goi/index.html">가공 및 포장</a><a href="../../dich-vu/giam-sat-quan-ly-chat-luong/index.html">품질 감독 및 관리</a><a href="../../dich-vu/ho-tro-xuat-khau-logistics/index.html">수출 및 물류 지원</a></div><a href="../../thi-truong-xuat-khau/index.html">수출 시장</a><a href="../../tin-tuc/index.html" aria-current="page">뉴스</a><a href="../../lien-he/index.html">문의하기</a><a class="vs-btn vs-btn--ivory" data-vsp-open-popup href="../../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>견적 및 카탈로그 요청</a></nav>
+</header><main id="main-content" class="flex-1"><article><section class="bg-cream pt-8 pb-10"><div class="container-page"><nav aria-label="현재 위치" class="flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.16em]"><a class="text-forest/50 transition-colors hover:text-gold" href="../../index.html" data-discover="true">홈</a><span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-3 w-3 text-forest/25"><path d="m9 18 6-6-6-6"></path></svg><a class="text-forest/50 transition-colors hover:text-gold" href="../../tin-tuc/index.html" data-discover="true">뉴스</a></span><span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-3 w-3 text-forest/25"><path d="m9 18 6-6-6-6"></path></svg><span class="text-forest">품질</span></span></nav><div class="mt-7 max-w-3xl"><span class="rounded-full bg-gold/12 px-3 py-1 text-[9.5px] font-semibold uppercase tracking-[0.18em] text-gold">품질</span><h1 class="mt-5 font-heading text-[28px] leading-[1.2] text-forest sm:text-[38px]">농산물 수출에서 품질 관리의 역할</h1><div class="mt-4 flex flex-wrap items-center gap-5 text-[11px] text-forest/45"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days h-3.5 w-3.5"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></svg>2026년 10월 2일</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock h-3.5 w-3.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>읽는 시간 4분</span></div></div></div></section><div class="container-page"><div class="overflow-hidden rounded-2xl"><span class="inline-block relative h-[260px] w-full object-cover sm:h-[420px]" data-base44-image="" data-base44-image-src="../../../assets/images/e3369270f_generated_1a95ed11.p-ae807b0659.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../../assets/images/e3369270f_generated_1a95ed11.p-62cb6e0dcd.png" srcset="../../../assets/images/e3369270f_generated_1a95ed11.p-62cb6e0dcd.png 1x, ../../../assets/images/e3369270f_generated_1a95ed11.p-ae807b0659.png 2x, ../../../assets/images/e3369270f_generated_1a95ed11.p-ae807b0659.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="농산물 수출에서 품질 관리의 역할"></span></span></div></div><section class="py-14 md:py-16"><div class="container-page"><div class="mx-auto max-w-3xl space-y-5"><p class="text-[14.5px] leading-[1.8] text-forest/70">농산물 수출에서 상품 품질은 판매자와 구매자 모두의 신용에 직접 영향을 미칩니다. 규격에 맞지 않는 한 번의 선적이 유통 계획을 중단시키고 후속 주문에도 영향을 줄 수 있습니다.</p><h2 class="pt-3 font-heading text-[22px] leading-snug text-forest">원료 입고 단계부터 관리</h2><p class="text-[14.5px] leading-[1.8] text-forest/70">구매 시점에 원료를 평가하면 수분, 크기, 색상, 이물질 문제를 조기에 발견할 수 있습니다. 가장 중요한 단계이지만 구매가 급할 때 자주 생략됩니다.</p><h2 class="pt-3 font-heading text-[22px] leading-snug text-forest">가공·포장 과정의 관리</h2><p class="text-[14.5px] leading-[1.8] text-forest/70">1차 가공과 포장 단계는 요건에서 벗어나기 쉬운 구간입니다. 이 과정을 면밀히 관리하면 포장 규격, 중량, 라벨이 합의대로 유지됩니다.</p><h2 class="pt-3 font-heading text-[22px] leading-snug text-forest">납품 전 검사</h2><p class="text-[14.5px] leading-[1.8] text-forest/70">마지막 점검은 수출 전에 상품이 준비되었는지 확인합니다. 바이어와 공급업체가 선적의 주요 사항을 다시 확인하기에도 좋은 시점입니다.</p><p class="text-[14.5px] leading-[1.8] text-forest/70">VIETSPICES는 합의된 기준에 따른 품질 모니터링을 지원하여 수출 상품 준비 과정의 위험을 줄입니다.</p></div><div class="mx-auto mt-10 flex max-w-3xl flex-wrap items-center justify-between gap-4 border-t border-forest/10 pt-6"><a class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-leaf transition-colors hover:text-gold" href="../../tin-tuc/index.html" data-discover="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left h-3.5 w-3.5"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>뉴스 목록으로</a><p class="text-[11px] text-forest/40">카테고리: 품질</p></div></div></section><section class="bg-cream py-14 md:py-16"><div class="container-page"><h2 class="font-heading text-[22px] text-forest sm:text-[26px]">관련 기사</h2><div class="mt-8 grid gap-6 md:grid-cols-2"><div class="" style="opacity: 1; transform: none;"><a class="group flex h-full flex-col overflow-hidden rounded-2xl border border-forest/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_24px_50px_-36px_rgba(6,75,47,0.5)] sm:flex-row" href="../../tin-tuc/tiem-nang-xuat-khau-gia-vi-viet-nam/index.html" data-discover="true"><div class="aspect-[16/10] w-full overflow-hidden sm:aspect-auto sm:w-[190px] sm:shrink-0"><span class="inline-block relative h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" data-base44-image="" data-base44-image-src="../../../assets/images/9b152c8b1_generated_5a094caf.p-951ae54dbc.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../../assets/images/9b152c8b1_generated_5a094caf.p-b4a57f6061.png" srcset="../../../assets/images/9b152c8b1_generated_5a094caf.p-b4a57f6061.png 1x, ../../../assets/images/9b152c8b1_generated_5a094caf.p-951ae54dbc.png 2x, ../../../assets/images/9b152c8b1_generated_5a094caf.p-951ae54dbc.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="해외 시장에서 베트남 향신료의 수출 잠재력"></span></span></div><div class="p-5"><span class="text-[9.5px] font-semibold uppercase tracking-[0.16em] text-gold">시장</span><h3 class="mt-2 font-heading text-[17px] leading-snug text-forest">해외 시장에서 베트남 향신료의 수출 잠재력</h3><p class="mt-2 text-[12px] leading-relaxed text-forest/55">베트남 향신료는 고유한 풍미와 다양한 원료 덕분에 해외 바이어의 관심이 높아지고 있습니다. 이러한 잠재력을 만드는 요인을 살펴봅니다.</p></div></a></div><div class="" style="opacity: 1; transform: none;"><a class="group flex h-full flex-col overflow-hidden rounded-2xl border border-forest/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_24px_50px_-36px_rgba(6,75,47,0.5)] sm:flex-row" href="../../tin-tuc/tim-kiem-nguon-cung-nong-san-tai-viet-nam/index.html" data-discover="true"><div class="aspect-[16/10] w-full overflow-hidden sm:aspect-auto sm:w-[190px] sm:shrink-0"><span class="inline-block relative h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" data-base44-image="" data-base44-image-src="../../../assets/images/2e085a49b_generated_0b2b3007.p-d55c633c6c.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../../assets/images/2e085a49b_generated_0b2b3007.p-84288b8c56.png" srcset="../../../assets/images/2e085a49b_generated_0b2b3007.p-84288b8c56.png 1x, ../../../assets/images/2e085a49b_generated_0b2b3007.p-d55c633c6c.png 2x, ../../../assets/images/2e085a49b_generated_0b2b3007.p-d55c633c6c.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="베트남에서 농산물 공급처를 찾을 때 알아야 할 점"></span></span></div><div class="p-5"><span class="text-[9.5px] font-semibold uppercase tracking-[0.16em] text-gold">노하우</span><h3 class="mt-2 font-heading text-[17px] leading-snug text-forest">베트남에서 농산물 공급처를 찾을 때 알아야 할 점</h3><p class="mt-2 text-[12px] leading-relaxed text-forest/55">적합한 공급업체를 찾는 일은 모든 농산물 주문에서 가장 중요한 단계입니다. 해외 바이어가 시작 전에 준비해야 할 내용을 정리했습니다.</p></div></a></div></div></div></section></article><section id="yeu-cau-bao-gia" class="section-y bg-cream"><div class="container-page grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14"><div><div class="" style="opacity: 1; transform: none;"><span class="eyebrow">견적 문의</span><h2 class="mt-5 font-heading text-[27px] leading-[1.2] text-forest sm:text-[34px]">견적 요청하기</h2><p class="mt-4 text-[14px] leading-relaxed text-forest/65">필요하신 내용을 알려 주세요. VIETSPICES 팀이 접수한 뒤 적합한 공급 방안을 상담해 드립니다.</p></div><div class="" style="opacity: 1; transform: none;"><div class="mt-8 space-y-3"><a href="tel:0917176828" class="group flex items-center gap-4 rounded-xl border border-forest/10 bg-white px-5 py-4 transition-all duration-300 hover:border-gold/40 hover:shadow-[0_18px_40px_-32px_rgba(6,75,47,0.6)]"><span class="flex h-10 w-10 items-center justify-center rounded-lg bg-leaf/10 text-leaf transition-colors group-hover:bg-leaf group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone h-4 w-4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></span><span class="flex flex-col leading-tight"><span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-forest/45">핫라인</span><span class="mt-1 text-[13.5px] font-medium text-forest">0917 176 828</span></span></a><a href="https://wa.me/84971337387" target="_blank" rel="noreferrer" class="group flex items-center gap-4 rounded-xl border border-forest/10 bg-white px-5 py-4 transition-all duration-300 hover:border-gold/40 hover:shadow-[0_18px_40px_-32px_rgba(6,75,47,0.6)]"><span class="flex h-10 w-10 items-center justify-center rounded-lg bg-leaf/10 text-leaf transition-colors group-hover:bg-leaf group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle h-4 w-4"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg></span><span class="flex flex-col leading-tight"><span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-forest/45">WhatsApp</span><span class="mt-1 text-[13.5px] font-medium text-forest">+84 971 337 387</span></span></a><a href="mailto:dqt@gammagroup.vn" class="group flex items-center gap-4 rounded-xl border border-forest/10 bg-white px-5 py-4 transition-all duration-300 hover:border-gold/40 hover:shadow-[0_18px_40px_-32px_rgba(6,75,47,0.6)]"><span class="flex h-10 w-10 items-center justify-center rounded-lg bg-leaf/10 text-leaf transition-colors group-hover:bg-leaf group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail h-4 w-4"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></span><span class="flex flex-col leading-tight"><span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-forest/45">이메일</span><span class="mt-1 text-[13.5px] font-medium text-forest">dqt@gammagroup.vn</span></span></a></div><p class="mt-5 text-[11.5px] leading-relaxed text-forest/45">Zalo 채널은 업데이트 중입니다. 그동안 핫라인이나 WhatsApp으로 연락해 주시면 가장 빠르게 도와드리겠습니다.</p></div></div><div class="" style="opacity: 1; transform: none;"><form novalidate="" class="rounded-2xl border border-forest/10 bg-white p-6 shadow-[0_24px_70px_-46px_rgba(6,75,47,0.55)] sm:p-8"><div class="grid gap-5 sm:grid-cols-2"><div><label class="field-label" for="quote-full-name">이름 *</label><input id="quote-full-name" class="field-input" placeholder="홍길동" aria-invalid="false" value=""></div><div><label class="field-label" for="quote-company">회사명</label><input id="quote-company" class="field-input" placeholder="기업명" value=""></div><div><label class="field-label" for="quote-country">국가</label><input id="quote-country" class="field-input" placeholder="예: 대한민국" value=""></div><div><label class="field-label" for="quote-email">이메일 *</label><input id="quote-email" type="email" class="field-input" placeholder="email@company.com" aria-invalid="false" value=""></div><div><label class="field-label" for="quote-phone">전화번호 / WhatsApp</label><input id="quote-phone" class="field-input" placeholder="+84 ..." value=""></div><div><label class="field-label" for="quote-product">관심 제품 *</label><select id="quote-product" class="field-input" aria-invalid="false"><option value="">제품 선택</option><option value="Gừng tươi">생강</option><option value="Tỏi">마늘</option><option value="Quế">계피</option><option value="Hoa hồi">팔각</option><option value="Ớt">고추</option><option value="Nghệ">강황</option><option value="Sản phẩm khác">기타 제품</option></select></div><div><label class="field-label" for="quote-quantity">예상 수량</label><input id="quote-quantity" class="field-input" placeholder="예: 20ft 컨테이너 1개" value=""></div><div><label class="field-label" for="quote-packaging">포장 규격</label><input id="quote-packaging" class="field-input" placeholder="예: 20 kg 망 포대" value=""></div><div class="sm:col-span-2"><label class="field-label" for="quote-message">문의 내용 *</label><textarea id="quote-message" class="field-input min-h-[120px] resize-y" placeholder="필요한 제품, 수량, 희망 납기를 적어 주세요..." aria-invalid="false"></textarea></div></div><div class="mt-7 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between"><p class="text-[11.5px] leading-relaxed text-forest/50">입력하신 정보는 공급 요청 상담에 사용됩니다. 즉시 도움이 필요하시면 핫라인으로 연락해 주세요.</p><button type="submit" class="btn-primary w-full shrink-0 disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto">문의 보내기<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send h-3.5 w-3.5"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg></button></div></form></div></div></section></main><footer class="vs-footer">
+ <div class="vs-wrap vs-footer__grid">
+  <div>
+   <a class="vs-footer__brand" href="../../index.html"><img src="../../../images/logoVietSpices.png" alt="VIETSPICES 로고" width="76" height="76" loading="lazy"><span><b>VIETSPICES</b><span>Gamma FTA Vietnam</span></span></a>
+   <p>해외 시장을 위한 베트남 농산물·향신료 공급 파트너. 공급처 연결, 가공, 포장, 품질 관리, 수출 지원을 제공합니다.</p>
+  </div>
+  <div><h3>바로가기</h3><ul><li><a href="../../index.html">홈</a></li><li><a href="../../gioi-thieu/index.html">회사 소개</a></li><li><a href="../../san-pham/index.html">제품</a></li><li><a href="../../dich-vu/index.html">서비스</a></li><li><a href="../../thi-truong-xuat-khau/index.html">수출 시장</a></li><li><a href="../../tin-tuc/index.html">뉴스</a></li><li><a href="../../lien-he/index.html">문의하기</a></li></ul></div>
+  <div><h3>제품</h3><ul><li><a href="../../san-pham/gung-tuoi/index.html">생강</a></li><li><a href="../../san-pham/toi/index.html">마늘</a></li><li><a href="../../san-pham/que/index.html">계피</a></li><li><a href="../../san-pham/hoa-hoi/index.html">팔각</a></li><li><a href="../../san-pham/ot/index.html">고추</a></li><li><a href="../../san-pham/nghe/index.html">강황</a></li></ul></div>
+  <div><h3>연락처</h3><p class="vs-footer__company">GAMMA FTA VIETNAM 주식회사</p>
+   <ul>
+    <li><a href="mailto:dqt@gammagroup.vn"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>dqt@gammagroup.vn</a></li>
+    <li><a href="tel:0917176828"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>핫라인: 0917 176 828</a></li>
+    <li><a href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp: +84 971 337 387</a></li>
+   </ul>
+  </div>
+ </div>
+ <div class="vs-footer__bottom"><div class="vs-wrap"><p>Copyright © 2026 VIETSPICES. All rights reserved.</p><p>GAMMA FTA VIETNAM 주식회사</p></div></div>
+</footer><div class="vs-float">
+ <a class="vs-float__phone" href="tel:0917176828" aria-label="핫라인 0917 176 828 전화하기"><span class="vs-float__media"><img class="vs-float__img" src="../../../images/floating/icon-dien-thoai.png" alt="" width="48" height="48"></span><span class="vs-float__tip">핫라인 0917 176 828</span></a>
+ <a class="vs-float__wa" href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp +84 971 337 387 메시지 보내기"><span class="vs-float__media"><img class="vs-float__img" src="../../../images/floating/icon-whatsapp.png" alt="" width="48" height="48"></span><span class="vs-float__tip">WhatsApp +84 971 337 387</span></a>
+ <button type="button" class="vs-float__zalo" aria-label="Zalo로 문의"><img src="../../../assets/img/zalo.webp" alt="Zalo" width="50" height="50" loading="lazy"><span class="vs-float__tip">Zalo</span></button>
+</div></div></div>
+
+<script src="../../../assets/site.js"></script>
+<script src="../../../popup.js"></script>
+<script src="../../../assets/js/vs.js"></script>
+</body></html>

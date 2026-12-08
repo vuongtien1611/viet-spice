@@ -1,0 +1,175 @@
+{
+  "Gia công và đóng gói | Dịch vụ VIETSPICES": ["Processing & Packaging | VIETSPICES Services", "加工与包装 | VIETSPICES 服务", "가공 및 포장 | VIETSPICES 서비스", "加工・包装｜VIETSPICESのサービス"],
+  "Giám sát và quản lý chất lượng | Dịch vụ VIETSPICES": ["Quality Supervision & Control | VIETSPICES Services", "质量监督与管理 | VIETSPICES 服务", "품질 감독 및 관리 | VIETSPICES 서비스", "品質監督・管理｜VIETSPICESのサービス"],
+  "Hỗ trợ xuất khẩu và logistics | Dịch vụ VIETSPICES": ["Export & Logistics Support | VIETSPICES Services", "出口与物流支持 | VIETSPICES 服务", "수출 및 물류 지원 | VIETSPICES 서비스", "輸出・物流サポート｜VIETSPICESのサービス"],
+  "Tìm kiếm nguồn cung ứng | Dịch vụ VIETSPICES": ["Product Sourcing in Vietnam | VIETSPICES Services", "越南货源开发 | VIETSPICES 服务", "베트남 공급처 발굴 | VIETSPICES 서비스", "ベトナムの調達先開拓｜VIETSPICESのサービス"],
+  "Dịch vụ cung ứng và hỗ trợ xuất khẩu nông sản | VIETSPICES": ["Agricultural Supply & Export Support Services | VIETSPICES", "农产品供应与出口支持服务 | VIETSPICES", "농산물 공급 및 수출 지원 서비스 | VIETSPICES", "農産物の供給・輸出支援サービス | VIETSPICES"],
+  "Giải pháp cung ứng và hỗ trợ xuất khẩu toàn diện của VIETSPICES: tìm kiếm nguồn cung ứng, gia công đóng gói, giám sát chất lượng và hỗ trợ xuất khẩu, logistics.": [
+    "VIETSPICES end-to-end supply and export solutions: product sourcing, processing and packaging, quality supervision, export and logistics support.",
+    "VIETSPICES 一站式供应与出口支持方案：货源开发、加工包装、质量监督、出口与物流支持。",
+    "VIETSPICES의 종합 공급·수출 지원 솔루션: 공급처 발굴, 가공·포장, 품질 감독, 수출 및 물류 지원.",
+    "VIETSPICESの供給・輸出総合支援：調達先開拓、加工・包装、品質監督、輸出・物流サポート。"
+  ],
+  "Hỗ trợ gia công, sơ chế và đóng gói hàng hóa theo quy cách, yêu cầu riêng của từng khách hàng.": [
+    "Processing, pre-processing and packing to each customer's own specifications and requirements.",
+    "按每位客户的规格和专属要求，协助加工、初加工与包装。",
+    "고객별 규격과 요청에 맞춘 가공, 1차 가공, 포장을 지원합니다.",
+    "お客様ごとの仕様・ご要望に合わせた加工、一次処理、包装を支援します。"
+  ],
+  "Tất cả dịch vụ": ["All services", "全部服务", "전체 서비스", "すべてのサービス"],
+  "Giới thiệu dịch vụ": ["Service overview", "服务介绍", "서비스 소개", "サービス概要"],
+  "VIETSPICES hỗ trợ gia công, sơ chế và đóng gói nông sản theo yêu cầu của khách hàng, từ lựa chọn bao bì đến phân loại và hoàn thiện hàng hóa trước khi xuất khẩu.": [
+    "VIETSPICES processes and packs agricultural products to customer requirements, from choosing packaging to grading and finishing the goods before export.",
+    "VIETSPICES 按客户要求协助农产品加工、初加工与包装，涵盖包装选择、分级及出口前的货物整理。",
+    "VIETSPICES는 고객 요청에 맞춰 농산물의 가공·1차 처리·포장을 지원하며, 포장재 선정부터 선별, 수출 전 마무리까지 담당합니다.",
+    "VIETSPICESは、包装資材の選定から選別、輸出前の仕上げまで、お客様のご要望に応じた農産物の加工・包装を支援します。"
+  ],
+  "Chúng tôi phối hợp với các cơ sở xử lý để đảm bảo hàng hóa được chuẩn bị đúng quy cách đã trao đổi, phục vụ cả đơn hàng thử nghiệm và đơn hàng dài hạn.": [
+    "We coordinate with processing facilities so that goods are prepared to the agreed specification, for both trial orders and long-term contracts.",
+    "我们与处理工厂协作，确保货物按约定规格准备，适用于试订单和长期订单。",
+    "가공 시설과 협력하여 협의한 규격대로 상품을 준비하며, 시험 주문과 장기 주문 모두 대응합니다.",
+    "加工施設と連携し、合意した仕様どおりに商品を準備します。試験発注から長期のご注文まで対応します。"
+  ],
+  "Quy trình thực hiện": ["Our process", "实施流程", "진행 절차", "実施の流れ"],
+  "Xác nhận quy cách": ["Confirm specifications", "确认规格", "규격 확정", "仕様の確認"],
+  "Thống nhất tiêu chí phân loại, bao bì và nhãn hàng hóa.": ["Agree grading criteria, packaging and labelling.", "商定分级标准、包装和标签。", "선별 기준, 포장재, 라벨을 합의합니다.", "選別基準、包装、ラベルを取り決めます。"],
+  "Chuẩn bị nguyên liệu": ["Prepare raw materials", "准备原料", "원료 준비", "原料の準備"],
+  "Lựa chọn và làm sạch nguyên liệu theo yêu cầu.": ["Select and clean raw materials as required.", "按要求挑选并清洁原料。", "요청에 따라 원료를 선별·세척합니다.", "ご要望に応じて原料を選定・洗浄します。"],
+  "Thực hiện sơ chế và đóng gói theo quy cách đã thống nhất.": ["Pre-process and pack to the agreed specification.", "按约定规格进行初加工和包装。", "합의한 규격에 따라 1차 가공과 포장을 진행합니다.", "合意した仕様に沿って一次加工と包装を行います。"],
+  "Kiểm tra hoàn thiện": ["Final check", "成品检查", "완제품 검사", "仕上げ検査"],
+  "Rà soát hàng hóa trước khi bàn giao cho đơn vị vận chuyển.": ["Review the goods before handover to the carrier.", "交付承运方前复核货物。", "운송업체에 인계하기 전에 상품을 점검합니다.", "運送会社への引き渡し前に商品を確認します。"],
+  "Dịch vụ khác": ["Other services", "其他服务", "기타 서비스", "その他のサービス"],
+  "Các dịch vụ liên quan": ["Related services", "相关服务", "관련 서비스", "関連サービス"],
+  "Kết nối khách hàng với các nhà cung cấp nông sản phù hợp tại Việt Nam theo nhu cầu về sản phẩm, quy cách và số lượng.": [
+    "Matching customers with suitable agricultural suppliers in Vietnam by product, specification and quantity.",
+    "根据产品、规格和数量需求，为客户对接越南合适的农产品供应商。",
+    "제품, 규격, 수량 요건에 따라 베트남의 적합한 농산물 공급업체와 고객을 연결합니다.",
+    "製品・仕様・数量のご要望に応じて、ベトナムの適切な農産物サプライヤーをご紹介します。"
+  ],
+  "Hỗ trợ kiểm tra, giám sát và theo dõi chất lượng hàng hóa trong quá trình thu mua, xử lý và chuẩn bị giao hàng.": [
+    "Inspecting, supervising and tracking product quality during procurement, processing and delivery preparation.",
+    "在采购、处理和备货过程中协助检验、监督和跟踪货物质量。",
+    "구매, 가공, 출하 준비 과정에서 상품 품질의 검사·감독·추적을 지원합니다.",
+    "調達、処理、出荷準備の過程で、商品の検査・監督・品質確認を支援します。"
+  ],
+  "Đồng hành trong quá trình chuẩn bị hàng hóa, phối hợp xuất khẩu và hỗ trợ logistics theo yêu cầu.": [
+    "Support with cargo preparation, export coordination and logistics on request.",
+    "按需协助备货、出口协调与物流支持。",
+    "상품 준비, 수출 업무 조율, 요청에 따른 물류 지원을 함께합니다.",
+    "出荷準備、輸出手配の調整、ご要望に応じた物流支援を行います。"
+  ],
+
+  "Chất lượng hàng hóa là yếu tố quan trọng trong mỗi đơn hàng xuất khẩu. VIETSPICES hỗ trợ kiểm tra và theo dõi hàng hóa trong suốt quá trình thu mua, xử lý và chuẩn bị giao hàng.": [
+    "Product quality is critical in every export order. VIETSPICES helps inspect and monitor goods throughout procurement, processing and delivery preparation.",
+    "货物质量是每笔出口订单的关键。VIETSPICES 在采购、处理和备货全过程中协助检验和跟踪货物。",
+    "상품 품질은 모든 수출 주문의 핵심 요소입니다. VIETSPICES는 구매, 가공, 출하 준비 전 과정에서 검사와 모니터링을 지원합니다.",
+    "商品の品質は、あらゆる輸出案件の重要な要素です。VIETSPICESは調達、処理、出荷準備の全工程で検査と確認を支援します。"
+  ],
+  "Các bước kiểm tra được thực hiện theo tiêu chí đã thống nhất với khách hàng, giúp phát hiện sớm các vấn đề và hạn chế rủi ro khi hàng đến thị trường đích.": [
+    "Checks follow the criteria agreed with the customer, helping to catch problems early and reduce risk when goods reach the destination market.",
+    "检验按与客户约定的标准执行，有助于及早发现问题，降低货物抵达目的市场时的风险。",
+    "고객과 합의한 기준에 따라 검사를 진행하여 문제를 조기에 발견하고, 상품이 목적지 시장에 도착했을 때의 위험을 줄입니다.",
+    "お客様と合意した基準で検査を行い、問題を早期に発見して、仕向け地到着時のリスクを抑えます。"
+  ],
+  "Thống nhất tiêu chí": ["Agree criteria", "统一标准", "기준 합의", "基準の合意"],
+  "Xác định tiêu chí kiểm tra theo yêu cầu của khách hàng.": ["Define inspection criteria to the customer's requirements.", "按客户要求确定检验标准。", "고객 요청에 따라 검사 기준을 정합니다.", "お客様のご要望に沿って検査基準を定めます。"],
+  "Kiểm tra nguyên liệu": ["Raw material inspection", "原料检验", "원료 검사", "原料検査"],
+  "Đánh giá hàng hóa ngay từ bước thu mua nguyên liệu.": ["Assess goods from the raw material purchasing stage.", "从原料采购环节开始评估货物。", "원료 구매 단계부터 상품을 평가합니다.", "原料調達の段階から品質を評価します。"],
+  "Theo dõi xử lý": ["Process monitoring", "加工过程跟踪", "가공 모니터링", "加工工程の確認"],
+  "Giám sát quá trình sơ chế và đóng gói hàng hóa.": ["Supervise pre-processing and packing.", "监督货物初加工与包装过程。", "1차 가공과 포장 과정을 감독합니다.", "一次加工と包装の工程を監督します。"],
+  "Rà soát trước giao": ["Pre-shipment review", "发货前复核", "선적 전 점검", "出荷前確認"],
+  "Kiểm tra lần cuối trước khi hàng được đưa đi xuất khẩu.": ["A final check before the goods leave for export.", "货物出口发运前进行最后检查。", "수출 선적 전에 최종 검사를 합니다.", "輸出に出す前に最終確認を行います。"],
+
+  "VIETSPICES hỗ trợ khách hàng trong quá trình chuẩn bị hàng hóa và phối hợp với các đơn vị xuất khẩu, vận chuyển để hàng hóa được đưa đến thị trường đích.": [
+    "VIETSPICES supports customers with cargo preparation and coordinates with export and transport providers to get goods to the destination market.",
+    "VIETSPICES 协助客户备货，并与出口及运输单位协作，将货物送达目的市场。",
+    "VIETSPICES는 상품 준비를 지원하고 수출·운송 업체와 협력하여 상품이 목적지 시장에 도착하도록 돕습니다.",
+    "VIETSPICESは出荷準備を支援し、輸出・運送会社と連携して商品を仕向け地へ届けます。"
+  ],
+  "Với kinh nghiệm làm việc cùng các đối tác trong nước, chúng tôi hỗ trợ khách hàng về chứng từ, kế hoạch giao hàng và các bước cần thiết để đơn hàng được triển khai thuận lợi.": [
+    "Drawing on experience with domestic partners, we help with documentation, delivery planning and the steps needed for an order to proceed smoothly.",
+    "凭借与国内合作伙伴的协作经验，我们在单证、交货计划及必要环节上协助客户，使订单顺利执行。",
+    "국내 파트너와의 협업 경험을 바탕으로 서류, 납품 일정, 필요한 절차를 지원하여 주문이 원활히 진행되도록 돕습니다.",
+    "国内パートナーとの業務経験を活かし、書類、納品計画、必要な手続きを支援して、ご注文を円滑に進めます。"
+  ],
+  "Chuẩn bị hàng hóa": ["Cargo preparation", "备货", "상품 준비", "出荷準備"],
+  "Hoàn thiện đóng gói và sắp xếp hàng hóa theo kế hoạch.": ["Complete packing and arrange goods to plan.", "按计划完成包装和货物排载。", "계획에 따라 포장을 완료하고 화물을 정리합니다.", "計画に沿って梱包を仕上げ、貨物を整えます。"],
+  "Phối hợp chứng từ": ["Documentation", "单证协作", "서류 지원", "書類の調整"],
+  "Hỗ trợ trao đổi và chuẩn bị các giấy tờ cần thiết cho lô hàng.": ["Help discuss and prepare the documents the shipment needs.", "协助沟通并准备该批货物所需单证。", "선적에 필요한 서류의 협의와 준비를 지원합니다.", "出荷に必要な書類の確認と作成を支援します。"],
+  "Điều phối vận chuyển": ["Transport coordination", "运输协调", "운송 조율", "輸送手配"],
+  "Phối hợp với đơn vị vận chuyển và cảng theo yêu cầu.": ["Coordinate with carriers and ports as required.", "按需与运输公司和港口对接。", "요청에 따라 운송업체 및 항만과 협력합니다.", "ご要望に応じて運送会社や港と調整します。"],
+  "Theo dõi lô hàng": ["Shipment tracking", "货物跟踪", "선적 추적", "貨物の追跡"],
+  "Cập nhật tình trạng giao hàng đến khi lô hàng hoàn tất.": ["Delivery status updates until the shipment is complete.", "持续更新交货状态直至整批完成。", "선적이 완료될 때까지 배송 현황을 안내합니다.", "出荷完了まで納品状況をご報告します。"],
+
+  "Giải pháp cung ứng và hỗ trợ xuất khẩu toàn diện": ["End-to-end supply and export solutions", "一站式供应与出口支持方案", "종합 공급 및 수출 지원 솔루션", "供給・輸出のトータルサポート"],
+  "Không chỉ cung cấp các sản phẩm nông sản, VIETSPICES còn đồng hành cùng khách hàng trong quá trình tìm kiếm nguồn hàng, gia công, kiểm soát chất lượng và hỗ trợ xuất khẩu tại Việt Nam.": [
+    "Beyond supplying agricultural products, VIETSPICES works alongside customers on sourcing, processing, quality control and export support in Vietnam.",
+    "除供应农产品外，VIETSPICES 还在越南的寻源、加工、质量控制和出口支持环节与客户并肩合作。",
+    "VIETSPICES는 농산물 공급에 그치지 않고 베트남에서의 소싱, 가공, 품질 관리, 수출 지원까지 고객과 함께합니다.",
+    "VIETSPICESは農産物の供給にとどまらず、ベトナムでの調達、加工、品質管理、輸出支援までお客様に伴走します。"
+  ],
+  "Dịch vụ 01": ["Service 01", "服务 01", "서비스 01", "サービス 01"],
+  "Dịch vụ 02": ["Service 02", "服务 02", "서비스 02", "サービス 02"],
+  "Dịch vụ 03": ["Service 03", "服务 03", "서비스 03", "サービス 03"],
+  "Dịch vụ 04": ["Service 04", "服务 04", "서비스 04", "サービス 04"],
+  "Tiếp nhận yêu cầu:": ["Requirement intake:", "接收需求：", "요청 접수:", "ご要望の受付："],
+  "Làm rõ sản phẩm, quy cách, số lượng và thời gian mong muốn.": ["Clarify product, specification, quantity and desired timing.", "明确产品、规格、数量和期望时间。", "제품, 규격, 수량, 희망 일정을 명확히 합니다.", "製品、仕様、数量、希望時期を確認します。"],
+  "Khảo sát nguồn hàng:": ["Source survey:", "货源考察：", "공급처 조사:", "調達先の調査："],
+  "Liên hệ và đánh giá các nhà cung cấp phù hợp tại Việt Nam.": ["Contact and assess suitable suppliers in Vietnam.", "联系并评估越南的合适供应商。", "베트남의 적합한 공급업체를 접촉하고 평가합니다.", "ベトナムの適切な供給元に連絡し、評価します。"],
+  "Đề xuất phương án:": ["Proposal:", "提出方案：", "방안 제안:", "ご提案："],
+  "Đề xuất nguồn hàng, giá tham khảo và kế hoạch cung ứng.": ["Propose sources, indicative pricing and a supply plan.", "提出货源、参考价格和供应计划。", "공급처, 참고 가격, 공급 계획을 제안합니다.", "調達先、参考価格、供給計画をご提案します。"],
+  "Kết nối và theo dõi:": ["Connect and follow up:", "对接与跟进：", "연결 및 관리:", "仲介とフォロー："],
+  "Đồng hành trong quá trình đặt hàng và chuẩn bị giao hàng.": ["Support through ordering and delivery preparation.", "在下单和备货过程中全程协助。", "발주와 출하 준비 과정을 함께합니다.", "発注から出荷準備まで伴走します。"],
+  "Xác nhận quy cách:": ["Confirm specifications:", "确认规格：", "규격 확정:", "仕様の確認："],
+  "Chuẩn bị nguyên liệu:": ["Prepare raw materials:", "准备原料：", "원료 준비:", "原料の準備："],
+  "Gia công, đóng gói:": ["Process and pack:", "加工与包装：", "가공·포장:", "加工・包装："],
+  "Kiểm tra hoàn thiện:": ["Final check:", "成品检查：", "완제품 검사:", "仕上げ検査："],
+  "Thống nhất tiêu chí:": ["Agree criteria:", "统一标准：", "기준 합의:", "基準の合意："],
+  "Kiểm tra nguyên liệu:": ["Raw material inspection:", "原料检验：", "원료 검사:", "原料検査："],
+  "Theo dõi xử lý:": ["Process monitoring:", "加工过程跟踪：", "가공 모니터링:", "加工工程の確認："],
+  "Rà soát trước giao:": ["Pre-shipment review:", "发货前复核：", "선적 전 점검:", "出荷前確認："],
+  "Chuẩn bị hàng hóa:": ["Cargo preparation:", "备货：", "상품 준비:", "出荷準備："],
+  "Phối hợp chứng từ:": ["Documentation:", "单证协作：", "서류 지원:", "書類の調整："],
+  "Điều phối vận chuyển:": ["Transport coordination:", "运输协调：", "운송 조율:", "輸送手配："],
+  "Theo dõi lô hàng:": ["Shipment tracking:", "货物跟踪：", "선적 추적:", "貨物の追跡："],
+  "Quy trình làm việc": ["How we work", "工作流程", "업무 절차", "業務の流れ"],
+  "Một đầu mối, nhiều bước hỗ trợ": ["One point of contact, support at every step", "一个对接窗口，多环节支持", "하나의 창구, 단계별 지원", "窓口はひとつ、各段階をサポート"],
+  "VIETSPICES tiếp nhận yêu cầu, đề xuất phương án cung ứng, phối hợp gia công đóng gói và theo dõi hàng hóa cho đến khi lô hàng được chuẩn bị xuất khẩu.": [
+    "VIETSPICES takes in your requirements, proposes a supply plan, coordinates processing and packing, and follows the goods until the shipment is ready for export.",
+    "VIETSPICES 接收需求、提出供应方案、协调加工包装，并跟踪货物直至整批备妥出口。",
+    "VIETSPICES는 요청 접수, 공급 방안 제안, 가공·포장 조율, 그리고 수출 준비가 끝날 때까지의 상품 관리를 담당합니다.",
+    "VIETSPICESはご要望の受付、供給案のご提案、加工・包装の調整を行い、輸出準備が整うまで商品を管理します。"
+  ],
+  "Bạn đang tìm kiếm nhà cung cấp uy tín tại Việt Nam?": ["Looking for a reliable supplier in Vietnam?", "正在寻找越南可靠的供应商？", "베트남의 믿을 수 있는 공급업체를 찾고 계신가요?", "ベトナムで信頼できるサプライヤーをお探しですか？"],
+  "Gửi yêu cầu để VIETSPICES trao đổi về sản phẩm, quy cách đóng gói và kế hoạch cung ứng phù hợp với nhu cầu của bạn.": [
+    "Send us your inquiry to discuss products, packaging and a supply plan that fits your needs.",
+    "请提交需求，VIETSPICES 将与您沟通产品、包装规格及适合您的供货计划。",
+    "문의를 보내 주시면 제품, 포장 규격, 필요에 맞는 공급 계획을 상담해 드립니다.",
+    "製品、包装仕様、ご要望に合った供給計画についてご相談を承ります。"
+  ],
+  "Gửi yêu cầu cho chúng tôi": ["Send us your inquiry", "向我们提交需求", "문의 보내기", "お問い合わせはこちら"],
+  "Tiếp nhận yêu cầu": ["Requirement intake", "接收需求", "요청 접수", "ご要望の受付"],
+  "Khảo sát nguồn hàng": ["Source survey", "货源考察", "공급처 조사", "調達先の調査"],
+  "Đề xuất phương án": ["Proposal", "提出方案", "방안 제안", "ご提案"],
+  "Kết nối và theo dõi": ["Connect and follow up", "对接与跟进", "연결 및 관리", "仲介とフォロー"],
+  "VIETSPICES hỗ trợ khách hàng quốc tế tìm kiếm nguồn cung nông sản tại Việt Nam dựa trên yêu cầu cụ thể về sản phẩm, quy cách, số lượng và thời gian giao hàng.": [
+    "VIETSPICES helps international customers find agricultural supply in Vietnam based on specific requirements for product, specification, quantity and delivery time.",
+    "VIETSPICES 根据产品、规格、数量和交货时间的具体要求，协助国际客户在越南寻找农产品货源。",
+    "VIETSPICES는 제품, 규격, 수량, 납기에 대한 구체적인 요건에 따라 해외 고객의 베트남 농산물 소싱을 지원합니다.",
+    "VIETSPICESは製品、仕様、数量、納期の具体的なご要望に基づき、海外のお客様のベトナム産農産物調達を支援します。"
+  ],
+  "Đội ngũ của chúng tôi làm việc trực tiếp với các nhà cung cấp, cơ sở thu mua và vùng nguyên liệu để lựa chọn phương án phù hợp, hạn chế rủi ro trong quá trình tìm nguồn hàng.": [
+    "Our team works directly with suppliers, collection points and growing areas to choose a suitable option and reduce sourcing risk.",
+    "我们的团队直接与供应商、收购点和原料产区合作，选择合适方案，降低寻源风险。",
+    "당사 팀은 공급업체, 수매처, 원료 산지와 직접 협력하여 적합한 방안을 선택하고 소싱 위험을 줄입니다.",
+    "当社チームはサプライヤー、集荷拠点、原料産地と直接連携し、最適な方法を選んで調達リスクを抑えます。"
+  ],
+  "Dịch vụ Tìm kiếm nguồn cung ứng của VIETSPICES": ["VIETSPICES product sourcing service", "VIETSPICES 货源开发服务", "VIETSPICES 공급처 발굴 서비스", "VIETSPICESの調達先開拓サービス"],
+  "Dịch vụ Gia công và đóng gói của VIETSPICES": ["VIETSPICES processing and packaging service", "VIETSPICES 加工与包装服务", "VIETSPICES 가공·포장 서비스", "VIETSPICESの加工・包装サービス"],
+  "Dịch vụ Giám sát và quản lý chất lượng của VIETSPICES": ["VIETSPICES quality supervision service", "VIETSPICES 质量监督服务", "VIETSPICES 품질 감독 서비스", "VIETSPICESの品質監督サービス"],
+  "Dịch vụ Hỗ trợ xuất khẩu và logistics của VIETSPICES": ["VIETSPICES export and logistics service", "VIETSPICES 出口与物流服务", "VIETSPICES 수출·물류 서비스", "VIETSPICESの輸出・物流サービス"],
+  "Dịch vụ Tìm kiếm nguồn cung ứng – VIETSPICES": ["Product sourcing service – VIETSPICES", "货源开发服务 – VIETSPICES", "공급처 발굴 서비스 – VIETSPICES", "調達先開拓サービス – VIETSPICES"],
+  "Dịch vụ Gia công và đóng gói – VIETSPICES": ["Processing and packaging service – VIETSPICES", "加工与包装服务 – VIETSPICES", "가공·포장 서비스 – VIETSPICES", "加工・包装サービス – VIETSPICES"],
+  "Dịch vụ Giám sát và quản lý chất lượng – VIETSPICES": ["Quality supervision service – VIETSPICES", "质量监督服务 – VIETSPICES", "품질 감독 서비스 – VIETSPICES", "品質監督サービス – VIETSPICES"],
+  "Dịch vụ Hỗ trợ xuất khẩu và logistics – VIETSPICES": ["Export and logistics service – VIETSPICES", "出口与物流服务 – VIETSPICES", "수출·물류 서비스 – VIETSPICES", "輸出・物流サービス – VIETSPICES"]
+}

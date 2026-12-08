@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+  <meta charset="utf-8">
+  <link href="../../images/logoVietSpices.png" rel="icon" type="image/png">
+  <link href="../../images/logoVietSpices.png" rel="apple-touch-icon">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>베트남 농산물 수출 시장 | VIETSPICES</title>
+  <meta content="VIETSPICES는 베트남 농산물을 미국, 한국, 일본, 중국, 인도네시아, 중동, 유럽의 고객과 연결합니다." name="description">
+  <meta content="index, follow" name="robots">
+  <meta content="VIETSPICES" property="og:site_name">
+  <meta content="website" property="og:type">
+  <meta content="베트남 농산물 수출 시장 | VIETSPICES" property="og:title">
+  <meta content="VIETSPICES는 베트남 농산물을 미국, 한국, 일본, 중국, 인도네시아, 중동, 유럽의 고객과 연결합니다." property="og:description">
+  <meta content="https://viet-spice-link.base44.app/assets/images/fcdbfb5b8_image-5951e0b82f.png" property="og:image">
+  <meta content="summary_large_image" name="twitter:card">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet">
+  
+  <link href="../../assets/index-v3GAn0Ea.css" rel="stylesheet">
+  <script type="module">
+   if (window.self === window.top) {
+  let lastPath = "";
+  // The visitor's analytics_storage choice from window.__b44Consent; null until one is known.
+  let consentGranted = null;
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  // Same rules as @base44/sdk analytics. Read on every send: the server sets the meta.
+  function analyticsMode() {
+    const meta = document.querySelector('meta[name="base44-analytics"]');
+    return meta ? meta.getAttribute("content") : null;
+  }
+  function deniedBefore() {
+    try {
+      return window.localStorage.getItem("base44_analytics_denied") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+  function mayTrack() {
+    const mode = analyticsMode();
+    if (mode === "off") return false;
+    if (mode === "consent") return consentGranted === true;
+    if (mode === "on") return consentGranted === null ? !deniedBefore() : consentGranted;
+    return true;
+  }
+  function trackPageView() {
+    if (!mayTrack()) return;
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "6aec5c4b48b9d55f3afecf24";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  // A module script runs after the head's classic scripts, so the listener exists by now.
+  // Without it, "consent" never sends and "on" relies on the saved Decline only.
+  try {
+    if (window.__b44Consent) {
+      window.__b44Consent.on(
+        "analytics_storage",
+        function () {
+          consentGranted = true;
+          trackPageView();
+        },
+        function () {
+          consentGranted = false;
+          // A later grant sends the page the visitor is on, even one they saw before.
+          lastPath = "";
+        }
+      );
+    }
+  } catch (e) {}
+  trackPageView();
+}
+  </script>
+  <meta content="on" name="base44-analytics">
+  <script id="b44-consent-listener">
+   (function () {
+  if (window.__b44Consent) return;
+  var state = {};
+  var listeners = [];
+  function notify(listener) {
+    try {
+      (state[listener.category] === "granted" ? listener.grant : listener.revoke)();
+    } catch (e) {}
+  }
+  function read(entry) {
+    if (!entry || entry[0] !== "consent" || entry[1] !== "update" || !entry[2]) return;
+    for (var category in entry[2]) {
+      state[category] = entry[2][category];
+      for (var i = 0; i < listeners.length; i++) {
+        if (listeners[i].category === category) notify(listeners[i]);
+      }
+    }
+  }
+  var dataLayer = (window.dataLayer = window.dataLayer || []);
+  // The banner may have restored the visitor's saved choice before this script ran.
+  for (var i = 0; i < dataLayer.length; i++) read(dataLayer[i]);
+  var push = dataLayer.push;
+  dataLayer.push = function () {
+    var result = push.apply(dataLayer, arguments);
+    for (var j = 0; j < arguments.length; j++) read(arguments[j]);
+    return result;
+  };
+  window.__b44Consent = {
+    on: function (category, grant, revoke) {
+      var listener = { category: category, grant: grant, revoke: revoke };
+      listeners.push(listener);
+      if (category in state) notify(listener);
+    },
+  };
+})();
+  </script>
+  <meta content="on" data-source="default" name="base44-visitor-tracking">
+  <script id="b44-visitor-tracking">
+   (function () {
+  try {
+    if (window.top !== window) return;
+    var CONSENT_CATEGORY = "analytics_storage";
+    var attributes = "; Path=/; Secure; SameSite=Lax";
+    var keep = "; Max-Age=2592000" + attributes;
+    // Read now: the app's router may drop ?ref= before the visitor consents.
+    var referrerId = new URLSearchParams(window.location.search).get("ref");
+    var referrerOrigin = document.referrer && new URL(document.referrer).origin;
+    function write() {
+      if (referrerId && /^[0-9a-f]{24}$/i.test(referrerId)) {
+        document.cookie = "base44_referrer_id=" + referrerId + keep;
+      }
+      // First touch: a return from a sign-in or checkout page must not replace who sent the visitor.
+      var hasOrigin = /(?:^|;\s*)base44_referrer_origin=/.test(document.cookie);
+      if (!hasOrigin && /^https?:\/\//.test(referrerOrigin) && referrerOrigin !== window.location.origin) {
+        document.cookie = "base44_referrer_origin=" + referrerOrigin + keep;
+      }
+    }
+    function clear() {
+      document.cookie = "base44_referrer_id=; Max-Age=0" + attributes;
+      document.cookie = "base44_referrer_origin=; Max-Age=0" + attributes;
+    }
+    var meta = document.querySelector('meta[name="base44-visitor-tracking"]');
+    var signal = navigator.globalPrivacyControl;
+    // Global Privacy Control opts the visitor out of tracking Base44 turned on by default.
+    var optOut = meta && meta.getAttribute("data-source") === "default" && signal;
+    if (meta && meta.getAttribute("data-privacy-signals") === "honor") {
+      optOut = signal || navigator.doNotTrack === "1";
+    }
+    if (optOut) {
+      clear();
+    } else if (meta && meta.content === "consent") {
+      window.__b44Consent.on(CONSENT_CATEGORY, write, clear);
+    } else {
+      write();
+    }
+  } catch (e) {}
+})();
+  </script>
+  <meta content="yes" name="mobile-web-app-capable">
+  <meta content="black" name="apple-mobile-web-app-status-bar-style">
+  <meta content="VIETSPICES" name="apple-mobile-web-app-title">
+  
+  <link rel="stylesheet" href="../../popup.css">
+  <link rel="stylesheet" href="../../assets/css/vs.css">
+  <meta name="theme-color" content="#05391f">
+  <script>document.documentElement.classList.add("vs-js")</script>
+
+  <meta property="og:url" content="https://viet-spice-link.base44.app/ko/thi-truong-xuat-khau/">
+  <link rel="canonical" href="https://viet-spice-link.base44.app/ko/thi-truong-xuat-khau/">
+  <link rel="alternate" hreflang="en" href="https://viet-spice-link.base44.app/thi-truong-xuat-khau/">
+  <link rel="alternate" hreflang="vi" href="https://viet-spice-link.base44.app/vi/thi-truong-xuat-khau/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://viet-spice-link.base44.app/zh/thi-truong-xuat-khau/">
+  <link rel="alternate" hreflang="ko" href="https://viet-spice-link.base44.app/ko/thi-truong-xuat-khau/">
+  <link rel="alternate" hreflang="ja" href="https://viet-spice-link.base44.app/ja/thi-truong-xuat-khau/">
+  <link rel="alternate" hreflang="x-default" href="https://viet-spice-link.base44.app/thi-truong-xuat-khau/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;family=Noto+Serif+KR:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script>window.VSP_LANG="ko";window.VSP_I18N={"illustration":"(예시 이미지)","shot1":"덩굴에 달린 푸른 후추","shot2":"아침 햇살 속 경작지 언덕","shot3":"원료 산지의 재배 농장","shot4":"항구의 컨테이너선","count":"전체 {total}개 중 {n}개 제품 표시","prevPage":"이전 페이지","page":"{n}페이지","nextPage":"다음 페이지","zalo":"Zalo 채널은 업데이트 중입니다. 그동안 핫라인이나 WhatsApp으로 연락해 주시면 가장 빠르게 도와드리겠습니다.","formNotice":"요청해 주셔서 감사합니다! (로컬 정적 HTML/CSS/JS 버전 — 실제 데이터를 전송하려면 백엔드 또는 API 연결이 필요합니다.)"};</script>
+</head>
+ <body>
+  <div id="root"><div class="flex min-h-screen flex-col bg-cream font-body text-forest"><a class="vs-skip" href="#main-content">본문 바로가기</a>
+<header class="vs-header">
+ <div class="vs-wrap vs-header__in">
+  <a class="vs-brand" href="../index.html" aria-label="VIETSPICES – 홈"><img class="vs-brand__mark" src="../../images/logoVietSpices.png" alt="VIETSPICES 로고" width="52" height="52"><span class="vs-brand__name">VIETSPICES</span></a>
+  <nav class="vs-nav" aria-label="주 메뉴"><div class="vs-nav__item"><a class="vs-nav__link" href="../index.html">홈</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../gioi-thieu/index.html">회사 소개</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../san-pham/index.html">제품<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../san-pham/gung-tuoi/index.html">생강</a><a href="../san-pham/toi/index.html">마늘</a><a href="../san-pham/que/index.html">계피</a><a href="../san-pham/hoa-hoi/index.html">팔각</a><a href="../san-pham/ot/index.html">고추</a><a href="../san-pham/nghe/index.html">강황</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" href="../dich-vu/index.html">서비스<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../dich-vu/tim-kiem-nguon-cung-ung/index.html">공급처 발굴</a><a href="../dich-vu/gia-cong-va-dong-goi/index.html">가공 및 포장</a><a href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html">품질 감독 및 관리</a><a href="../dich-vu/ho-tro-xuat-khau-logistics/index.html">수출 및 물류 지원</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" aria-current="page" href="../thi-truong-xuat-khau/index.html">수출 시장</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../tin-tuc/index.html">뉴스</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../lien-he/index.html">문의하기</a></div></nav>
+  <div class="vs-tools">
+   <div class="vs-lang">
+            <button type="button" class="vs-lang__btn" aria-expanded="false" aria-label="언어 선택"><img src="../../assets/img/flag-kr.webp" alt="" width="24" height="17"><span>KO</span><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="vs-lang__menu" hidden><ul aria-label="언어 목록"><li><a class="vs-lang__opt" href="../../thi-truong-xuat-khau/index.html" hreflang="en" lang="en" data-lang="en"><svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" fill="#012169"/><path d="m0 0 24 17M24 0 0 17" stroke="#fff" stroke-width="3.4"/><path d="m0 0 24 17M24 0 0 17" stroke="#C8102E" stroke-width="1.4"/><path d="M12 0v17M0 8.5h24" stroke="#fff" stroke-width="5.4"/><path d="M12 0v17M0 8.5h24" stroke="#C8102E" stroke-width="3.2"/></svg><span>English</span><small>EN</small></a></li><li><a class="vs-lang__opt" href="../../vi/thi-truong-xuat-khau/index.html" hreflang="vi" lang="vi" data-lang="vi"><img src="../../assets/img/flag-vn.webp" alt="" width="24" height="17" loading="lazy"><span>Tiếng Việt</span><small>VI</small></a></li><li><a class="vs-lang__opt" href="../../zh/thi-truong-xuat-khau/index.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="../../assets/img/flag-cn.webp" alt="" width="24" height="17" loading="lazy"><span>中文</span><small>ZH</small></a></li><li><a class="vs-lang__opt" href="./index.html" hreflang="ko" lang="ko" data-lang="ko" aria-current="true"><img src="../../assets/img/flag-kr.webp" alt="" width="24" height="17" loading="lazy"><span>한국어</span><small>KO</small></a></li><li><a class="vs-lang__opt" href="../../ja/thi-truong-xuat-khau/index.html" hreflang="ja" lang="ja" data-lang="ja"><img src="../../assets/img/flag-jp.webp" alt="" width="24" height="17" loading="lazy"><span>日本語</span><small>JA</small></a></li></ul></div>
+          </div>
+   <a class="vs-header__cta btn-quote-vs" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>견적 요청</a>
+   <button type="button" class="vs-burger" aria-label="메뉴 열기" aria-expanded="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+ </div>
+ <nav class="vs-drawer" aria-label="모바일 메뉴" hidden><a href="../index.html">홈</a><a href="../gioi-thieu/index.html">회사 소개</a><a href="../san-pham/index.html">제품</a><div class="vs-drawer__sub"><a href="../san-pham/gung-tuoi/index.html">생강</a><a href="../san-pham/toi/index.html">마늘</a><a href="../san-pham/que/index.html">계피</a><a href="../san-pham/hoa-hoi/index.html">팔각</a><a href="../san-pham/ot/index.html">고추</a><a href="../san-pham/nghe/index.html">강황</a></div><a href="../dich-vu/index.html">서비스</a><div class="vs-drawer__sub"><a href="../dich-vu/tim-kiem-nguon-cung-ung/index.html">공급처 발굴</a><a href="../dich-vu/gia-cong-va-dong-goi/index.html">가공 및 포장</a><a href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html">품질 감독 및 관리</a><a href="../dich-vu/ho-tro-xuat-khau-logistics/index.html">수출 및 물류 지원</a></div><a href="../thi-truong-xuat-khau/index.html" aria-current="page">수출 시장</a><a href="../tin-tuc/index.html">뉴스</a><a href="../lien-he/index.html">문의하기</a><a class="vs-btn vs-btn--ivory" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>견적 및 카탈로그 요청</a></nav>
+</header><main id="main-content" class="flex-1"><section class="relative isolate overflow-hidden bg-forest-deep vs-subbanner vs-subbanner--markets"><span class="inline-block absolute inset-0 h-full w-full object-cover vs-subbanner__media" data-base44-image="" data-base44-image-src="../../assets/images/fcdbfb5b8_image-5951e0b82f.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../assets/images/fcdbfb5b8_image-03d354c759.png" srcset="../../assets/images/fcdbfb5b8_image-03d354c759.png 1x, ../../assets/images/fcdbfb5b8_image-5951e0b82f.png 2x, ../../assets/images/fcdbfb5b8_image-5951e0b82f.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="수출 시장"></span></span><div class="absolute inset-0 vs-subbanner__overlay"></div><div class="container-page relative py-14 md:py-20 vs-subbanner__content"><nav aria-label="현재 위치" class="flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.16em]"><a class="text-white/60 transition-colors hover:text-gold-light" href="../index.html" data-discover="true">홈</a><span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-3 w-3 text-white/30"><path d="m9 18 6-6-6-6"></path></svg><span class="text-gold-light">수출 시장</span></span></nav><div class="" style="opacity: 1; transform: none;"><p class="mt-6 text-[10.5px] font-semibold uppercase tracking-[0.3em] text-gold-light">수출 시장</p><h1 class="mt-4 max-w-3xl font-heading text-[28px] leading-[1.18] text-white sm:text-[36px] lg:text-[44px]">베트남 농산물을 해외 시장과 연결합니다</h1><p class="mt-5 max-w-2xl text-[14px] leading-relaxed text-white/70 sm:text-[15px]">VIETSPICES는 베트남 농산물 공급망을 여러 해외 시장의 고객·파트너와 연결하여 소싱과 무역 협력 수요에 대응하고자 합니다.</p></div></div></section><section class="relative isolate overflow-hidden bg-forest py-16 md:py-24 vs-subbanner vs-subbanner--markets-grid"><span class="inline-block absolute inset-0 h-full w-full object-cover vs-subbanner__media" data-base44-image="" data-base44-image-src="../../assets/images/fcdbfb5b8_image-5951e0b82f.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../assets/images/fcdbfb5b8_image-484dc8aca6.png" srcset="../../assets/images/fcdbfb5b8_image-484dc8aca6.png 1x, ../../assets/images/fcdbfb5b8_image-5951e0b82f.png 2x, ../../assets/images/fcdbfb5b8_image-5951e0b82f.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="베트남과 해외 시장을 연결한 세계 지도"></span></span><div class="absolute inset-0 vs-subbanner__overlay"></div><div class="container-page relative"><div class="flex flex-col text-left items-start " style="opacity: 1; transform: none;"><span class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-gold-light"><span class="h-px w-8 bg-gold-light/60"></span>7대 중점 시장</span><h2 class="mt-5 max-w-3xl font-heading text-[26px] leading-[1.2] tracking-tight sm:text-[34px] lg:text-[42px] text-white">여러 지역으로 향하는 베트남 농산물</h2><p class="mt-5 max-w-2xl text-[15px] leading-relaxed text-white/70">시장마다 규격, 포장, 품질 기준에 대한 요건이 다릅니다. VIETSPICES는 요청을 접수하여 시장별로 적합한 방안을 제안합니다.</p></div><div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"><div class="" style="opacity: 1; transform: none;"><div class="flex h-full items-start gap-4 rounded-2xl border border-white/12 bg-white/8 px-5 py-5 backdrop-blur-sm transition-colors duration-300 hover:bg-white/12"><img src="../../assets/images/654149ae5_flag-usa-5123cd741e.png" alt="미국 국기" class="h-[22px] w-8 shrink-0 rounded-[3px] object-cover ring-1 ring-white/25" loading="lazy"><span><span class="block text-[14px] font-semibold text-white">미국</span><span class="mt-1 block text-[12px] leading-relaxed text-white/60">대규모 향신료·농산물 수입 시장</span></span></div></div><div class="" style="opacity: 1; transform: none;"><div class="flex h-full items-start gap-4 rounded-2xl border border-white/12 bg-white/8 px-5 py-5 backdrop-blur-sm transition-colors duration-300 hover:bg-white/12"><img src="../../assets/images/7202f8c35_flag-korea-fc3294f450.png" alt="대한민국 국기" class="h-[22px] w-8 shrink-0 rounded-[3px] object-cover ring-1 ring-white/25" loading="lazy"><span><span class="block text-[14px] font-semibold text-white">대한민국</span><span class="mt-1 block text-[12px] leading-relaxed text-white/60">생강·마늘·가공용 향신료의 꾸준한 수요</span></span></div></div><div class="" style="opacity: 1; transform: none;"><div class="flex h-full items-start gap-4 rounded-2xl border border-white/12 bg-white/8 px-5 py-5 backdrop-blur-sm transition-colors duration-300 hover:bg-white/12"><img src="../../assets/images/4b87c41e0_flag-japan-3d4d6ec3ed.png" alt="일본 국기" class="h-[22px] w-8 shrink-0 rounded-[3px] object-cover ring-1 ring-white/25" loading="lazy"><span><span class="block text-[14px] font-semibold text-white">일본</span><span class="mt-1 block text-[12px] leading-relaxed text-white/60">규격과 균일도에 대한 높은 요구</span></span></div></div><div class="" style="opacity: 1; transform: none;"><div class="flex h-full items-start gap-4 rounded-2xl border border-white/12 bg-white/8 px-5 py-5 backdrop-blur-sm transition-colors duration-300 hover:bg-white/12"><img src="../../assets/images/31f7b3647_flag-china-26631399fd.png" alt="중국 국기" class="h-[22px] w-8 shrink-0 rounded-[3px] object-cover ring-1 ring-white/25" loading="lazy"><span><span class="block text-[14px] font-semibold text-white">중국</span><span class="mt-1 block text-[12px] leading-relaxed text-white/60">가깝고 농산물 품목이 다양한 시장</span></span></div></div><div class="" style="opacity: 1; transform: none;"><div class="flex h-full items-start gap-4 rounded-2xl border border-white/12 bg-white/8 px-5 py-5 backdrop-blur-sm transition-colors duration-300 hover:bg-white/12"><img src="../../assets/images/a29313548_flag-indonesia-053a4ee542.png" alt="인도네시아 국기" class="h-[22px] w-8 shrink-0 rounded-[3px] object-cover ring-1 ring-white/25" loading="lazy"><span><span class="block text-[14px] font-semibold text-white">인도네시아</span><span class="mt-1 block text-[12px] leading-relaxed text-white/60">식품 가공용 향신료 수요</span></span></div></div><div class="" style="opacity: 1; transform: none;"><div class="flex h-full items-start gap-4 rounded-2xl border border-white/12 bg-white/8 px-5 py-5 backdrop-blur-sm transition-colors duration-300 hover:bg-white/12"><img src="../../assets/images/1f441dbce_flag-saudi-df4e202174.png" alt="중동을 나타내는 깃발" class="h-[22px] w-8 shrink-0 rounded-[3px] object-cover ring-1 ring-white/25" loading="lazy"><span><span class="block text-[14px] font-semibold text-white">중동</span><span class="mt-1 block text-[12px] leading-relaxed text-white/60">향신료와 건조 농산물의 유망 시장</span></span></div></div><div class="" style="opacity: 1; transform: none;"><div class="flex h-full items-start gap-4 rounded-2xl border border-white/12 bg-white/8 px-5 py-5 backdrop-blur-sm transition-colors duration-300 hover:bg-white/12"><img src="../../assets/images/da73c2746_flag-eu-4cdcd4b9c0.png" alt="유럽 깃발" class="h-[22px] w-8 shrink-0 rounded-[3px] object-cover ring-1 ring-white/25" loading="lazy"><span><span class="block text-[14px] font-semibold text-white">유럽</span><span class="mt-1 block text-[12px] leading-relaxed text-white/60">엄격한 수입 기준과 많은 협력 기회</span></span></div></div><div class="" style="opacity: 1; transform: none;"><div class="flex h-full items-center gap-4 rounded-2xl border border-gold/30 bg-gold/10 px-5 py-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-earth h-6 w-6 text-gold-light"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"></path><path d="M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17"></path><path d="M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"></path><circle cx="12" cy="12" r="10"></circle></svg><span class="text-[12.5px] leading-relaxed text-white/75">VIETSPICES는 그 밖의 여러 시장으로도 확장하고 있습니다.</span></div></div></div></div></section><section class="section-y bg-cream"><div class="container-page grid items-start gap-12 lg:grid-cols-[1fr_1fr] lg:gap-16"><div class="" style="opacity: 1; transform: none;"><span class="eyebrow">파트너와 함께</span><h2 class="mt-5 font-heading text-[27px] leading-[1.2] text-forest sm:text-[34px]">선적 전에 시장 요건부터 파악합니다</h2><div class="mt-5 space-y-4 text-[14px] leading-relaxed text-forest/70"><p>시장마다 포장 규격, 선별 기준, 납기 요건이 다릅니다. VIETSPICES는 진행 전에 이를 충분히 협의하여 상품 준비 과정의 오차를 줄입니다.</p><p>베트남 시장에서의 경험을 바탕으로 해외 고객의 공급처 파악, 제품 선정, 단계별 공급 계획 수립을 지원합니다.</p></div><div class="mt-8 space-y-3"><div class="flex items-start gap-4 rounded-xl border border-forest/10 bg-white px-5 py-4"><span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gold/10 text-gold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handshake h-4 w-4"><path d="m11 17 2 2a1 1 0 1 0 3-3"></path><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"></path><path d="m21 3 1 11h-2"></path><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"></path><path d="M3 4h8"></path></svg></span><span><span class="block text-[13.5px] font-semibold text-forest">파트너 연결</span><span class="mt-1 block text-[12.5px] leading-relaxed text-forest/60">각 시장의 고객·파트너와 직접 협의하여 수요를 확정합니다.</span></span></div><div class="flex items-start gap-4 rounded-xl border border-forest/10 bg-white px-5 py-4"><span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gold/10 text-gold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ship h-4 w-4"><path d="M12 10.189V14"></path><path d="M12 2v3"></path><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"></path><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-8.188-3.639a2 2 0 0 0-1.624 0L3 14a11.6 11.6 0 0 0 2.81 7.76"></path><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path></svg></span><span><span class="block text-[13.5px] font-semibold text-forest">상품 준비</span><span class="mt-1 block text-[12.5px] leading-relaxed text-forest/60">포장, 화물 정리, 운송업체 협력을 지원합니다.</span></span></div><div class="flex items-start gap-4 rounded-xl border border-forest/10 bg-white px-5 py-4"><span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gold/10 text-gold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-timer h-4 w-4"><line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle></svg></span><span><span class="block text-[13.5px] font-semibold text-forest">진행 상황 관리</span><span class="mt-1 block text-[12.5px] leading-relaxed text-forest/60">전 과정에서 상품 준비 현황과 납품 일정을 안내합니다.</span></span></div></div></div><div class="" style="opacity: 1; transform: none;"><div class="overflow-hidden rounded-2xl"><span class="inline-block relative h-[300px] w-full object-cover sm:h-[420px]" data-base44-image="" data-base44-image-src="../../assets/images/85fbdbd7b_generated_02a04649.p-13ee07d210.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../assets/images/85fbdbd7b_generated_02a04649.p-73ebc68b05.png" srcset="../../assets/images/85fbdbd7b_generated_02a04649.p-73ebc68b05.png 1x, ../../assets/images/85fbdbd7b_generated_02a04649.p-13ee07d210.png 2x, ../../assets/images/85fbdbd7b_generated_02a04649.p-13ee07d210.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="항구에서 수출을 기다리는 베트남 농산물 화물"></span></span></div><div class="mt-4 rounded-2xl border border-forest/10 bg-white px-6 py-6"><p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">참고</p><p class="mt-3 text-[12.5px] leading-relaxed text-forest/60">시장 목록은 VIETSPICES가 지향하는 협력 방향을 나타냅니다. 관심 시장과 제품에 대해서는 문의해 주세요.</p></div></div></div></section><section class="bg-white pb-16 md:pb-24"><div class="container-page"><div class="" style="opacity: 1; transform: none;"><div class="relative overflow-hidden rounded-2xl bg-forest px-7 py-10 sm:px-10 md:py-12"><div class="absolute -right-16 -top-16 h-56 w-56 rounded-full border border-gold/25"></div><div class="absolute -bottom-24 right-10 h-64 w-64 rounded-full border border-gold/15"></div><div class="relative flex flex-col items-start justify-between gap-7 md:flex-row md:items-center"><div class="max-w-2xl"><p class="text-[10px] font-semibold uppercase tracking-[0.24em] text-gold-light">협력 문의</p><h2 class="mt-3 font-heading text-[22px] leading-snug text-white sm:text-[28px]">귀사의 시장에 공급할 농산물이 필요하신가요?</h2><p class="mt-3 text-[13px] leading-relaxed text-white/65">문의를 보내 주시면 제품, 포장 규격, 필요에 맞는 공급 계획을 상담해 드립니다.</p></div><div class="flex flex-col gap-3 sm:flex-row"><a class="btn-gold group" href="../lien-he/index.html" data-discover="true">문의 보내기<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="tel:0917176828" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 px-6 py-3.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:border-gold hover:text-gold-light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone h-3.5 w-3.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>0917 176 828</a></div></div></div></div></div></section></main><footer class="vs-footer">
+ <div class="vs-wrap vs-footer__grid">
+  <div>
+   <a class="vs-footer__brand" href="../index.html"><img src="../../images/logoVietSpices.png" alt="VIETSPICES 로고" width="76" height="76" loading="lazy"><span><b>VIETSPICES</b><span>Gamma FTA Vietnam</span></span></a>
+   <p>해외 시장을 위한 베트남 농산물·향신료 공급 파트너. 공급처 연결, 가공, 포장, 품질 관리, 수출 지원을 제공합니다.</p>
+  </div>
+  <div><h3>바로가기</h3><ul><li><a href="../index.html">홈</a></li><li><a href="../gioi-thieu/index.html">회사 소개</a></li><li><a href="../san-pham/index.html">제품</a></li><li><a href="../dich-vu/index.html">서비스</a></li><li><a href="../thi-truong-xuat-khau/index.html">수출 시장</a></li><li><a href="../tin-tuc/index.html">뉴스</a></li><li><a href="../lien-he/index.html">문의하기</a></li></ul></div>
+  <div><h3>제품</h3><ul><li><a href="../san-pham/gung-tuoi/index.html">생강</a></li><li><a href="../san-pham/toi/index.html">마늘</a></li><li><a href="../san-pham/que/index.html">계피</a></li><li><a href="../san-pham/hoa-hoi/index.html">팔각</a></li><li><a href="../san-pham/ot/index.html">고추</a></li><li><a href="../san-pham/nghe/index.html">강황</a></li></ul></div>
+  <div><h3>연락처</h3><p class="vs-footer__company">GAMMA FTA VIETNAM 주식회사</p>
+   <ul>
+    <li><a href="mailto:dqt@gammagroup.vn"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>dqt@gammagroup.vn</a></li>
+    <li><a href="tel:0917176828"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>핫라인: 0917 176 828</a></li>
+    <li><a href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp: +84 971 337 387</a></li>
+   </ul>
+  </div>
+ </div>
+ <div class="vs-footer__bottom"><div class="vs-wrap"><p>Copyright © 2026 VIETSPICES. All rights reserved.</p><p>GAMMA FTA VIETNAM 주식회사</p></div></div>
+</footer><div class="vs-float">
+ <a class="vs-float__phone" href="tel:0917176828" aria-label="핫라인 0917 176 828 전화하기"><span class="vs-float__media"><img class="vs-float__img" src="../../images/floating/icon-dien-thoai.png" alt="" width="48" height="48"></span><span class="vs-float__tip">핫라인 0917 176 828</span></a>
+ <a class="vs-float__wa" href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp +84 971 337 387 메시지 보내기"><span class="vs-float__media"><img class="vs-float__img" src="../../images/floating/icon-whatsapp.png" alt="" width="48" height="48"></span><span class="vs-float__tip">WhatsApp +84 971 337 387</span></a>
+ <button type="button" class="vs-float__zalo" aria-label="Zalo로 문의"><img src="../../assets/img/zalo.webp" alt="Zalo" width="50" height="50" loading="lazy"><span class="vs-float__tip">Zalo</span></button>
+</div></div></div>
+
+<script src="../../assets/site.js"></script>
+<script src="../../popup.js"></script>
+<script src="../../assets/js/vs.js"></script>
+</body></html>

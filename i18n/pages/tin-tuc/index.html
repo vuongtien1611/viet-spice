@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+  <meta charset="utf-8">
+  <link href="../images/logoVietSpices.png" rel="icon" type="image/png">
+  <link href="../images/logoVietSpices.png" rel="apple-touch-icon">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Tin tức nông sản và xuất khẩu | VIETSPICES</title>
+  <meta content="Tin tức, kiến thức và kinh nghiệm về xuất khẩu nông sản Việt Nam: thị trường gia vị, tìm kiếm nguồn cung và kiểm soát chất lượng." name="description">
+  <meta content="index, follow" name="robots">
+  <meta content="VIETSPICES" property="og:site_name">
+  <meta content="website" property="og:type">
+  <meta content="vi_VN" property="og:locale">
+  <meta content="Tin tức nông sản và xuất khẩu | VIETSPICES" property="og:title">
+  <meta content="Tin tức, kiến thức và kinh nghiệm về xuất khẩu nông sản Việt Nam: thị trường gia vị, tìm kiếm nguồn cung và kiểm soát chất lượng." property="og:description">
+  <meta content="../assets/images/9b152c8b1_generated_5a094caf.p-951ae54dbc.png" property="og:image">
+  <meta content="summary_large_image" name="twitter:card">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet">
+  
+  <link href="../assets/index-v3GAn0Ea.css" rel="stylesheet">
+  <script type="module">
+   if (window.self === window.top) {
+  let lastPath = "";
+  // The visitor's analytics_storage choice from window.__b44Consent; null until one is known.
+  let consentGranted = null;
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  // Same rules as @base44/sdk analytics. Read on every send: the server sets the meta.
+  function analyticsMode() {
+    const meta = document.querySelector('meta[name="base44-analytics"]');
+    return meta ? meta.getAttribute("content") : null;
+  }
+  function deniedBefore() {
+    try {
+      return window.localStorage.getItem("base44_analytics_denied") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+  function mayTrack() {
+    const mode = analyticsMode();
+    if (mode === "off") return false;
+    if (mode === "consent") return consentGranted === true;
+    if (mode === "on") return consentGranted === null ? !deniedBefore() : consentGranted;
+    return true;
+  }
+  function trackPageView() {
+    if (!mayTrack()) return;
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "6aec5c4b48b9d55f3afecf24";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  // A module script runs after the head's classic scripts, so the listener exists by now.
+  // Without it, "consent" never sends and "on" relies on the saved Decline only.
+  try {
+    if (window.__b44Consent) {
+      window.__b44Consent.on(
+        "analytics_storage",
+        function () {
+          consentGranted = true;
+          trackPageView();
+        },
+        function () {
+          consentGranted = false;
+          // A later grant sends the page the visitor is on, even one they saw before.
+          lastPath = "";
+        }
+      );
+    }
+  } catch (e) {}
+  trackPageView();
+}
+  </script>
+  <meta content="on" name="base44-analytics">
+  <script id="b44-consent-listener">
+   (function () {
+  if (window.__b44Consent) return;
+  var state = {};
+  var listeners = [];
+  function notify(listener) {
+    try {
+      (state[listener.category] === "granted" ? listener.grant : listener.revoke)();
+    } catch (e) {}
+  }
+  function read(entry) {
+    if (!entry || entry[0] !== "consent" || entry[1] !== "update" || !entry[2]) return;
+    for (var category in entry[2]) {
+      state[category] = entry[2][category];
+      for (var i = 0; i < listeners.length; i++) {
+        if (listeners[i].category === category) notify(listeners[i]);
+      }
+    }
+  }
+  var dataLayer = (window.dataLayer = window.dataLayer || []);
+  // The banner may have restored the visitor's saved choice before this script ran.
+  for (var i = 0; i < dataLayer.length; i++) read(dataLayer[i]);
+  var push = dataLayer.push;
+  dataLayer.push = function () {
+    var result = push.apply(dataLayer, arguments);
+    for (var j = 0; j < arguments.length; j++) read(arguments[j]);
+    return result;
+  };
+  window.__b44Consent = {
+    on: function (category, grant, revoke) {
+      var listener = { category: category, grant: grant, revoke: revoke };
+      listeners.push(listener);
+      if (category in state) notify(listener);
+    },
+  };
+})();
+  </script>
+  <meta content="on" data-source="default" name="base44-visitor-tracking">
+  <script id="b44-visitor-tracking">
+   (function () {
+  try {
+    if (window.top !== window) return;
+    var CONSENT_CATEGORY = "analytics_storage";
+    var attributes = "; Path=/; Secure; SameSite=Lax";
+    var keep = "; Max-Age=2592000" + attributes;
+    // Read now: the app's router may drop ?ref= before the visitor consents.
+    var referrerId = new URLSearchParams(window.location.search).get("ref");
+    var referrerOrigin = document.referrer && new URL(document.referrer).origin;
+    function write() {
+      if (referrerId && /^[0-9a-f]{24}$/i.test(referrerId)) {
+        document.cookie = "base44_referrer_id=" + referrerId + keep;
+      }
+      // First touch: a return from a sign-in or checkout page must not replace who sent the visitor.
+      var hasOrigin = /(?:^|;\s*)base44_referrer_origin=/.test(document.cookie);
+      if (!hasOrigin && /^https?:\/\//.test(referrerOrigin) && referrerOrigin !== window.location.origin) {
+        document.cookie = "base44_referrer_origin=" + referrerOrigin + keep;
+      }
+    }
+    function clear() {
+      document.cookie = "base44_referrer_id=; Max-Age=0" + attributes;
+      document.cookie = "base44_referrer_origin=; Max-Age=0" + attributes;
+    }
+    var meta = document.querySelector('meta[name="base44-visitor-tracking"]');
+    var signal = navigator.globalPrivacyControl;
+    // Global Privacy Control opts the visitor out of tracking Base44 turned on by default.
+    var optOut = meta && meta.getAttribute("data-source") === "default" && signal;
+    if (meta && meta.getAttribute("data-privacy-signals") === "honor") {
+      optOut = signal || navigator.doNotTrack === "1";
+    }
+    if (optOut) {
+      clear();
+    } else if (meta && meta.content === "consent") {
+      window.__b44Consent.on(CONSENT_CATEGORY, write, clear);
+    } else {
+      write();
+    }
+  } catch (e) {}
+})();
+  </script>
+  <meta content="yes" name="mobile-web-app-capable">
+  <meta content="black" name="apple-mobile-web-app-status-bar-style">
+  <meta content="VIETSPICES" name="apple-mobile-web-app-title">
+  
+ <meta property="og:url" content="https://viet-spice-link.base44.app/tin-tuc"><link rel="canonical" href="https://viet-spice-link.base44.app/tin-tuc">  <link rel="stylesheet" href="../popup.css">
+  <link rel="stylesheet" href="../assets/css/vs.css">
+  <meta name="theme-color" content="#05391f">
+  <script>document.documentElement.classList.add("vs-js")</script>
+
+</head>
+ <body>
+  <div id="root"><div class="flex min-h-screen flex-col bg-cream font-body text-forest"><a class="vs-skip" href="#main-content">Bỏ qua đến nội dung</a>
+<header class="vs-header">
+ <div class="vs-wrap vs-header__in">
+  <a class="vs-brand" href="../index.html" aria-label="VIETSPICES – Trang chủ"><img class="vs-brand__mark" src="../images/logoVietSpices.png" alt="Logo VIETSPICES" width="52" height="52"><span class="vs-brand__name">VIETSPICES</span></a>
+  <nav class="vs-nav" aria-label="Điều hướng chính"><div class="vs-nav__item"><a class="vs-nav__link" href="../index.html">Trang chủ</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../gioi-thieu/index.html">Giới thiệu</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../san-pham/index.html">Sản phẩm<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../san-pham/gung-tuoi/index.html">Gừng tươi</a><a href="../san-pham/toi/index.html">Tỏi</a><a href="../san-pham/que/index.html">Quế</a><a href="../san-pham/hoa-hoi/index.html">Hoa hồi</a><a href="../san-pham/ot/index.html">Ớt</a><a href="../san-pham/nghe/index.html">Nghệ</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" href="../dich-vu/index.html">Dịch vụ<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../dich-vu/tim-kiem-nguon-cung-ung/index.html">Tìm kiếm nguồn cung ứng</a><a href="../dich-vu/gia-cong-va-dong-goi/index.html">Gia công và đóng gói</a><a href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html">Giám sát và quản lý chất lượng</a><a href="../dich-vu/ho-tro-xuat-khau-logistics/index.html">Hỗ trợ xuất khẩu và logistics</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" href="../thi-truong-xuat-khau/index.html">Thị trường xuất khẩu</a></div><div class="vs-nav__item"><a class="vs-nav__link" aria-current="page" href="../tin-tuc/index.html">Tin tức</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../lien-he/index.html">Liên hệ</a></div></nav>
+  <div class="vs-tools">
+   <!--lang-switcher-->
+   <a class="vs-header__cta btn-quote-vs" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>Nhận báo giá</a>
+   <button type="button" class="vs-burger" aria-label="Mở menu" aria-expanded="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+ </div>
+ <nav class="vs-drawer" aria-label="Menu di động" hidden><a href="../index.html">Trang chủ</a><a href="../gioi-thieu/index.html">Giới thiệu</a><a href="../san-pham/index.html">Sản phẩm</a><div class="vs-drawer__sub"><a href="../san-pham/gung-tuoi/index.html">Gừng tươi</a><a href="../san-pham/toi/index.html">Tỏi</a><a href="../san-pham/que/index.html">Quế</a><a href="../san-pham/hoa-hoi/index.html">Hoa hồi</a><a href="../san-pham/ot/index.html">Ớt</a><a href="../san-pham/nghe/index.html">Nghệ</a></div><a href="../dich-vu/index.html">Dịch vụ</a><div class="vs-drawer__sub"><a href="../dich-vu/tim-kiem-nguon-cung-ung/index.html">Tìm kiếm nguồn cung ứng</a><a href="../dich-vu/gia-cong-va-dong-goi/index.html">Gia công và đóng gói</a><a href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html">Giám sát và quản lý chất lượng</a><a href="../dich-vu/ho-tro-xuat-khau-logistics/index.html">Hỗ trợ xuất khẩu và logistics</a></div><a href="../thi-truong-xuat-khau/index.html">Thị trường xuất khẩu</a><a href="../tin-tuc/index.html" aria-current="page">Tin tức</a><a href="../lien-he/index.html">Liên hệ</a><a class="vs-btn vs-btn--ivory" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>Nhận báo giá &amp; Catalogue</a></nav>
+</header><main id="main-content" class="flex-1"><section class="relative isolate overflow-hidden bg-forest-deep vs-subbanner vs-subbanner--news"><span class="inline-block absolute inset-0 h-full w-full object-cover vs-subbanner__media" data-base44-image="" data-base44-image-src="../assets/images/9b152c8b1_generated_5a094caf.p-951ae54dbc.png"><span class="block relative w-full h-full overflow-hidden"><img src="../assets/images/9b152c8b1_generated_5a094caf.p-dc24b27a00.png" srcset="../assets/images/9b152c8b1_generated_5a094caf.p-dc24b27a00.png 1x, ../assets/images/9b152c8b1_generated_5a094caf.p-951ae54dbc.png 2x, ../assets/images/9b152c8b1_generated_5a094caf.p-951ae54dbc.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="Tin tức"></span></span><div class="absolute inset-0 vs-subbanner__overlay"></div><div class="container-page relative py-14 md:py-20 vs-subbanner__content"><nav aria-label="Điều hướng phân cấp" class="flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.16em]"><a class="text-white/60 transition-colors hover:text-gold-light" href="../index.html" data-discover="true">Trang chủ</a><span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-3 w-3 text-white/30"><path d="m9 18 6-6-6-6"></path></svg><span class="text-gold-light">Tin tức</span></span></nav><div class="" style="opacity: 1; transform: none;"><p class="mt-6 text-[10.5px] font-semibold uppercase tracking-[0.3em] text-gold-light">Tin tức</p><h1 class="mt-4 max-w-3xl font-heading text-[28px] leading-[1.18] text-white sm:text-[36px] lg:text-[44px]">Tin tức nông sản và xuất khẩu</h1><p class="mt-5 max-w-2xl text-[14px] leading-relaxed text-white/70 sm:text-[15px]">Cập nhật thông tin về thị trường, kinh nghiệm tìm nguồn hàng và quy trình xuất khẩu nông sản Việt Nam.</p></div></div></section><section class="section-y bg-cream"><div class="container-page"><div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3"><div class="h-full" style="opacity: 1; transform: none;"><article class="group flex h-full flex-col overflow-hidden rounded-2xl border border-forest/10 bg-white transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_28px_60px_-36px_rgba(6,75,47,0.55)]"><a class="block aspect-[16/10] overflow-hidden" href="../tin-tuc/tiem-nang-xuat-khau-gia-vi-viet-nam/index.html" data-discover="true"><span class="inline-block relative h-full w-full transition-transform duration-[900ms] group-hover:scale-105" data-base44-image="" data-base44-image-src="../assets/images/9b152c8b1_generated_5a094caf.p-951ae54dbc.png"><span class="block relative w-full h-full overflow-hidden"><img src="../assets/images/9b152c8b1_generated_5a094caf.p-c14c7405c4.png" srcset="../assets/images/9b152c8b1_generated_5a094caf.p-c14c7405c4.png 1x, ../assets/images/9b152c8b1_generated_5a094caf.p-951ae54dbc.png 2x, ../assets/images/9b152c8b1_generated_5a094caf.p-951ae54dbc.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="Tiềm năng xuất khẩu gia vị Việt Nam trên thị trường quốc tế"></span></span></a><div class="flex flex-1 flex-col p-6"><div class="flex flex-wrap items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.14em]"><span class="rounded-full bg-gold/12 px-2.5 py-1 text-gold">Thị trường</span><span class="flex items-center gap-1.5 text-forest/40"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days h-3 w-3"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></svg>20/10/2026</span></div><h2 class="mt-4 font-heading text-[18px] leading-snug text-forest transition-colors group-hover:text-leaf"><a href="../tin-tuc/tiem-nang-xuat-khau-gia-vi-viet-nam/index.html" data-discover="true">Tiềm năng xuất khẩu gia vị Việt Nam trên thị trường quốc tế</a></h2><p class="mt-3 flex-1 text-[12.5px] leading-relaxed text-forest/60">Gia vị Việt Nam ngày càng được khách hàng quốc tế quan tâm nhờ hương vị đặc trưng và sự đa dạng của nguồn nguyên liệu. Bài viết điểm lại những yếu tố tạo nên tiềm năng này.</p><div class="mt-5 flex items-center justify-between"><a class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-leaf transition-colors hover:text-gold" href="../tin-tuc/tiem-nang-xuat-khau-gia-vi-viet-nam/index.html" data-discover="true">Đọc thêm<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><span class="flex items-center gap-1.5 text-[10.5px] text-forest/40"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock h-3 w-3"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>5 phút đọc</span></div></div></article></div><div class="h-full" style="opacity: 1; transform: none;"><article class="group flex h-full flex-col overflow-hidden rounded-2xl border border-forest/10 bg-white transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_28px_60px_-36px_rgba(6,75,47,0.55)]"><a class="block aspect-[16/10] overflow-hidden" href="../tin-tuc/tim-kiem-nguon-cung-nong-san-tai-viet-nam/index.html" data-discover="true"><span class="inline-block relative h-full w-full transition-transform duration-[900ms] group-hover:scale-105" data-base44-image="" data-base44-image-src="../assets/images/2e085a49b_generated_0b2b3007.p-d55c633c6c.png"><span class="block relative w-full h-full overflow-hidden"><img src="../assets/images/2e085a49b_generated_0b2b3007.p-1cc091d309.png" srcset="../assets/images/2e085a49b_generated_0b2b3007.p-1cc091d309.png 1x, ../assets/images/2e085a49b_generated_0b2b3007.p-d55c633c6c.png 2x, ../assets/images/2e085a49b_generated_0b2b3007.p-d55c633c6c.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="Những điều cần biết khi tìm kiếm nguồn cung nông sản tại Việt Nam"></span></span></a><div class="flex flex-1 flex-col p-6"><div class="flex flex-wrap items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.14em]"><span class="rounded-full bg-gold/12 px-2.5 py-1 text-gold">Kinh nghiệm</span><span class="flex items-center gap-1.5 text-forest/40"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days h-3 w-3"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></svg>12/10/2026</span></div><h2 class="mt-4 font-heading text-[18px] leading-snug text-forest transition-colors group-hover:text-leaf"><a href="../tin-tuc/tim-kiem-nguon-cung-nong-san-tai-viet-nam/index.html" data-discover="true">Những điều cần biết khi tìm kiếm nguồn cung nông sản tại Việt Nam</a></h2><p class="mt-3 flex-1 text-[12.5px] leading-relaxed text-forest/60">Tìm được nhà cung cấp phù hợp là bước quan trọng nhất trong mỗi đơn hàng nông sản. Dưới đây là những nội dung khách hàng quốc tế nên chuẩn bị trước khi bắt đầu.</p><div class="mt-5 flex items-center justify-between"><a class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-leaf transition-colors hover:text-gold" href="../tin-tuc/tim-kiem-nguon-cung-nong-san-tai-viet-nam/index.html" data-discover="true">Đọc thêm<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><span class="flex items-center gap-1.5 text-[10.5px] text-forest/40"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock h-3 w-3"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>6 phút đọc</span></div></div></article></div><div class="h-full" style="opacity: 1; transform: none;"><article class="group flex h-full flex-col overflow-hidden rounded-2xl border border-forest/10 bg-white transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_28px_60px_-36px_rgba(6,75,47,0.55)]"><a class="block aspect-[16/10] overflow-hidden" href="../tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/index.html" data-discover="true"><span class="inline-block relative h-full w-full transition-transform duration-[900ms] group-hover:scale-105" data-base44-image="" data-base44-image-src="../assets/images/e3369270f_generated_1a95ed11.p-ae807b0659.png"><span class="block relative w-full h-full overflow-hidden"><img src="../assets/images/e3369270f_generated_1a95ed11.p-678231b591.png" srcset="../assets/images/e3369270f_generated_1a95ed11.p-678231b591.png 1x, ../assets/images/e3369270f_generated_1a95ed11.p-ae807b0659.png 2x, ../assets/images/e3369270f_generated_1a95ed11.p-ae807b0659.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="Vai trò của kiểm soát chất lượng trong xuất khẩu nông sản"></span></span></a><div class="flex flex-1 flex-col p-6"><div class="flex flex-wrap items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.14em]"><span class="rounded-full bg-gold/12 px-2.5 py-1 text-gold">Chất lượng</span><span class="flex items-center gap-1.5 text-forest/40"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days h-3 w-3"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></svg>02/10/2026</span></div><h2 class="mt-4 font-heading text-[18px] leading-snug text-forest transition-colors group-hover:text-leaf"><a href="../tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/index.html" data-discover="true">Vai trò của kiểm soát chất lượng trong xuất khẩu nông sản</a></h2><p class="mt-3 flex-1 text-[12.5px] leading-relaxed text-forest/60">Kiểm soát chất lượng không chỉ là bước kiểm tra cuối cùng mà là quá trình xuyên suốt từ thu mua đến khi hàng được giao. Đây là nền tảng cho quan hệ hợp tác lâu dài.</p><div class="mt-5 flex items-center justify-between"><a class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-leaf transition-colors hover:text-gold" href="../tin-tuc/vai-tro-kiem-soat-chat-luong-xuat-khau-nong-san/index.html" data-discover="true">Đọc thêm<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><span class="flex items-center gap-1.5 text-[10.5px] text-forest/40"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock h-3 w-3"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>4 phút đọc</span></div></div></article></div></div></div></section><section class="bg-white pb-16 md:pb-24"><div class="container-page"><div class="" style="opacity: 1; transform: none;"><div class="relative overflow-hidden rounded-2xl bg-forest px-7 py-10 sm:px-10 md:py-12"><div class="absolute -right-16 -top-16 h-56 w-56 rounded-full border border-gold/25"></div><div class="absolute -bottom-24 right-10 h-64 w-64 rounded-full border border-gold/15"></div><div class="relative flex flex-col items-start justify-between gap-7 md:flex-row md:items-center"><div class="max-w-2xl"><p class="text-[10px] font-semibold uppercase tracking-[0.24em] text-gold-light">Liên hệ hợp tác</p><h2 class="mt-3 font-heading text-[22px] leading-snug text-white sm:text-[28px]">Bạn cần thêm thông tin về thị trường nông sản Việt Nam?</h2><p class="mt-3 text-[13px] leading-relaxed text-white/65">Gửi yêu cầu để VIETSPICES trao đổi về sản phẩm, quy cách đóng gói và kế hoạch cung ứng phù hợp với nhu cầu của bạn.</p></div><div class="flex flex-col gap-3 sm:flex-row"><a class="btn-gold group" href="../lien-he/index.html" data-discover="true">Gửi yêu cầu cho chúng tôi<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="tel:0917176828" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 px-6 py-3.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:border-gold hover:text-gold-light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone h-3.5 w-3.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>0917 176 828</a></div></div></div></div></div></section></main><footer class="vs-footer">
+ <div class="vs-wrap vs-footer__grid">
+  <div>
+   <a class="vs-footer__brand" href="../index.html"><img src="../images/logoVietSpices.png" alt="Logo VIETSPICES" width="76" height="76" loading="lazy"><span><b>VIETSPICES</b><span>Gamma FTA Việt Nam</span></span></a>
+   <p>Đối tác cung ứng nông sản và gia vị Việt Nam cho thị trường quốc tế. Kết nối nguồn hàng, gia công, đóng gói, quản lý chất lượng và hỗ trợ xuất khẩu.</p>
+  </div>
+  <div><h3>Liên kết nhanh</h3><ul><li><a href="../index.html">Trang chủ</a></li><li><a href="../gioi-thieu/index.html">Giới thiệu</a></li><li><a href="../san-pham/index.html">Sản phẩm</a></li><li><a href="../dich-vu/index.html">Dịch vụ</a></li><li><a href="../thi-truong-xuat-khau/index.html">Thị trường xuất khẩu</a></li><li><a href="../tin-tuc/index.html">Tin tức</a></li><li><a href="../lien-he/index.html">Liên hệ</a></li></ul></div>
+  <div><h3>Sản phẩm</h3><ul><li><a href="../san-pham/gung-tuoi/index.html">Gừng tươi</a></li><li><a href="../san-pham/toi/index.html">Tỏi</a></li><li><a href="../san-pham/que/index.html">Quế</a></li><li><a href="../san-pham/hoa-hoi/index.html">Hoa hồi</a></li><li><a href="../san-pham/ot/index.html">Ớt</a></li><li><a href="../san-pham/nghe/index.html">Nghệ</a></li></ul></div>
+  <div><h3>Thông tin liên hệ</h3><p class="vs-footer__company">CÔNG TY CỔ PHẦN GAMMA FTA VIETNAM</p>
+   <ul>
+    <li><a href="mailto:dqt@gammagroup.vn"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>dqt@gammagroup.vn</a></li>
+    <li><a href="tel:0917176828"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Hotline: 0917 176 828</a></li>
+    <li><a href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp: +84 971 337 387</a></li>
+   </ul>
+  </div>
+ </div>
+ <div class="vs-footer__bottom"><div class="vs-wrap"><p>Copyright © 2026 VIETSPICES. Bảo lưu mọi quyền.</p><p>CÔNG TY CỔ PHẦN GAMMA FTA VIETNAM</p></div></div>
+</footer><div class="vs-float">
+ <a class="vs-float__phone" href="tel:0917176828" aria-label="Gọi hotline 0917 176 828"><span class="vs-float__media"><img class="vs-float__img" src="../images/floating/icon-dien-thoai.png" alt="" width="48" height="48"></span><span class="vs-float__tip">Hotline 0917 176 828</span></a>
+ <a class="vs-float__wa" href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer" aria-label="Nhắn WhatsApp +84 971 337 387"><span class="vs-float__media"><img class="vs-float__img" src="../images/floating/icon-whatsapp.png" alt="" width="48" height="48"></span><span class="vs-float__tip">WhatsApp +84 971 337 387</span></a>
+ <button type="button" class="vs-float__zalo" aria-label="Liên hệ Zalo"><img src="../assets/img/zalo.webp" alt="Zalo" width="50" height="50" loading="lazy"><span class="vs-float__tip">Zalo</span></button>
+</div></div></div>
+
+<script src="../assets/site.js"></script>
+<script src="../popup.js"></script>
+<script src="../assets/js/vs.js"></script>
+</body></html>

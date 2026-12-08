@@ -1,0 +1,55 @@
+/* ==========================================================================
+   Trang giới thiệu (dùng chung thành phần với trang chủ: home.css + vs.css)
+   ========================================================================== */
+.vs-phero__company { margin-top: 12px; font-size: 13.5px; font-weight: 700; letter-spacing: .1em; color: var(--vs-gold); }
+.vs-phero--about h1 { font-size: clamp(30px, 3.5vw, 48px); }
+.vs-phero--about .vs-phero__media img { object-position: 55% 55%; }
+
+.vs-story { padding: clamp(50px, 5.6vw, 80px) 0 clamp(48px, 5vw, 72px); }
+.vs-story .vs-about__text h2 span { font-family: var(--font-body); }
+.vs-story .vs-about__text h2 b { font-size: clamp(27px, 2.8vw, 38px); line-height: 1.28; margin-top: 6px; text-wrap: balance; }
+
+.vs-fields { position: relative; padding: 6px 0 clamp(56px, 6vw, 84px); }
+.vs-fields__grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: 30px; position: relative; z-index: 3; }
+.vs-fcard { position: relative; display: block; aspect-ratio: 3 / 4.3; border-radius: 16px; overflow: hidden; color: #fff; background: var(--vs-g800); box-shadow: 0 18px 28px -18px rgba(4, 51, 28, .7), 0 0 0 1px rgba(236, 202, 106, .25); transition: transform .35s ease, box-shadow .35s ease; }
+.vs-fcard:hover { transform: translateY(-6px); box-shadow: 0 24px 32px -20px rgba(4, 51, 28, .75), 0 0 0 1.5px var(--vs-gold); }
+.vs-fcard img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
+.vs-fcard:hover img { transform: scale(1.07); }
+.vs-fcard::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 42%, rgba(6, 55, 27, .78) 66%, rgba(3, 38, 19, .98)); }
+.vs-fcard h3 { position: absolute; z-index: 2; left: 16px; right: 16px; bottom: 56px; font-family: var(--font-heading); font-size: 16.5px; line-height: 1.4; }
+.vs-fcard .vs-pcard__go { left: 16px; right: auto; bottom: 13px; }
+.vs-fields__note { margin-top: 14px; text-align: center; font-size: 12.5px; color: var(--vs-muted); }
+
+.vs-values { padding: clamp(60px, 6.4vw, 90px) 0 clamp(56px, 6vw, 82px); }
+.vs-values .vs-head h2 { color: #fff; }
+.vs-values__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 36px; position: relative; z-index: 2; }
+.vs-values .vs-head { position: relative; z-index: 2; }
+.vs-values .vs-why__item:first-child { border-left: 0; }
+.vs-values .vs-why__item { padding-inline: 22px; }
+.vs-values .vs-why__item h3 { font-family: var(--font-heading); font-size: 18px; }
+.vs-values .vs-why__item p { font-size: 14px; }
+
+.vs-cta { position: relative; isolation: isolate; color: #fff; padding: clamp(60px, 7vw, 100px) 0; background: #07431f; }
+.vs-cta__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left center; z-index: -1; }
+.vs-cta__text { margin-left: auto; max-width: 640px; }
+.vs-cta h2 { margin-top: 8px; }
+.vs-cta__text > p:not(.vs-eyebrow) { margin-top: 14px; color: rgba(255, 255, 255, .9); }
+.vs-cta__actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+
+@media (max-width: 1100px) {
+  .vs-fields__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .vs-fcard { aspect-ratio: 3 / 3.6; }
+}
+@media (max-width: 760px) {
+  .vs-fields__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .vs-fcard:last-child { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
+  .vs-fcard h3 { font-size: 14px; left: 12px; right: 12px; bottom: 52px; }
+  .vs-fcard .vs-pcard__go { left: 12px; }
+  .vs-values__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 0; }
+  .vs-values .vs-why__item { padding-inline: 12px; }
+  .vs-values .vs-why__item:nth-child(odd) { border-left: 0; }
+  .vs-cta__bg { opacity: .32; }
+  .vs-cta__text { margin-inline: auto; text-align: center; }
+  .vs-cta__actions { justify-content: center; }
+}
+@media (max-width: 480px) { .vs-cta__actions .vs-btn { width: 100%; } }

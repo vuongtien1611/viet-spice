@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+  <meta charset="utf-8">
+  <link href="../../images/logoVietSpices.png" rel="icon" type="image/png">
+  <link href="../../images/logoVietSpices.png" rel="apple-touch-icon">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>ベトナム産農産物・スパイス製品 | VIETSPICES</title>
+  <meta content="VIETSPICESの製品一覧：生姜、ニンニク、シナモン、八角、唐辛子、ターメリック。厳選して供給・輸出するベトナム産農産物とスパイス。" name="description">
+  <meta content="index, follow" name="robots">
+  <meta content="VIETSPICES" property="og:site_name">
+  <meta content="website" property="og:type">
+  <meta content="ベトナム産農産物・スパイス製品 | VIETSPICES" property="og:title">
+  <meta content="VIETSPICESの製品一覧：生姜、ニンニク、シナモン、八角、唐辛子、ターメリック。厳選して供給・輸出するベトナム産農産物とスパイス。" property="og:description">
+  <meta content="https://viet-spice-link.base44.app/assets/images/b2fdf3b52_image-faedbb9293.png" property="og:image">
+  <meta content="summary_large_image" name="twitter:card">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet">
+  
+  <script type="module">
+   if (window.self === window.top) {
+  let lastPath = "";
+  // The visitor's analytics_storage choice from window.__b44Consent; null until one is known.
+  let consentGranted = null;
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  // Same rules as @base44/sdk analytics. Read on every send: the server sets the meta.
+  function analyticsMode() {
+    const meta = document.querySelector('meta[name="base44-analytics"]');
+    return meta ? meta.getAttribute("content") : null;
+  }
+  function deniedBefore() {
+    try {
+      return window.localStorage.getItem("base44_analytics_denied") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+  function mayTrack() {
+    const mode = analyticsMode();
+    if (mode === "off") return false;
+    if (mode === "consent") return consentGranted === true;
+    if (mode === "on") return consentGranted === null ? !deniedBefore() : consentGranted;
+    return true;
+  }
+  function trackPageView() {
+    if (!mayTrack()) return;
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "6aec5c4b48b9d55f3afecf24";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  // A module script runs after the head's classic scripts, so the listener exists by now.
+  // Without it, "consent" never sends and "on" relies on the saved Decline only.
+  try {
+    if (window.__b44Consent) {
+      window.__b44Consent.on(
+        "analytics_storage",
+        function () {
+          consentGranted = true;
+          trackPageView();
+        },
+        function () {
+          consentGranted = false;
+          // A later grant sends the page the visitor is on, even one they saw before.
+          lastPath = "";
+        }
+      );
+    }
+  } catch (e) {}
+  trackPageView();
+}
+  </script>
+  <meta content="on" name="base44-analytics">
+  <script id="b44-consent-listener">
+   (function () {
+  if (window.__b44Consent) return;
+  var state = {};
+  var listeners = [];
+  function notify(listener) {
+    try {
+      (state[listener.category] === "granted" ? listener.grant : listener.revoke)();
+    } catch (e) {}
+  }
+  function read(entry) {
+    if (!entry || entry[0] !== "consent" || entry[1] !== "update" || !entry[2]) return;
+    for (var category in entry[2]) {
+      state[category] = entry[2][category];
+      for (var i = 0; i < listeners.length; i++) {
+        if (listeners[i].category === category) notify(listeners[i]);
+      }
+    }
+  }
+  var dataLayer = (window.dataLayer = window.dataLayer || []);
+  // The banner may have restored the visitor's saved choice before this script ran.
+  for (var i = 0; i < dataLayer.length; i++) read(dataLayer[i]);
+  var push = dataLayer.push;
+  dataLayer.push = function () {
+    var result = push.apply(dataLayer, arguments);
+    for (var j = 0; j < arguments.length; j++) read(arguments[j]);
+    return result;
+  };
+  window.__b44Consent = {
+    on: function (category, grant, revoke) {
+      var listener = { category: category, grant: grant, revoke: revoke };
+      listeners.push(listener);
+      if (category in state) notify(listener);
+    },
+  };
+})();
+  </script>
+  <meta content="on" data-source="default" name="base44-visitor-tracking">
+  <script id="b44-visitor-tracking">
+   (function () {
+  try {
+    if (window.top !== window) return;
+    var CONSENT_CATEGORY = "analytics_storage";
+    var attributes = "; Path=/; Secure; SameSite=Lax";
+    var keep = "; Max-Age=2592000" + attributes;
+    // Read now: the app's router may drop ?ref= before the visitor consents.
+    var referrerId = new URLSearchParams(window.location.search).get("ref");
+    var referrerOrigin = document.referrer && new URL(document.referrer).origin;
+    function write() {
+      if (referrerId && /^[0-9a-f]{24}$/i.test(referrerId)) {
+        document.cookie = "base44_referrer_id=" + referrerId + keep;
+      }
+      // First touch: a return from a sign-in or checkout page must not replace who sent the visitor.
+      var hasOrigin = /(?:^|;\s*)base44_referrer_origin=/.test(document.cookie);
+      if (!hasOrigin && /^https?:\/\//.test(referrerOrigin) && referrerOrigin !== window.location.origin) {
+        document.cookie = "base44_referrer_origin=" + referrerOrigin + keep;
+      }
+    }
+    function clear() {
+      document.cookie = "base44_referrer_id=; Max-Age=0" + attributes;
+      document.cookie = "base44_referrer_origin=; Max-Age=0" + attributes;
+    }
+    var meta = document.querySelector('meta[name="base44-visitor-tracking"]');
+    var signal = navigator.globalPrivacyControl;
+    // Global Privacy Control opts the visitor out of tracking Base44 turned on by default.
+    var optOut = meta && meta.getAttribute("data-source") === "default" && signal;
+    if (meta && meta.getAttribute("data-privacy-signals") === "honor") {
+      optOut = signal || navigator.doNotTrack === "1";
+    }
+    if (optOut) {
+      clear();
+    } else if (meta && meta.content === "consent") {
+      window.__b44Consent.on(CONSENT_CATEGORY, write, clear);
+    } else {
+      write();
+    }
+  } catch (e) {}
+})();
+  </script>
+  <meta content="yes" name="mobile-web-app-capable">
+  <meta content="black" name="apple-mobile-web-app-status-bar-style">
+  <meta content="VIETSPICES" name="apple-mobile-web-app-title">
+  
+  <link rel="stylesheet" href="../../popup.css">
+  <link rel="stylesheet" href="../../assets/css/vs.css">
+  <link rel="stylesheet" href="../../assets/css/products.css">
+  <link rel="preload" as="image" imagesrcset="../../assets/img/hero-land-800.webp 800w, ../../assets/img/hero-land-1200.webp 1200w, ../../assets/img/hero-land-1672.webp 1672w" imagesizes="(max-width:900px) 100vw, 68vw">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://viet-spice-link.base44.app/ja/"},{"@type":"ListItem","position":2,"name":"製品","item":"https://viet-spice-link.base44.app/ja/san-pham/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"シナモン","url":"https://viet-spice-link.base44.app/ja/san-pham/que/"},{"@type":"ListItem","position":2,"name":"八角","url":"https://viet-spice-link.base44.app/ja/san-pham/hoa-hoi/"},{"@type":"ListItem","position":3,"name":"唐辛子","url":"https://viet-spice-link.base44.app/ja/san-pham/ot/"},{"@type":"ListItem","position":4,"name":"生姜","url":"https://viet-spice-link.base44.app/ja/san-pham/gung-tuoi/"},{"@type":"ListItem","position":5,"name":"ニンニク","url":"https://viet-spice-link.base44.app/ja/san-pham/toi/"},{"@type":"ListItem","position":6,"name":"ターメリック","url":"https://viet-spice-link.base44.app/ja/san-pham/nghe/"}]}</script>
+  <meta name="theme-color" content="#05391f">
+  <script>document.documentElement.classList.add("vs-js")</script>
+
+  <meta property="og:url" content="https://viet-spice-link.base44.app/ja/san-pham/">
+  <link rel="canonical" href="https://viet-spice-link.base44.app/ja/san-pham/">
+  <link rel="alternate" hreflang="en" href="https://viet-spice-link.base44.app/san-pham/">
+  <link rel="alternate" hreflang="vi" href="https://viet-spice-link.base44.app/vi/san-pham/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://viet-spice-link.base44.app/zh/san-pham/">
+  <link rel="alternate" hreflang="ko" href="https://viet-spice-link.base44.app/ko/san-pham/">
+  <link rel="alternate" hreflang="ja" href="https://viet-spice-link.base44.app/ja/san-pham/">
+  <link rel="alternate" hreflang="x-default" href="https://viet-spice-link.base44.app/san-pham/">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script>window.VSP_LANG="ja";window.VSP_I18N={"illustration":"（イメージ）","shot1":"蔓に実る青胡椒","shot2":"朝日の農地の丘","shot3":"原料産地の栽培農園","shot4":"港のコンテナ船","count":"{total}件中{n}件を表示","prevPage":"前のページ","page":"{n}ページ","nextPage":"次のページ","zalo":"Zaloチャンネルは現在準備中です。お急ぎの場合はホットラインまたはWhatsAppでご連絡ください。","formNotice":"お問い合わせありがとうございます。（ローカル静的HTML/CSS/JS版のため、実際の送信にはバックエンドまたはAPIの接続が必要です。）"};</script>
+</head>
+ <body>
+  <div id="root"><a class="vs-skip" href="#main-content">本文へスキップ</a>
+<header class="vs-header">
+ <div class="vs-wrap vs-header__in">
+  <a class="vs-brand" href="../index.html" aria-label="VIETSPICES – ホーム"><img class="vs-brand__mark" src="../../images/logoVietSpices.png" alt="VIETSPICES ロゴ" width="52" height="52"><span class="vs-brand__name">VIETSPICES</span></a>
+  <nav class="vs-nav" aria-label="メインナビゲーション"><div class="vs-nav__item"><a class="vs-nav__link" href="../index.html">ホーム</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../gioi-thieu/index.html">会社紹介</a></div><div class="vs-nav__item"><a class="vs-nav__link" aria-current="page" href="../san-pham/index.html">製品<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../san-pham/gung-tuoi/index.html">生姜</a><a href="../san-pham/toi/index.html">ニンニク</a><a href="../san-pham/que/index.html">シナモン</a><a href="../san-pham/hoa-hoi/index.html">八角</a><a href="../san-pham/ot/index.html">唐辛子</a><a href="../san-pham/nghe/index.html">ターメリック</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" href="../dich-vu/index.html">サービス<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../dich-vu/tim-kiem-nguon-cung-ung/index.html">調達先の開拓</a><a href="../dich-vu/gia-cong-va-dong-goi/index.html">加工・包装</a><a href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html">品質監督・管理</a><a href="../dich-vu/ho-tro-xuat-khau-logistics/index.html">輸出・物流サポート</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" href="../thi-truong-xuat-khau/index.html">輸出市場</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../tin-tuc/index.html">ニュース</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../lien-he/index.html">お問い合わせ</a></div></nav>
+  <div class="vs-tools">
+   <div class="vs-lang">
+            <button type="button" class="vs-lang__btn" aria-expanded="false" aria-label="言語を選択"><img src="../../assets/img/flag-jp.webp" alt="" width="24" height="17"><span>JA</span><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="vs-lang__menu" hidden><ul aria-label="言語一覧"><li><a class="vs-lang__opt" href="../../san-pham/index.html" hreflang="en" lang="en" data-lang="en"><svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" fill="#012169"/><path d="m0 0 24 17M24 0 0 17" stroke="#fff" stroke-width="3.4"/><path d="m0 0 24 17M24 0 0 17" stroke="#C8102E" stroke-width="1.4"/><path d="M12 0v17M0 8.5h24" stroke="#fff" stroke-width="5.4"/><path d="M12 0v17M0 8.5h24" stroke="#C8102E" stroke-width="3.2"/></svg><span>English</span><small>EN</small></a></li><li><a class="vs-lang__opt" href="../../vi/san-pham/index.html" hreflang="vi" lang="vi" data-lang="vi"><img src="../../assets/img/flag-vn.webp" alt="" width="24" height="17" loading="lazy"><span>Tiếng Việt</span><small>VI</small></a></li><li><a class="vs-lang__opt" href="../../zh/san-pham/index.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="../../assets/img/flag-cn.webp" alt="" width="24" height="17" loading="lazy"><span>中文</span><small>ZH</small></a></li><li><a class="vs-lang__opt" href="../../ko/san-pham/index.html" hreflang="ko" lang="ko" data-lang="ko"><img src="../../assets/img/flag-kr.webp" alt="" width="24" height="17" loading="lazy"><span>한국어</span><small>KO</small></a></li><li><a class="vs-lang__opt" href="./index.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="true"><img src="../../assets/img/flag-jp.webp" alt="" width="24" height="17" loading="lazy"><span>日本語</span><small>JA</small></a></li></ul></div>
+          </div>
+   <a class="vs-header__cta btn-quote-vs" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>お見積り</a>
+   <button type="button" class="vs-burger" aria-label="メニューを開く" aria-expanded="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+ </div>
+ <nav class="vs-drawer" aria-label="モバイルメニュー" hidden><a href="../index.html">ホーム</a><a href="../gioi-thieu/index.html">会社紹介</a><a href="../san-pham/index.html" aria-current="page">製品</a><div class="vs-drawer__sub"><a href="../san-pham/gung-tuoi/index.html">生姜</a><a href="../san-pham/toi/index.html">ニンニク</a><a href="../san-pham/que/index.html">シナモン</a><a href="../san-pham/hoa-hoi/index.html">八角</a><a href="../san-pham/ot/index.html">唐辛子</a><a href="../san-pham/nghe/index.html">ターメリック</a></div><a href="../dich-vu/index.html">サービス</a><div class="vs-drawer__sub"><a href="../dich-vu/tim-kiem-nguon-cung-ung/index.html">調達先の開拓</a><a href="../dich-vu/gia-cong-va-dong-goi/index.html">加工・包装</a><a href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html">品質監督・管理</a><a href="../dich-vu/ho-tro-xuat-khau-logistics/index.html">輸出・物流サポート</a></div><a href="../thi-truong-xuat-khau/index.html">輸出市場</a><a href="../tin-tuc/index.html">ニュース</a><a href="../lien-he/index.html">お問い合わせ</a><a class="vs-btn vs-btn--ivory" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>お見積り・カタログ請求</a></nav>
+</header><main id="main-content" class="vs-main">
+<section class="vs-phero">
+ <img class="vs-leaf" src="../../assets/img/leaf-top.webp" alt="" aria-hidden="true" width="224" height="239" loading="lazy" style="right:0;top:0;width:170px">
+ <img class="vs-leaf vs-leaf--hide-sm" src="../../assets/img/leaf-branch.webp" alt="" aria-hidden="true" width="291" height="394" loading="lazy" style="right:-112px;bottom:-70px;width:200px">
+ <img class="vs-leaf vs-leaf--flip vs-leaf--hide-sm" src="../../assets/img/leaf-branch.webp" alt="" aria-hidden="true" width="291" height="394" loading="lazy" style="left:-130px;bottom:-96px;width:200px">
+ <div class="vs-phero__media"><img src="../../assets/img/hero-land-1672.webp" srcset="../../assets/img/hero-land-800.webp 800w, ../../assets/img/hero-land-1200.webp 1200w, ../../assets/img/hero-land-1672.webp 1672w" sizes="(max-width:900px) 100vw, 68vw" alt="早朝の農地の丘を背にした胡椒、唐辛子、生姜、シナモン、八角" width="1672" height="941" fetchpriority="high" decoding="async"></div>
+ <svg class="vs-phero__arc" viewBox="0 0 200 400" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="vsArc" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".55" stop-color="#e6b93f"/><stop offset="1" stop-color="#8cc63f" stop-opacity="0"/></linearGradient></defs><path d="M196 0C80 80 22 220 30 400" fill="none" stroke="url(#vsArc)" stroke-width="9" opacity=".25" vector-effect="non-scaling-stroke"/><path d="M196 0C80 80 22 220 30 400" fill="none" stroke="url(#vsArc)" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
+ <div class="vs-wrap"><div class="vs-phero__text">
+  <nav class="vs-crumbs" aria-label="パンくずリスト"><a href="../index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg>ホーム</a><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg><span aria-current="page">製品</span></nav>
+  <p class="vs-eyebrow vs-eyebrow--gold">VIETSPICESの製品</p>
+  <h1>製品一覧<span class="vs-sr"> ― ベトナム産農産物とスパイス</span></h1>
+  <p class="vs-phero__lead">VIETSPICESが厳選し、国内外のお客様にご提供する農産物とスパイスをご覧ください。</p>
+  <span class="vs-rule"></span>
+ </div></div>
+</section>
+<div class="vs-wrap vs-strip"><ul class="vs-strip__card"><li class="vs-strip__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><div><b>調達先</b><span>ベトナム現地</span></div></li><li class="vs-strip__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6M2 9h20"/></svg><div><b>重視</b><span>品質管理</span></div></li><li class="vs-strip__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 21.7a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7z"/><path d="M12 22V12M3.3 7 12 12l8.7-5M7.5 4.3l9 5.1"/></svg><div><b>豊富な</b><span>品目・仕様</span></div></li><li class="vs-strip__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.6a1 1 0 0 0-.2-.6l-3.5-4.4a1 1 0 0 0-.8-.4H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><div><b>サポート</b><span>海外輸出</span></div></li></ul></div>
+
+<section class="vs-shop" aria-label="製品リスト">
+ <div class="vs-wrap vs-shop__in">
+  <aside class="vs-side" aria-label="カテゴリーと絞り込み">
+   <div class="vs-panel"><p class="vs-panel__head vs-panel__head--dark"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg>製品一覧</p><ul class="vs-cats"><li><button type="button" class="vs-catbtn" data-filter="all" aria-pressed="true"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.500"/><rect x="14" y="3" width="7" height="7" rx="1.500"/><rect x="14" y="14" width="7" height="7" rx="1.500"/><rect x="3" y="14" width="7" height="7" rx="1.500"/></svg><span>すべての製品</span><small>(6)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="spice" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 20h10M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg><span>スパイス</span><small>(4)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="farm" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>農産物</span><small>(2)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="ginger" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 21c-3-1-5-4-3-7 1-2 3-2 4-1 0-3 0-6 3-7 2-1 3 1 3 3 2-2 5-2 6 0 1 3-2 4-4 4 1 3-1 6-4 7"/></svg><span>生姜</span><small>(1)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="garlic" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3c0 4-8 6-8 12a6 6 0 0 0 8 5 6 6 0 0 0 8-5c0-6-8-8-8-12Z"/><path d="M12 8c-3 4-4 8 0 12 4-4 3-8 0-12"/></svg><span>ニンニク</span><small>(1)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="cinnamon" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 16 15 5a3 3 0 0 1 4 4L8 20a3 3 0 0 1-4-4Z"/><circle cx="6" cy="18" r="1"/><path d="m9 11 4 4"/></svg><span>シナモン</span><small>(1)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="star_anise" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 2 2 7 6-4-4 6 7 2-7 2 3 6-5-4-2 6-2-6-5 4 3-6-6-2 7-2-4-6 6 4Z"/></svg><span>八角</span><small>(1)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="chili" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 8c3 1 4 4 2 7-3 4-8 6-14 6 5-2 6-5 7-9 1-3 3-5 5-4Z"/><path d="M16 8c0-3 1-4 4-5"/></svg><span>唐辛子</span><small>(1)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="turmeric" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 20c-2-3 0-6 3-7l6-8c2-3 6-1 5 2l-4 8c0 4-6 8-10 5Z"/><path d="m9 13 4 3M12 9l4 2"/></svg><span>ターメリック</span><small>(1)</small></button></li></ul></div>
+   <div class="vs-panel">
+    <p class="vs-panel__head vs-panel__head--light vs-filter-title"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>製品の絞り込み</p>
+    <button type="button" class="vs-panel__head vs-panel__head--light vs-filter-toggle" aria-expanded="false"><span><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>製品の絞り込み</span><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+    <div class="vs-filters">
+     <fieldset><legend>製品の形状</legend><label class="vs-check"><input type="checkbox" name="forms" value="fresh"><span>生鮮 <small>(3)</small></span></label><label class="vs-check"><input type="checkbox" name="forms" value="dried"><span>乾燥 <small>(3)</small></span></label><label class="vs-check"><input type="checkbox" name="forms" value="powder"><span>粉末 <small>(3)</small></span></label></fieldset>
+     <fieldset><legend>包装仕様</legend><label class="vs-check"><input type="checkbox" name="pack" value="pp"><span>PP袋 <small>(5)</small></span></label><label class="vs-check"><input type="checkbox" name="pack" value="carton"><span>カートン <small>(6)</small></span></label><label class="vs-check"><input type="checkbox" name="pack" value="net"><span>袋・メッシュ袋 <small>(4)</small></span></label></fieldset>
+     <button type="button" class="vs-clear" data-clear><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 0 1 15-6.700L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.700L3 16M3 21v-5h5"/></svg>絞り込みを解除</button>
+    </div>
+   </div>
+  </aside>
+  <div>
+   <div class="vs-toolbar" role="search">
+    <div class="vs-search"><label class="vs-sr" for="vs-search">製品を検索</label><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="vs-search" type="search" placeholder="製品を検索（例：生姜、シナモン、八角）…" autocomplete="off"></div>
+    <div class="vs-sort"><label for="vs-sort">並び替え：</label><select id="vs-sort"><option value="default">標準</option><option value="az">名前 昇順</option><option value="za">名前 降順</option><option value="fav">お気に入り順</option></select></div>
+    <div class="vs-views" role="group" aria-label="表示形式"><button type="button" data-view="grid" aria-pressed="true" aria-label="グリッド表示"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.500"/><rect x="14" y="3" width="7" height="7" rx="1.500"/><rect x="14" y="14" width="7" height="7" rx="1.500"/><rect x="3" y="14" width="7" height="7" rx="1.500"/></svg></button><button type="button" data-view="list" aria-pressed="false" aria-label="リスト表示"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></button></div>
+   </div>
+   <div class="vs-grid" data-catalogue><article class="vs-item" data-product data-order="0" data-name="シナモン" data-keywords="cinnamon シナモン 桂皮 けいひ スティック 樹皮 パウダー スパイス" data-category="spice cinnamon" data-forms="powder" data-pack="pp carton">
+     <a class="vs-item__img" href="../san-pham/que/index.html" tabindex="-1"><img src="../../assets/img/card-cinnamon-760.webp" srcset="../../assets/img/card-cinnamon-420.webp 420w, ../../assets/img/card-cinnamon-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="シナモン – VIETSPICESのベトナム産スパイス" width="760" height="570" fetchpriority="high" decoding="async"></a><span class="vs-tag vs-tag--spice">スパイス</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/que/index.html">シナモン</a></h2><p class="vs-item__desc">天然の豊かな香りが特長のベトナム産シナモン。食品、調味料、工業加工に適しています。</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>PP袋、カートン</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>スティック、樹皮、粉末</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/que/index.html">詳しく見る<span class="vs-sr"> シナモン</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="cinnamon" aria-pressed="false" aria-label="シナモンをお気に入りに追加"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item" data-product data-order="1" data-name="八角" data-keywords="star anise 八角 スターアニス はっかく スパイス" data-category="spice star_anise" data-forms="dried" data-pack="pp carton">
+     <a class="vs-item__img" href="../san-pham/hoa-hoi/index.html" tabindex="-1"><img src="../../assets/img/card-star-anise-760.webp" srcset="../../assets/img/card-star-anise-420.webp 420w, ../../assets/img/card-star-anise-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="八角 – VIETSPICESのベトナム産スパイス" width="760" height="570" fetchpriority="high" decoding="async"></a><span class="vs-tag vs-tag--spice">スパイス</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/hoa-hoi/index.html">八角</a></h2><p class="vs-item__desc">特徴的な形と際立つ香りのベトナム産八角。食品加工や調味料製造にご利用いただけます。</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>PP袋、カートン</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>乾燥八角</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/hoa-hoi/index.html">詳しく見る<span class="vs-sr"> 八角</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="star_anise" aria-pressed="false" aria-label="八角をお気に入りに追加"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item" data-product data-order="2" data-name="唐辛子" data-keywords="chili 唐辛子 とうがらし 乾燥 粉末 スパイス" data-category="spice chili" data-forms="fresh dried powder" data-pack="pp carton net">
+     <a class="vs-item__img" href="../san-pham/ot/index.html" tabindex="-1"><img src="../../assets/img/card-chili-760.webp" srcset="../../assets/img/card-chili-420.webp 420w, ../../assets/img/card-chili-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="唐辛子 – VIETSPICESのベトナム産スパイス" width="760" height="570" fetchpriority="high" decoding="async"></a><span class="vs-tag vs-tag--spice">スパイス</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/ot/index.html">唐辛子</a></h2><p class="vs-item__desc">製品特性とお客様の用途に合わせて選定したベトナム産唐辛子。食品加工・輸出向けです。</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>PP袋、カートン、メッシュ袋</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>生鮮、乾燥、粉末</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/ot/index.html">詳しく見る<span class="vs-sr"> 唐辛子</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="chili" aria-pressed="false" aria-label="唐辛子をお気に入りに追加"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item" data-product data-order="3" data-name="生姜" data-keywords="ginger 生姜 しょうが ショウガ 有機 スパイス" data-category="spice ginger" data-forms="fresh" data-pack="net carton">
+     <a class="vs-item__img" href="../san-pham/gung-tuoi/index.html" tabindex="-1"><img src="../../assets/img/card-ginger-760.webp" srcset="../../assets/img/card-ginger-420.webp 420w, ../../assets/img/card-ginger-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="生姜 – VIETSPICESのベトナム産農産物" width="760" height="570" fetchpriority="high" decoding="async"></a><span class="vs-tag"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg>有機</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/gung-tuoi/index.html">生姜</a></h2><p class="vs-item__desc">大きく締まりがあり、自然な香りを持つベトナム産大生姜。食品加工・輸出に適しています。</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>20 kg／30 kgメッシュ袋</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>有機原料あり</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/gung-tuoi/index.html">詳しく見る<span class="vs-sr"> 生姜</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="ginger" aria-pressed="false" aria-label="生姜をお気に入りに追加"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item" data-product data-order="4" data-name="ニンニク" data-keywords="garlic ニンニク にんにく 大蒜 農産物" data-category="farm garlic" data-forms="" data-pack="pp carton net">
+     <a class="vs-item__img" href="../san-pham/toi/index.html" tabindex="-1"><img src="../../assets/img/card-garlic-760.webp" srcset="../../assets/img/card-garlic-420.webp 420w, ../../assets/img/card-garlic-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="ニンニク – VIETSPICESのベトナム産農産物" width="760" height="570" loading="lazy" decoding="async"></a><span class="vs-tag vs-tag--spice">農産物</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/toi/index.html">ニンニク</a></h2><p class="vs-item__desc">独特の風味を持つベトナム産ニンニクを、用途・加工・流通のニーズに合わせて選別・分級します。</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>メッシュ袋、PP袋、カートン</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>丸ごとニンニク</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/toi/index.html">詳しく見る<span class="vs-sr"> ニンニク</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="garlic" aria-pressed="false" aria-label="ニンニクをお気に入りに追加"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item" data-product data-order="5" data-name="ターメリック" data-keywords="turmeric ターメリック ウコン うこん 粉末 農産物" data-category="farm turmeric" data-forms="fresh dried powder" data-pack="pp carton net">
+     <a class="vs-item__img" href="../san-pham/nghe/index.html" tabindex="-1"><img src="../../assets/img/card-turmeric-760.webp" srcset="../../assets/img/card-turmeric-420.webp 420w, ../../assets/img/card-turmeric-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="ターメリック – VIETSPICESのベトナム産農産物" width="760" height="570" loading="lazy" decoding="async"></a><span class="vs-tag vs-tag--spice">農産物</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/nghe/index.html">ターメリック</a></h2><p class="vs-item__desc">ベトナム産ターメリックを生、乾燥、粉末の各形態で、加工・流通向けに供給します。</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>PP袋、メッシュ袋、カートン</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>生鮮、乾燥、粉末</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/nghe/index.html">詳しく見る<span class="vs-sr"> ターメリック</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="turmeric" aria-pressed="false" aria-label="ターメリックをお気に入りに追加"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item vs-item--cta" data-extra>
+     <a class="vs-item__img" data-vsp-open-popup data-vsp-product="other" href="../lien-he/index.html" tabindex="-1"><img src="../../assets/img/card-other-760.webp" srcset="../../assets/img/card-other-420.webp 420w, ../../assets/img/card-other-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="木のテーブルに並ぶ各種スパイス" width="760" height="570" loading="lazy" decoding="async"></a>
+     <div class="vs-item__body"><h2>その他の製品</h2><p class="vs-item__desc">ほかの農産物やスパイスをお探しですか。お問い合わせいただければご相談します。</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>ご要望に応じた調達</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.500 2.500a1 1 0 1 0 3-3l-3.900-3.900a3 3 0 0 0-4.200 0l-.900.900a1 1 0 1 1-3-3l2.800-2.800a5.800 5.800 0 0 1 7.100-.900l.5.3a2 2 0 0 0 1.400.2L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.500 6.500a1 1 0 1 0 3-3M3 4h8"/></svg><span>ご注文ごとに相談</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" data-vsp-open-popup data-vsp-product="other" href="../lien-he/index.html">お問い合わせを送信<svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div>
+    </article>
+    <article class="vs-item vs-item--cta" data-extra>
+     <a class="vs-item__img" data-vsp-open-popup href="../lien-he/index.html" tabindex="-1"><img src="../../assets/img/factory-packing-800.webp" srcset="../../assets/img/factory-packing-480.webp 480w, ../../assets/img/factory-packing-800.webp 800w" sizes="(max-width:900px) 50vw, 250px" alt="スパイス包装ラインのイメージ" width="800" height="1067" loading="lazy" decoding="async" style="object-position:50% 62%"></a>
+     <div class="vs-item__body"><h2>ご注文ごとに専用の仕様</h2><p class="vs-item__desc">VIETSPICESは製品の形状、等級基準、包装の選定をサポートします。ご関心のある製品についてお気軽にご相談ください。</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 21.7a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7z"/><path d="M12 22V12M3.3 7 12 12l8.7-5M7.5 4.3l9 5.1"/></svg><span>柔軟な仕様</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>ご要望に応じて</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" data-vsp-open-popup href="../lien-he/index.html">お問い合わせ<svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div>
+    </article></div>
+   <div class="vs-empty" hidden><p>現在の条件に一致する製品はありません。</p><button type="button" class="vs-btn vs-btn--outline" data-clear>絞り込みを解除</button></div>
+   <p class="vs-count" role="status"></p>
+   <nav class="vs-pager" aria-label="ページ送り"></nav>
+  </div>
+ </div>
+</section>
+
+<section class="vs-cat vs-cat--dark" aria-labelledby="cat-title">
+ <svg class="vs-curve vs-curve--top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V14C1180 52 960 58 720 34 470 9 240 12 0 52Z" fill="#f6f5e9"/><path d="M0 52C240 12 470 9 720 34c240 24 460 18 720-20" fill="none" stroke="#e9d77a" stroke-width="2" opacity=".75" vector-effect="non-scaling-stroke"/></svg>
+ <img class="vs-leaf vs-leaf--flip vs-leaf--hide-sm" src="../../assets/img/leaf-branch.webp" alt="" aria-hidden="true" width="291" height="394" loading="lazy" style="left:-72px;top:-10px;width:200px">
+ <img class="vs-leaf vs-leaf--hide-sm" src="../../assets/img/leaf-branch.webp" alt="" aria-hidden="true" width="291" height="394" loading="lazy" style="right:-60px;top:-24px;width:200px">
+ <div class="vs-wrap vs-cat__in" data-reveal>
+  <div class="vs-books" aria-hidden="true"><img src="../../assets/img/catalogue-420.webp" srcset="../../assets/img/catalogue-240.webp 240w, ../../assets/img/catalogue-420.webp 420w" sizes="142px" alt="" width="420" height="560" loading="lazy" decoding="async"><img src="../../assets/img/catalogue-420.webp" srcset="../../assets/img/catalogue-240.webp 240w, ../../assets/img/catalogue-420.webp 420w" sizes="142px" alt="" width="420" height="560" loading="lazy" decoding="async"></div>
+  <div><h2 class="vs-cat__title" id="cat-title">製品カタログとお見積りを請求</h2>
+   <p class="vs-cat__text">ベトナムで信頼できるサプライヤーをお探しですか。製品、包装仕様、供給計画についてご相談を承ります。</p></div>
+  <div class="vs-cat__actions"><a class="vs-btn vs-btn--ivory" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>今すぐ請求</a>
+   <div class="vs-cat__links"><a href="../lien-he/index.html">お問い合わせはこちら</a><a href="tel:0917176828">0917 176 828</a></div></div>
+ </div>
+</section>
+</main><footer class="vs-footer">
+ <div class="vs-wrap vs-footer__grid">
+  <div>
+   <a class="vs-footer__brand" href="../index.html"><img src="../../images/logoVietSpices.png" alt="VIETSPICES ロゴ" width="76" height="76" loading="lazy"><span><b>VIETSPICES</b><span>Gamma FTA Vietnam</span></span></a>
+   <p>国際市場向けのベトナム産農産物・スパイス供給パートナー。調達、加工、包装、品質管理、輸出サポートを行います。</p>
+  </div>
+  <div><h3>クイックリンク</h3><ul><li><a href="../index.html">ホーム</a></li><li><a href="../gioi-thieu/index.html">会社紹介</a></li><li><a href="../san-pham/index.html">製品</a></li><li><a href="../dich-vu/index.html">サービス</a></li><li><a href="../thi-truong-xuat-khau/index.html">輸出市場</a></li><li><a href="../tin-tuc/index.html">ニュース</a></li><li><a href="../lien-he/index.html">お問い合わせ</a></li></ul></div>
+  <div><h3>製品</h3><ul><li><a href="../san-pham/gung-tuoi/index.html">生姜</a></li><li><a href="../san-pham/toi/index.html">ニンニク</a></li><li><a href="../san-pham/que/index.html">シナモン</a></li><li><a href="../san-pham/hoa-hoi/index.html">八角</a></li><li><a href="../san-pham/ot/index.html">唐辛子</a></li><li><a href="../san-pham/nghe/index.html">ターメリック</a></li></ul></div>
+  <div><h3>連絡先</h3><p class="vs-footer__company">GAMMA FTA VIETNAM 株式会社</p>
+   <ul>
+    <li><a href="mailto:dqt@gammagroup.vn"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>dqt@gammagroup.vn</a></li>
+    <li><a href="tel:0917176828"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>ホットライン：0917 176 828</a></li>
+    <li><a href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp: +84 971 337 387</a></li>
+   </ul>
+  </div>
+ </div>
+ <div class="vs-footer__bottom"><div class="vs-wrap"><p>Copyright © 2026 VIETSPICES. 無断転載を禁じます。</p><p>GAMMA FTA VIETNAM 株式会社</p></div></div>
+</footer><div class="vs-float">
+ <a class="vs-float__phone" href="tel:0917176828" aria-label="ホットライン 0917 176 828 に電話する"><span class="vs-float__media"><img class="vs-float__img" src="../../images/floating/icon-dien-thoai.png" alt="" width="48" height="48"></span><span class="vs-float__tip">ホットライン 0917 176 828</span></a>
+ <a class="vs-float__wa" href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp +84 971 337 387 にメッセージを送る"><span class="vs-float__media"><img class="vs-float__img" src="../../images/floating/icon-whatsapp.png" alt="" width="48" height="48"></span><span class="vs-float__tip">WhatsApp +84 971 337 387</span></a>
+ <button type="button" class="vs-float__zalo" aria-label="Zaloで問い合わせる"><img src="../../assets/img/zalo.webp" alt="Zalo" width="50" height="50" loading="lazy"><span class="vs-float__tip">Zalo</span></button>
+</div></div>
+
+<script src="../../assets/site.js"></script>
+<script src="../../popup.js"></script>
+<script src="../../assets/js/vs.js"></script>
+</body></html>

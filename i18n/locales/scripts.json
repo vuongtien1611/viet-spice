@@ -1,0 +1,49 @@
+{
+  "_comment": "Chữ do JavaScript hiển thị (vs.js, site.js) và trang 404. Mỗi khóa có đủ 5 ngôn ngữ theo thứ tự: en, vi, zh, ko, ja.",
+  "js": {
+    "illustration": ["(illustration)", "(hình minh họa)", "（示意图）", "(예시 이미지)", "（イメージ）"],
+    "shot1": ["Green peppercorns on the vine", "Chùm tiêu xanh trên giàn", "藤架上的青胡椒", "덩굴에 달린 푸른 후추", "蔓に実る青胡椒"],
+    "shot2": ["Farmed hills in the morning sun", "Đồi canh tác trong nắng sớm", "晨光中的梯田山丘", "아침 햇살 속 경작지 언덕", "朝日の農地の丘"],
+    "shot3": ["Plantation in a growing area", "Vườn trồng tại vùng nguyên liệu", "原料产区的种植园", "원료 산지의 재배 농장", "原料産地の栽培農園"],
+    "shot4": ["Container ship at port", "Tàu container tại cảng", "港口的集装箱船", "항구의 컨테이너선", "港のコンテナ船"],
+    "count": ["Showing {n} of {total} products", "Hiển thị {n} / {total} sản phẩm", "显示 {n} / {total} 个产品", "전체 {total}개 중 {n}개 제품 표시", "{total}件中{n}件を表示"],
+    "prevPage": ["Previous page", "Trang trước", "上一页", "이전 페이지", "前のページ"],
+    "page": ["Page {n}", "Trang {n}", "第 {n} 页", "{n}페이지", "{n}ページ"],
+    "nextPage": ["Next page", "Trang sau", "下一页", "다음 페이지", "次のページ"],
+    "zalo": [
+      "Our Zalo channel is being updated. In the meantime, please reach us by hotline or WhatsApp for the fastest support.",
+      "Kênh Zalo đang được cập nhật. Trong thời gian này, vui lòng liên hệ hotline hoặc WhatsApp để được hỗ trợ nhanh nhất.",
+      "Zalo 渠道正在更新中。在此期间，请通过热线或 WhatsApp 联系我们，以便尽快获得支持。",
+      "Zalo 채널은 업데이트 중입니다. 그동안 핫라인이나 WhatsApp으로 연락해 주시면 가장 빠르게 도와드리겠습니다.",
+      "Zaloチャンネルは現在準備中です。お急ぎの場合はホットラインまたはWhatsAppでご連絡ください。"
+    ],
+    "formNotice": [
+      "Thank you for your request! (Local static HTML/CSS/JS version — a backend or API must be connected to actually send the data.)",
+      "Cảm ơn bạn đã gửi yêu cầu! (Bản tĩnh HTML/CSS/JS cục bộ — để gửi dữ liệu thực tế, cần kết nối backend hoặc API.)",
+      "感谢您的提交！（当前为本地静态 HTML/CSS/JS 版本——需接入后端或 API 才能实际发送数据。）",
+      "요청해 주셔서 감사합니다! (로컬 정적 HTML/CSS/JS 버전 — 실제 데이터를 전송하려면 백엔드 또는 API 연결이 필요합니다.)",
+      "お問い合わせありがとうございます。（ローカル静的HTML/CSS/JS版のため、実際の送信にはバックエンドまたはAPIの接続が必要です。）"
+    ]
+  },
+  "notFound": {
+    "title": ["Page not found (404) | VIETSPICES", "Không tìm thấy trang (404) | VIETSPICES", "页面未找到 (404) | VIETSPICES", "페이지를 찾을 수 없습니다 (404) | VIETSPICES", "ページが見つかりません (404) | VIETSPICES"],
+    "description": [
+      "The page you are looking for does not exist or has moved.",
+      "Trang bạn đang tìm không tồn tại hoặc đã được chuyển đi.",
+      "您访问的页面不存在或已移动。",
+      "찾으시는 페이지가 없거나 이동되었습니다.",
+      "お探しのページは存在しないか、移動しました。"
+    ],
+    "heading": ["Page not found", "Không tìm thấy trang", "页面未找到", "페이지를 찾을 수 없습니다", "ページが見つかりません"],
+    "text": [
+      "The page you are looking for does not exist or has moved. Please check the address or continue from one of the links below.",
+      "Trang bạn đang tìm không tồn tại hoặc đã được chuyển đi. Vui lòng kiểm tra lại đường dẫn hoặc tiếp tục từ các liên kết bên dưới.",
+      "您访问的页面不存在或已移动。请检查网址，或从下方链接继续浏览。",
+      "찾으시는 페이지가 없거나 이동되었습니다. 주소를 확인하시거나 아래 링크를 이용해 주세요.",
+      "お探しのページは存在しないか、移動しました。URLをご確認いただくか、以下のリンクからお進みください。"
+    ],
+    "home": ["Back to home", "Về trang chủ", "返回首页", "홈으로 돌아가기", "ホームへ戻る"],
+    "products": ["View products", "Xem sản phẩm", "查看产品", "제품 보기", "製品を見る"],
+    "contact": ["Contact us", "Liên hệ", "联系我们", "문의하기", "お問い合わせ"]
+  }
+}

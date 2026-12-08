@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+  <meta charset="utf-8">
+  <link href="../../images/logoVietSpices.png" rel="icon" type="image/png">
+  <link href="../../images/logoVietSpices.png" rel="apple-touch-icon">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Sản phẩm nông sản và gia vị Việt Nam | VIETSPICES</title>
+  <meta content="Danh mục sản phẩm của VIETSPICES: gừng tươi, tỏi, quế, hoa hồi, ớt và nghệ – nông sản và gia vị Việt Nam được lựa chọn, cung ứng và xuất khẩu." name="description">
+  <meta content="index, follow" name="robots">
+  <meta content="VIETSPICES" property="og:site_name">
+  <meta content="website" property="og:type">
+  <meta content="Sản phẩm nông sản và gia vị Việt Nam | VIETSPICES" property="og:title">
+  <meta content="Danh mục sản phẩm của VIETSPICES: gừng tươi, tỏi, quế, hoa hồi, ớt và nghệ – nông sản và gia vị Việt Nam được lựa chọn, cung ứng và xuất khẩu." property="og:description">
+  <meta content="https://viet-spice-link.base44.app/assets/images/b2fdf3b52_image-faedbb9293.png" property="og:image">
+  <meta content="summary_large_image" name="twitter:card">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet">
+  
+  <script type="module">
+   if (window.self === window.top) {
+  let lastPath = "";
+  // The visitor's analytics_storage choice from window.__b44Consent; null until one is known.
+  let consentGranted = null;
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  // Same rules as @base44/sdk analytics. Read on every send: the server sets the meta.
+  function analyticsMode() {
+    const meta = document.querySelector('meta[name="base44-analytics"]');
+    return meta ? meta.getAttribute("content") : null;
+  }
+  function deniedBefore() {
+    try {
+      return window.localStorage.getItem("base44_analytics_denied") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+  function mayTrack() {
+    const mode = analyticsMode();
+    if (mode === "off") return false;
+    if (mode === "consent") return consentGranted === true;
+    if (mode === "on") return consentGranted === null ? !deniedBefore() : consentGranted;
+    return true;
+  }
+  function trackPageView() {
+    if (!mayTrack()) return;
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "6aec5c4b48b9d55f3afecf24";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  // A module script runs after the head's classic scripts, so the listener exists by now.
+  // Without it, "consent" never sends and "on" relies on the saved Decline only.
+  try {
+    if (window.__b44Consent) {
+      window.__b44Consent.on(
+        "analytics_storage",
+        function () {
+          consentGranted = true;
+          trackPageView();
+        },
+        function () {
+          consentGranted = false;
+          // A later grant sends the page the visitor is on, even one they saw before.
+          lastPath = "";
+        }
+      );
+    }
+  } catch (e) {}
+  trackPageView();
+}
+  </script>
+  <meta content="on" name="base44-analytics">
+  <script id="b44-consent-listener">
+   (function () {
+  if (window.__b44Consent) return;
+  var state = {};
+  var listeners = [];
+  function notify(listener) {
+    try {
+      (state[listener.category] === "granted" ? listener.grant : listener.revoke)();
+    } catch (e) {}
+  }
+  function read(entry) {
+    if (!entry || entry[0] !== "consent" || entry[1] !== "update" || !entry[2]) return;
+    for (var category in entry[2]) {
+      state[category] = entry[2][category];
+      for (var i = 0; i < listeners.length; i++) {
+        if (listeners[i].category === category) notify(listeners[i]);
+      }
+    }
+  }
+  var dataLayer = (window.dataLayer = window.dataLayer || []);
+  // The banner may have restored the visitor's saved choice before this script ran.
+  for (var i = 0; i < dataLayer.length; i++) read(dataLayer[i]);
+  var push = dataLayer.push;
+  dataLayer.push = function () {
+    var result = push.apply(dataLayer, arguments);
+    for (var j = 0; j < arguments.length; j++) read(arguments[j]);
+    return result;
+  };
+  window.__b44Consent = {
+    on: function (category, grant, revoke) {
+      var listener = { category: category, grant: grant, revoke: revoke };
+      listeners.push(listener);
+      if (category in state) notify(listener);
+    },
+  };
+})();
+  </script>
+  <meta content="on" data-source="default" name="base44-visitor-tracking">
+  <script id="b44-visitor-tracking">
+   (function () {
+  try {
+    if (window.top !== window) return;
+    var CONSENT_CATEGORY = "analytics_storage";
+    var attributes = "; Path=/; Secure; SameSite=Lax";
+    var keep = "; Max-Age=2592000" + attributes;
+    // Read now: the app's router may drop ?ref= before the visitor consents.
+    var referrerId = new URLSearchParams(window.location.search).get("ref");
+    var referrerOrigin = document.referrer && new URL(document.referrer).origin;
+    function write() {
+      if (referrerId && /^[0-9a-f]{24}$/i.test(referrerId)) {
+        document.cookie = "base44_referrer_id=" + referrerId + keep;
+      }
+      // First touch: a return from a sign-in or checkout page must not replace who sent the visitor.
+      var hasOrigin = /(?:^|;\s*)base44_referrer_origin=/.test(document.cookie);
+      if (!hasOrigin && /^https?:\/\//.test(referrerOrigin) && referrerOrigin !== window.location.origin) {
+        document.cookie = "base44_referrer_origin=" + referrerOrigin + keep;
+      }
+    }
+    function clear() {
+      document.cookie = "base44_referrer_id=; Max-Age=0" + attributes;
+      document.cookie = "base44_referrer_origin=; Max-Age=0" + attributes;
+    }
+    var meta = document.querySelector('meta[name="base44-visitor-tracking"]');
+    var signal = navigator.globalPrivacyControl;
+    // Global Privacy Control opts the visitor out of tracking Base44 turned on by default.
+    var optOut = meta && meta.getAttribute("data-source") === "default" && signal;
+    if (meta && meta.getAttribute("data-privacy-signals") === "honor") {
+      optOut = signal || navigator.doNotTrack === "1";
+    }
+    if (optOut) {
+      clear();
+    } else if (meta && meta.content === "consent") {
+      window.__b44Consent.on(CONSENT_CATEGORY, write, clear);
+    } else {
+      write();
+    }
+  } catch (e) {}
+})();
+  </script>
+  <meta content="yes" name="mobile-web-app-capable">
+  <meta content="black" name="apple-mobile-web-app-status-bar-style">
+  <meta content="VIETSPICES" name="apple-mobile-web-app-title">
+  
+  <link rel="stylesheet" href="../../popup.css">
+  <link rel="stylesheet" href="../../assets/css/vs.css">
+  <link rel="stylesheet" href="../../assets/css/products.css">
+  <link rel="preload" as="image" imagesrcset="../../assets/img/hero-land-800.webp 800w, ../../assets/img/hero-land-1200.webp 1200w, ../../assets/img/hero-land-1672.webp 1672w" imagesizes="(max-width:900px) 100vw, 68vw">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://viet-spice-link.base44.app/vi/"},{"@type":"ListItem","position":2,"name":"Sản phẩm","item":"https://viet-spice-link.base44.app/vi/san-pham/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quế","url":"https://viet-spice-link.base44.app/vi/san-pham/que/"},{"@type":"ListItem","position":2,"name":"Hoa hồi","url":"https://viet-spice-link.base44.app/vi/san-pham/hoa-hoi/"},{"@type":"ListItem","position":3,"name":"Ớt","url":"https://viet-spice-link.base44.app/vi/san-pham/ot/"},{"@type":"ListItem","position":4,"name":"Gừng tươi","url":"https://viet-spice-link.base44.app/vi/san-pham/gung-tuoi/"},{"@type":"ListItem","position":5,"name":"Tỏi","url":"https://viet-spice-link.base44.app/vi/san-pham/toi/"},{"@type":"ListItem","position":6,"name":"Nghệ","url":"https://viet-spice-link.base44.app/vi/san-pham/nghe/"}]}</script>
+  <meta name="theme-color" content="#05391f">
+  <script>document.documentElement.classList.add("vs-js")</script>
+
+  <meta property="og:url" content="https://viet-spice-link.base44.app/vi/san-pham/">
+  <link rel="canonical" href="https://viet-spice-link.base44.app/vi/san-pham/">
+  <link rel="alternate" hreflang="en" href="https://viet-spice-link.base44.app/san-pham/">
+  <link rel="alternate" hreflang="vi" href="https://viet-spice-link.base44.app/vi/san-pham/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://viet-spice-link.base44.app/zh/san-pham/">
+  <link rel="alternate" hreflang="ko" href="https://viet-spice-link.base44.app/ko/san-pham/">
+  <link rel="alternate" hreflang="ja" href="https://viet-spice-link.base44.app/ja/san-pham/">
+  <link rel="alternate" hreflang="x-default" href="https://viet-spice-link.base44.app/san-pham/">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <script>window.VSP_LANG="vi";window.VSP_I18N={"illustration":"(hình minh họa)","shot1":"Chùm tiêu xanh trên giàn","shot2":"Đồi canh tác trong nắng sớm","shot3":"Vườn trồng tại vùng nguyên liệu","shot4":"Tàu container tại cảng","count":"Hiển thị {n} / {total} sản phẩm","prevPage":"Trang trước","page":"Trang {n}","nextPage":"Trang sau","zalo":"Kênh Zalo đang được cập nhật. Trong thời gian này, vui lòng liên hệ hotline hoặc WhatsApp để được hỗ trợ nhanh nhất.","formNotice":"Cảm ơn bạn đã gửi yêu cầu! (Bản tĩnh HTML/CSS/JS cục bộ — để gửi dữ liệu thực tế, cần kết nối backend hoặc API.)"};</script>
+</head>
+ <body>
+  <div id="root"><a class="vs-skip" href="#main-content">Bỏ qua đến nội dung</a>
+<header class="vs-header">
+ <div class="vs-wrap vs-header__in">
+  <a class="vs-brand" href="../index.html" aria-label="VIETSPICES – Trang chủ"><img class="vs-brand__mark" src="../../images/logoVietSpices.png" alt="Logo VIETSPICES" width="52" height="52"><span class="vs-brand__name">VIETSPICES</span></a>
+  <nav class="vs-nav" aria-label="Điều hướng chính"><div class="vs-nav__item"><a class="vs-nav__link" href="../index.html">Trang chủ</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../gioi-thieu/index.html">Giới thiệu</a></div><div class="vs-nav__item"><a class="vs-nav__link" aria-current="page" href="../san-pham/index.html">Sản phẩm<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../san-pham/gung-tuoi/index.html">Gừng tươi</a><a href="../san-pham/toi/index.html">Tỏi</a><a href="../san-pham/que/index.html">Quế</a><a href="../san-pham/hoa-hoi/index.html">Hoa hồi</a><a href="../san-pham/ot/index.html">Ớt</a><a href="../san-pham/nghe/index.html">Nghệ</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" href="../dich-vu/index.html">Dịch vụ<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../dich-vu/tim-kiem-nguon-cung-ung/index.html">Tìm kiếm nguồn cung ứng</a><a href="../dich-vu/gia-cong-va-dong-goi/index.html">Gia công và đóng gói</a><a href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html">Giám sát và quản lý chất lượng</a><a href="../dich-vu/ho-tro-xuat-khau-logistics/index.html">Hỗ trợ xuất khẩu và logistics</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" href="../thi-truong-xuat-khau/index.html">Thị trường xuất khẩu</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../tin-tuc/index.html">Tin tức</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../lien-he/index.html">Liên hệ</a></div></nav>
+  <div class="vs-tools">
+   <div class="vs-lang">
+            <button type="button" class="vs-lang__btn" aria-expanded="false" aria-label="Chọn ngôn ngữ"><img src="../../assets/img/flag-vn.webp" alt="" width="24" height="17"><span>VI</span><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="vs-lang__menu" hidden><ul aria-label="Danh sách ngôn ngữ"><li><a class="vs-lang__opt" href="../../san-pham/index.html" hreflang="en" lang="en" data-lang="en"><svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" fill="#012169"/><path d="m0 0 24 17M24 0 0 17" stroke="#fff" stroke-width="3.4"/><path d="m0 0 24 17M24 0 0 17" stroke="#C8102E" stroke-width="1.4"/><path d="M12 0v17M0 8.5h24" stroke="#fff" stroke-width="5.4"/><path d="M12 0v17M0 8.5h24" stroke="#C8102E" stroke-width="3.2"/></svg><span>English</span><small>EN</small></a></li><li><a class="vs-lang__opt" href="./index.html" hreflang="vi" lang="vi" data-lang="vi" aria-current="true"><img src="../../assets/img/flag-vn.webp" alt="" width="24" height="17" loading="lazy"><span>Tiếng Việt</span><small>VI</small></a></li><li><a class="vs-lang__opt" href="../../zh/san-pham/index.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><img src="../../assets/img/flag-cn.webp" alt="" width="24" height="17" loading="lazy"><span>中文</span><small>ZH</small></a></li><li><a class="vs-lang__opt" href="../../ko/san-pham/index.html" hreflang="ko" lang="ko" data-lang="ko"><img src="../../assets/img/flag-kr.webp" alt="" width="24" height="17" loading="lazy"><span>한국어</span><small>KO</small></a></li><li><a class="vs-lang__opt" href="../../ja/san-pham/index.html" hreflang="ja" lang="ja" data-lang="ja"><img src="../../assets/img/flag-jp.webp" alt="" width="24" height="17" loading="lazy"><span>日本語</span><small>JA</small></a></li></ul></div>
+          </div>
+   <a class="vs-header__cta btn-quote-vs" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>Nhận báo giá</a>
+   <button type="button" class="vs-burger" aria-label="Mở menu" aria-expanded="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+ </div>
+ <nav class="vs-drawer" aria-label="Menu di động" hidden><a href="../index.html">Trang chủ</a><a href="../gioi-thieu/index.html">Giới thiệu</a><a href="../san-pham/index.html" aria-current="page">Sản phẩm</a><div class="vs-drawer__sub"><a href="../san-pham/gung-tuoi/index.html">Gừng tươi</a><a href="../san-pham/toi/index.html">Tỏi</a><a href="../san-pham/que/index.html">Quế</a><a href="../san-pham/hoa-hoi/index.html">Hoa hồi</a><a href="../san-pham/ot/index.html">Ớt</a><a href="../san-pham/nghe/index.html">Nghệ</a></div><a href="../dich-vu/index.html">Dịch vụ</a><div class="vs-drawer__sub"><a href="../dich-vu/tim-kiem-nguon-cung-ung/index.html">Tìm kiếm nguồn cung ứng</a><a href="../dich-vu/gia-cong-va-dong-goi/index.html">Gia công và đóng gói</a><a href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html">Giám sát và quản lý chất lượng</a><a href="../dich-vu/ho-tro-xuat-khau-logistics/index.html">Hỗ trợ xuất khẩu và logistics</a></div><a href="../thi-truong-xuat-khau/index.html">Thị trường xuất khẩu</a><a href="../tin-tuc/index.html">Tin tức</a><a href="../lien-he/index.html">Liên hệ</a><a class="vs-btn vs-btn--ivory" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>Nhận báo giá &amp; Catalogue</a></nav>
+</header><main id="main-content" class="vs-main">
+<section class="vs-phero">
+ <img class="vs-leaf" src="../../assets/img/leaf-top.webp" alt="" aria-hidden="true" width="224" height="239" loading="lazy" style="right:0;top:0;width:170px">
+ <img class="vs-leaf vs-leaf--hide-sm" src="../../assets/img/leaf-branch.webp" alt="" aria-hidden="true" width="291" height="394" loading="lazy" style="right:-112px;bottom:-70px;width:200px">
+ <img class="vs-leaf vs-leaf--flip vs-leaf--hide-sm" src="../../assets/img/leaf-branch.webp" alt="" aria-hidden="true" width="291" height="394" loading="lazy" style="left:-130px;bottom:-96px;width:200px">
+ <div class="vs-phero__media"><img src="../../assets/img/hero-land-1672.webp" srcset="../../assets/img/hero-land-800.webp 800w, ../../assets/img/hero-land-1200.webp 1200w, ../../assets/img/hero-land-1672.webp 1672w" sizes="(max-width:900px) 100vw, 68vw" alt="Tiêu, ớt, gừng, quế và hoa hồi trước đồi canh tác buổi sớm" width="1672" height="941" fetchpriority="high" decoding="async"></div>
+ <svg class="vs-phero__arc" viewBox="0 0 200 400" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="vsArc" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".55" stop-color="#e6b93f"/><stop offset="1" stop-color="#8cc63f" stop-opacity="0"/></linearGradient></defs><path d="M196 0C80 80 22 220 30 400" fill="none" stroke="url(#vsArc)" stroke-width="9" opacity=".25" vector-effect="non-scaling-stroke"/><path d="M196 0C80 80 22 220 30 400" fill="none" stroke="url(#vsArc)" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
+ <div class="vs-wrap"><div class="vs-phero__text">
+  <nav class="vs-crumbs" aria-label="Điều hướng phân cấp"><a href="../index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg>Trang chủ</a><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg><span aria-current="page">Sản phẩm</span></nav>
+  <p class="vs-eyebrow vs-eyebrow--gold">Sản phẩm VIETSPICES</p>
+  <h1>Danh mục sản phẩm<span class="vs-sr"> nông sản và gia vị Việt Nam</span></h1>
+  <p class="vs-phero__lead">Khám phá các sản phẩm nông sản và gia vị được VIETSPICES lựa chọn, cung ứng và giới thiệu đến khách hàng trong nước và quốc tế.</p>
+  <span class="vs-rule"></span>
+ </div></div>
+</section>
+<div class="vs-wrap vs-strip"><ul class="vs-strip__card"><li class="vs-strip__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><div><b>Nguồn cung ứng</b><span>tại Việt Nam</span></div></li><li class="vs-strip__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6M2 9h20"/></svg><div><b>Chú trọng</b><span>quản lý chất lượng</span></div></li><li class="vs-strip__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 21.7a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7z"/><path d="M12 22V12M3.3 7 12 12l8.7-5M7.5 4.3l9 5.1"/></svg><div><b>Đa dạng</b><span>chủng loại – quy cách</span></div></li><li class="vs-strip__item"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.6a1 1 0 0 0-.2-.6l-3.5-4.4a1 1 0 0 0-.8-.4H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><div><b>Hỗ trợ</b><span>xuất khẩu quốc tế</span></div></li></ul></div>
+
+<section class="vs-shop" aria-label="Danh sách sản phẩm">
+ <div class="vs-wrap vs-shop__in">
+  <aside class="vs-side" aria-label="Danh mục và bộ lọc">
+   <div class="vs-panel"><p class="vs-panel__head vs-panel__head--dark"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg>Danh mục sản phẩm</p><ul class="vs-cats"><li><button type="button" class="vs-catbtn" data-filter="all" aria-pressed="true"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.500"/><rect x="14" y="3" width="7" height="7" rx="1.500"/><rect x="14" y="14" width="7" height="7" rx="1.500"/><rect x="3" y="14" width="7" height="7" rx="1.500"/></svg><span>Tất cả sản phẩm</span><small>(6)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="spice" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 20h10M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg><span>Gia vị</span><small>(4)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="farm" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>Nông sản</span><small>(2)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="ginger" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 21c-3-1-5-4-3-7 1-2 3-2 4-1 0-3 0-6 3-7 2-1 3 1 3 3 2-2 5-2 6 0 1 3-2 4-4 4 1 3-1 6-4 7"/></svg><span>Gừng tươi</span><small>(1)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="garlic" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3c0 4-8 6-8 12a6 6 0 0 0 8 5 6 6 0 0 0 8-5c0-6-8-8-8-12Z"/><path d="M12 8c-3 4-4 8 0 12 4-4 3-8 0-12"/></svg><span>Tỏi</span><small>(1)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="cinnamon" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 16 15 5a3 3 0 0 1 4 4L8 20a3 3 0 0 1-4-4Z"/><circle cx="6" cy="18" r="1"/><path d="m9 11 4 4"/></svg><span>Quế</span><small>(1)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="star_anise" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 2 2 7 6-4-4 6 7 2-7 2 3 6-5-4-2 6-2-6-5 4 3-6-6-2 7-2-4-6 6 4Z"/></svg><span>Hoa hồi</span><small>(1)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="chili" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 8c3 1 4 4 2 7-3 4-8 6-14 6 5-2 6-5 7-9 1-3 3-5 5-4Z"/><path d="M16 8c0-3 1-4 4-5"/></svg><span>Ớt</span><small>(1)</small></button></li><li><button type="button" class="vs-catbtn" data-filter="turmeric" aria-pressed="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 20c-2-3 0-6 3-7l6-8c2-3 6-1 5 2l-4 8c0 4-6 8-10 5Z"/><path d="m9 13 4 3M12 9l4 2"/></svg><span>Nghệ</span><small>(1)</small></button></li></ul></div>
+   <div class="vs-panel">
+    <p class="vs-panel__head vs-panel__head--light vs-filter-title"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Bộ lọc sản phẩm</p>
+    <button type="button" class="vs-panel__head vs-panel__head--light vs-filter-toggle" aria-expanded="false"><span><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Bộ lọc sản phẩm</span><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+    <div class="vs-filters">
+     <fieldset><legend>Dạng sản phẩm</legend><label class="vs-check"><input type="checkbox" name="forms" value="fresh"><span>Tươi <small>(3)</small></span></label><label class="vs-check"><input type="checkbox" name="forms" value="dried"><span>Khô <small>(3)</small></span></label><label class="vs-check"><input type="checkbox" name="forms" value="powder"><span>Bột <small>(3)</small></span></label></fieldset>
+     <fieldset><legend>Quy cách đóng gói</legend><label class="vs-check"><input type="checkbox" name="pack" value="pp"><span>Bao PP <small>(5)</small></span></label><label class="vs-check"><input type="checkbox" name="pack" value="carton"><span>Thùng carton <small>(6)</small></span></label><label class="vs-check"><input type="checkbox" name="pack" value="net"><span>Túi / bao lưới <small>(4)</small></span></label></fieldset>
+     <button type="button" class="vs-clear" data-clear><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 0 1 15-6.700L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.700L3 16M3 21v-5h5"/></svg>Xóa bộ lọc</button>
+    </div>
+   </div>
+  </aside>
+  <div>
+   <div class="vs-toolbar" role="search">
+    <div class="vs-search"><label class="vs-sr" for="vs-search">Tìm kiếm sản phẩm</label><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="vs-search" type="search" placeholder="Tìm kiếm sản phẩm, ví dụ: gừng, quế, hồi…" autocomplete="off"></div>
+    <div class="vs-sort"><label for="vs-sort">Sắp xếp:</label><select id="vs-sort"><option value="default">Mặc định</option><option value="az">Tên A → Z</option><option value="za">Tên Z → A</option><option value="fav">Yêu thích trước</option></select></div>
+    <div class="vs-views" role="group" aria-label="Kiểu hiển thị"><button type="button" data-view="grid" aria-pressed="true" aria-label="Dạng lưới"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.500"/><rect x="14" y="3" width="7" height="7" rx="1.500"/><rect x="14" y="14" width="7" height="7" rx="1.500"/><rect x="3" y="14" width="7" height="7" rx="1.500"/></svg></button><button type="button" data-view="list" aria-pressed="false" aria-label="Dạng danh sách"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></button></div>
+   </div>
+   <div class="vs-grid" data-catalogue><article class="vs-item" data-product data-order="0" data-name="Quế" data-keywords="cinnamon quế thanh quế vỏ bột quế Gia vị" data-category="spice cinnamon" data-forms="powder" data-pack="pp carton">
+     <a class="vs-item__img" href="../san-pham/que/index.html" tabindex="-1"><img src="../../assets/img/card-cinnamon-760.webp" srcset="../../assets/img/card-cinnamon-420.webp 420w, ../../assets/img/card-cinnamon-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="Quế – nông sản và gia vị Việt Nam của VIETSPICES" width="760" height="570" fetchpriority="high" decoding="async"></a><span class="vs-tag vs-tag--spice">Gia vị</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/que/index.html">Quế</a></h2><p class="vs-item__desc">Quế Việt Nam với hương thơm tự nhiên đặc trưng, phù hợp cho ngành thực phẩm, gia vị và chế biến công nghiệp.</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>Bao PP, thùng carton</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>Thanh, vỏ, bột</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/que/index.html">Xem chi tiết<span class="vs-sr"> Quế</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="cinnamon" aria-pressed="false" aria-label="Đánh dấu yêu thích Quế"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item" data-product data-order="1" data-name="Hoa hồi" data-keywords="star anise hồi Gia vị" data-category="spice star_anise" data-forms="dried" data-pack="pp carton">
+     <a class="vs-item__img" href="../san-pham/hoa-hoi/index.html" tabindex="-1"><img src="../../assets/img/card-star-anise-760.webp" srcset="../../assets/img/card-star-anise-420.webp 420w, ../../assets/img/card-star-anise-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="Hoa hồi – nông sản và gia vị Việt Nam của VIETSPICES" width="760" height="570" fetchpriority="high" decoding="async"></a><span class="vs-tag vs-tag--spice">Gia vị</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/hoa-hoi/index.html">Hoa hồi</a></h2><p class="vs-item__desc">Hoa hồi Việt Nam với hình dáng đặc trưng, hương thơm nổi bật, đáp ứng nhu cầu sử dụng trong chế biến thực phẩm và sản xuất gia vị.</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>Bao PP, thùng carton</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>Hoa hồi khô</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/hoa-hoi/index.html">Xem chi tiết<span class="vs-sr"> Hoa hồi</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="star_anise" aria-pressed="false" aria-label="Đánh dấu yêu thích Hoa hồi"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item" data-product data-order="2" data-name="Ớt" data-keywords="chili pepper ớt khô ớt bột Gia vị" data-category="spice chili" data-forms="fresh dried powder" data-pack="pp carton net">
+     <a class="vs-item__img" href="../san-pham/ot/index.html" tabindex="-1"><img src="../../assets/img/card-chili-760.webp" srcset="../../assets/img/card-chili-420.webp 420w, ../../assets/img/card-chili-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="Ớt – nông sản và gia vị Việt Nam của VIETSPICES" width="760" height="570" fetchpriority="high" decoding="async"></a><span class="vs-tag vs-tag--spice">Gia vị</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/ot/index.html">Ớt</a></h2><p class="vs-item__desc">Các dòng ớt Việt Nam được lựa chọn theo đặc tính sản phẩm và yêu cầu sử dụng của khách hàng, phục vụ chế biến thực phẩm và xuất khẩu.</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>Bao PP, carton, túi lưới</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>Tươi, khô, bột</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/ot/index.html">Xem chi tiết<span class="vs-sr"> Ớt</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="chili" aria-pressed="false" aria-label="Đánh dấu yêu thích Ớt"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item" data-product data-order="3" data-name="Gừng tươi" data-keywords="ginger gừng trâu hữu cơ Gia vị" data-category="spice ginger" data-forms="fresh" data-pack="net carton">
+     <a class="vs-item__img" href="../san-pham/gung-tuoi/index.html" tabindex="-1"><img src="../../assets/img/card-ginger-760.webp" srcset="../../assets/img/card-ginger-420.webp 420w, ../../assets/img/card-ginger-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="Gừng tươi – nông sản và gia vị Việt Nam của VIETSPICES" width="760" height="570" fetchpriority="high" decoding="async"></a><span class="vs-tag"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg>Hữu cơ</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/gung-tuoi/index.html">Gừng tươi</a></h2><p class="vs-item__desc">Gừng trâu Việt Nam với củ lớn, chắc, hương thơm tự nhiên, phù hợp cho nhu cầu chế biến thực phẩm và xuất khẩu.</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>Bao lưới 20 kg / 30 kg</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>Có nguyên liệu hữu cơ</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/gung-tuoi/index.html">Xem chi tiết<span class="vs-sr"> Gừng tươi</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="ginger" aria-pressed="false" aria-label="Đánh dấu yêu thích Gừng tươi"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item" data-product data-order="4" data-name="Tỏi" data-keywords="garlic tỏi củ Nông sản" data-category="farm garlic" data-forms="" data-pack="pp carton net">
+     <a class="vs-item__img" href="../san-pham/toi/index.html" tabindex="-1"><img src="../../assets/img/card-garlic-760.webp" srcset="../../assets/img/card-garlic-420.webp 420w, ../../assets/img/card-garlic-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="Tỏi – nông sản và gia vị Việt Nam của VIETSPICES" width="760" height="570" loading="lazy" decoding="async"></a><span class="vs-tag vs-tag--spice">Nông sản</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/toi/index.html">Tỏi</a></h2><p class="vs-item__desc">Tỏi Việt Nam có hương vị đặc trưng, được lựa chọn và phân loại theo nhu cầu sử dụng, chế biến và phân phối.</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>Túi lưới, bao PP, carton</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>Tỏi nguyên củ</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/toi/index.html">Xem chi tiết<span class="vs-sr"> Tỏi</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="garlic" aria-pressed="false" aria-label="Đánh dấu yêu thích Tỏi"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item" data-product data-order="5" data-name="Nghệ" data-keywords="turmeric nghệ bột nghệ Nông sản" data-category="farm turmeric" data-forms="fresh dried powder" data-pack="pp carton net">
+     <a class="vs-item__img" href="../san-pham/nghe/index.html" tabindex="-1"><img src="../../assets/img/card-turmeric-760.webp" srcset="../../assets/img/card-turmeric-420.webp 420w, ../../assets/img/card-turmeric-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="Nghệ – nông sản và gia vị Việt Nam của VIETSPICES" width="760" height="570" loading="lazy" decoding="async"></a><span class="vs-tag vs-tag--spice">Nông sản</span>
+     <div class="vs-item__body"><h2><a href="../san-pham/nghe/index.html">Nghệ</a></h2><p class="vs-item__desc">Nghệ Việt Nam được cung ứng dưới nhiều dạng sản phẩm như nghệ tươi, nghệ khô và bột nghệ, phục vụ các nhu cầu chế biến và phân phối.</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8l-1 3H9Z"/><path d="M9 7c-3 2-4 5-4 9 0 3 1.500 5 3 5h8c1.500 0 3-2 3-5 0-4-1-7-4-9"/></svg><span>Bao PP, túi lưới, carton</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><span>Tươi, khô, bột</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" href="../san-pham/nghe/index.html">Xem chi tiết<span class="vs-sr"> Nghệ</span><svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button type="button" class="vs-fav" data-fav="turmeric" aria-pressed="false" aria-label="Đánh dấu yêu thích Nghệ"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.500-1.500-2.700-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.3 1.500 4 3 5.500l7 7Z"/></svg></button></div>
+     </div>
+    </article><article class="vs-item vs-item--cta" data-extra>
+     <a class="vs-item__img" data-vsp-open-popup data-vsp-product="other" href="../lien-he/index.html" tabindex="-1"><img src="../../assets/img/card-other-760.webp" srcset="../../assets/img/card-other-420.webp 420w, ../../assets/img/card-other-760.webp 760w" sizes="(max-width:900px) 50vw, 250px" alt="Các loại gia vị trên bàn gỗ" width="760" height="570" loading="lazy" decoding="async"></a>
+     <div class="vs-item__body"><h2>Sản phẩm khác</h2><p class="vs-item__desc">Cần một mặt hàng nông sản hoặc gia vị khác? Gửi yêu cầu để VIETSPICES trao đổi.</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Tìm nguồn theo yêu cầu</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.500 2.500a1 1 0 1 0 3-3l-3.900-3.900a3 3 0 0 0-4.200 0l-.900.900a1 1 0 1 1-3-3l2.800-2.800a5.800 5.800 0 0 1 7.100-.900l.5.3a2 2 0 0 0 1.400.2L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.500 6.500a1 1 0 1 0 3-3M3 4h8"/></svg><span>Trao đổi theo đơn hàng</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" data-vsp-open-popup data-vsp-product="other" href="../lien-he/index.html">Gửi yêu cầu<svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div>
+    </article>
+    <article class="vs-item vs-item--cta" data-extra>
+     <a class="vs-item__img" data-vsp-open-popup href="../lien-he/index.html" tabindex="-1"><img src="../../assets/img/factory-packing-800.webp" srcset="../../assets/img/factory-packing-480.webp 480w, ../../assets/img/factory-packing-800.webp 800w" sizes="(max-width:900px) 50vw, 250px" alt="Minh họa dây chuyền đóng gói gia vị" width="800" height="1067" loading="lazy" decoding="async" style="object-position:50% 62%"></a>
+     <div class="vs-item__body"><h2>Mỗi đơn hàng, một quy cách riêng</h2><p class="vs-item__desc">VIETSPICES hỗ trợ lựa chọn dạng sản phẩm, tiêu chí phân loại và đóng gói theo yêu cầu. Vui lòng liên hệ để trao đổi chi tiết về sản phẩm bạn quan tâm.</p>
+      <ul class="vs-item__meta"><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 21.7a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7z"/><path d="M12 22V12M3.3 7 12 12l8.7-5M7.5 4.3l9 5.1"/></svg><span>Quy cách linh hoạt</span></li><li><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>Theo yêu cầu</span></li></ul>
+      <div class="vs-item__foot"><a class="vs-btn vs-btn--green" data-vsp-open-popup href="../lien-he/index.html">Liên hệ<svg class="vs-ico vs-ico--go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div>
+    </article></div>
+   <div class="vs-empty" hidden><p>Không có sản phẩm phù hợp với lựa chọn hiện tại.</p><button type="button" class="vs-btn vs-btn--outline" data-clear>Xóa bộ lọc</button></div>
+   <p class="vs-count" role="status"></p>
+   <nav class="vs-pager" aria-label="Phân trang"></nav>
+  </div>
+ </div>
+</section>
+
+<section class="vs-cat vs-cat--dark" aria-labelledby="cat-title">
+ <svg class="vs-curve vs-curve--top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V14C1180 52 960 58 720 34 470 9 240 12 0 52Z" fill="#f6f5e9"/><path d="M0 52C240 12 470 9 720 34c240 24 460 18 720-20" fill="none" stroke="#e9d77a" stroke-width="2" opacity=".75" vector-effect="non-scaling-stroke"/></svg>
+ <img class="vs-leaf vs-leaf--flip vs-leaf--hide-sm" src="../../assets/img/leaf-branch.webp" alt="" aria-hidden="true" width="291" height="394" loading="lazy" style="left:-72px;top:-10px;width:200px">
+ <img class="vs-leaf vs-leaf--hide-sm" src="../../assets/img/leaf-branch.webp" alt="" aria-hidden="true" width="291" height="394" loading="lazy" style="right:-60px;top:-24px;width:200px">
+ <div class="vs-wrap vs-cat__in" data-reveal>
+  <div class="vs-books" aria-hidden="true"><img src="../../assets/img/catalogue-420.webp" srcset="../../assets/img/catalogue-240.webp 240w, ../../assets/img/catalogue-420.webp 420w" sizes="142px" alt="" width="420" height="560" loading="lazy" decoding="async"><img src="../../assets/img/catalogue-420.webp" srcset="../../assets/img/catalogue-240.webp 240w, ../../assets/img/catalogue-420.webp 420w" sizes="142px" alt="" width="420" height="560" loading="lazy" decoding="async"></div>
+  <div><h2 class="vs-cat__title" id="cat-title">Nhận Catalogue &amp; Báo giá sản phẩm</h2>
+   <p class="vs-cat__text">Bạn đang tìm kiếm nhà cung cấp uy tín tại Việt Nam? Gửi yêu cầu để VIETSPICES trao đổi về sản phẩm, quy cách đóng gói và kế hoạch cung ứng phù hợp với nhu cầu của bạn.</p></div>
+  <div class="vs-cat__actions"><a class="vs-btn vs-btn--ivory" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>Nhận ngay</a>
+   <div class="vs-cat__links"><a href="../lien-he/index.html">Gửi yêu cầu cho chúng tôi</a><a href="tel:0917176828">0917 176 828</a></div></div>
+ </div>
+</section>
+</main><footer class="vs-footer">
+ <div class="vs-wrap vs-footer__grid">
+  <div>
+   <a class="vs-footer__brand" href="../index.html"><img src="../../images/logoVietSpices.png" alt="Logo VIETSPICES" width="76" height="76" loading="lazy"><span><b>VIETSPICES</b><span>Gamma FTA Việt Nam</span></span></a>
+   <p>Đối tác cung ứng nông sản và gia vị Việt Nam cho thị trường quốc tế. Kết nối nguồn hàng, gia công, đóng gói, quản lý chất lượng và hỗ trợ xuất khẩu.</p>
+  </div>
+  <div><h3>Liên kết nhanh</h3><ul><li><a href="../index.html">Trang chủ</a></li><li><a href="../gioi-thieu/index.html">Giới thiệu</a></li><li><a href="../san-pham/index.html">Sản phẩm</a></li><li><a href="../dich-vu/index.html">Dịch vụ</a></li><li><a href="../thi-truong-xuat-khau/index.html">Thị trường xuất khẩu</a></li><li><a href="../tin-tuc/index.html">Tin tức</a></li><li><a href="../lien-he/index.html">Liên hệ</a></li></ul></div>
+  <div><h3>Sản phẩm</h3><ul><li><a href="../san-pham/gung-tuoi/index.html">Gừng tươi</a></li><li><a href="../san-pham/toi/index.html">Tỏi</a></li><li><a href="../san-pham/que/index.html">Quế</a></li><li><a href="../san-pham/hoa-hoi/index.html">Hoa hồi</a></li><li><a href="../san-pham/ot/index.html">Ớt</a></li><li><a href="../san-pham/nghe/index.html">Nghệ</a></li></ul></div>
+  <div><h3>Thông tin liên hệ</h3><p class="vs-footer__company">CÔNG TY CỔ PHẦN GAMMA FTA VIETNAM</p>
+   <ul>
+    <li><a href="mailto:dqt@gammagroup.vn"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>dqt@gammagroup.vn</a></li>
+    <li><a href="tel:0917176828"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Hotline: 0917 176 828</a></li>
+    <li><a href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp: +84 971 337 387</a></li>
+   </ul>
+  </div>
+ </div>
+ <div class="vs-footer__bottom"><div class="vs-wrap"><p>Copyright © 2026 VIETSPICES. Bảo lưu mọi quyền.</p><p>CÔNG TY CỔ PHẦN GAMMA FTA VIETNAM</p></div></div>
+</footer><div class="vs-float">
+ <a class="vs-float__phone" href="tel:0917176828" aria-label="Gọi hotline 0917 176 828"><span class="vs-float__media"><img class="vs-float__img" src="../../images/floating/icon-dien-thoai.png" alt="" width="48" height="48"></span><span class="vs-float__tip">Hotline 0917 176 828</span></a>
+ <a class="vs-float__wa" href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer" aria-label="Nhắn WhatsApp +84 971 337 387"><span class="vs-float__media"><img class="vs-float__img" src="../../images/floating/icon-whatsapp.png" alt="" width="48" height="48"></span><span class="vs-float__tip">WhatsApp +84 971 337 387</span></a>
+ <button type="button" class="vs-float__zalo" aria-label="Liên hệ Zalo"><img src="../../assets/img/zalo.webp" alt="Zalo" width="50" height="50" loading="lazy"><span class="vs-float__tip">Zalo</span></button>
+</div></div>
+
+<script src="../../assets/site.js"></script>
+<script src="../../popup.js"></script>
+<script src="../../assets/js/vs.js"></script>
+</body></html>

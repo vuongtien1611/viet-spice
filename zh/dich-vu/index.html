@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head>
+  <meta charset="utf-8">
+  <link href="../../images/logoVietSpices.png" rel="icon" type="image/png">
+  <link href="../../images/logoVietSpices.png" rel="apple-touch-icon">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>农产品供应与出口支持服务 | VIETSPICES</title>
+  <meta content="VIETSPICES 一站式供应与出口支持方案：货源开发、加工包装、质量监督、出口与物流支持。" name="description">
+  <meta content="index, follow" name="robots">
+  <meta content="VIETSPICES" property="og:site_name">
+  <meta content="website" property="og:type">
+  <meta content="农产品供应与出口支持服务 | VIETSPICES" property="og:title">
+  <meta content="VIETSPICES 一站式供应与出口支持方案：货源开发、加工包装、质量监督、出口与物流支持。" property="og:description">
+  <meta content="https://viet-spice-link.base44.app/assets/images/85fbdbd7b_generated_02a04649.p-13ee07d210.png" property="og:image">
+  <meta content="summary_large_image" name="twitter:card">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet">
+  
+  <link href="../../assets/index-v3GAn0Ea.css" rel="stylesheet">
+  <script type="module">
+   if (window.self === window.top) {
+  let lastPath = "";
+  // The visitor's analytics_storage choice from window.__b44Consent; null until one is known.
+  let consentGranted = null;
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  // Same rules as @base44/sdk analytics. Read on every send: the server sets the meta.
+  function analyticsMode() {
+    const meta = document.querySelector('meta[name="base44-analytics"]');
+    return meta ? meta.getAttribute("content") : null;
+  }
+  function deniedBefore() {
+    try {
+      return window.localStorage.getItem("base44_analytics_denied") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+  function mayTrack() {
+    const mode = analyticsMode();
+    if (mode === "off") return false;
+    if (mode === "consent") return consentGranted === true;
+    if (mode === "on") return consentGranted === null ? !deniedBefore() : consentGranted;
+    return true;
+  }
+  function trackPageView() {
+    if (!mayTrack()) return;
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "6aec5c4b48b9d55f3afecf24";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  // A module script runs after the head's classic scripts, so the listener exists by now.
+  // Without it, "consent" never sends and "on" relies on the saved Decline only.
+  try {
+    if (window.__b44Consent) {
+      window.__b44Consent.on(
+        "analytics_storage",
+        function () {
+          consentGranted = true;
+          trackPageView();
+        },
+        function () {
+          consentGranted = false;
+          // A later grant sends the page the visitor is on, even one they saw before.
+          lastPath = "";
+        }
+      );
+    }
+  } catch (e) {}
+  trackPageView();
+}
+  </script>
+  <meta content="on" name="base44-analytics">
+  <script id="b44-consent-listener">
+   (function () {
+  if (window.__b44Consent) return;
+  var state = {};
+  var listeners = [];
+  function notify(listener) {
+    try {
+      (state[listener.category] === "granted" ? listener.grant : listener.revoke)();
+    } catch (e) {}
+  }
+  function read(entry) {
+    if (!entry || entry[0] !== "consent" || entry[1] !== "update" || !entry[2]) return;
+    for (var category in entry[2]) {
+      state[category] = entry[2][category];
+      for (var i = 0; i < listeners.length; i++) {
+        if (listeners[i].category === category) notify(listeners[i]);
+      }
+    }
+  }
+  var dataLayer = (window.dataLayer = window.dataLayer || []);
+  // The banner may have restored the visitor's saved choice before this script ran.
+  for (var i = 0; i < dataLayer.length; i++) read(dataLayer[i]);
+  var push = dataLayer.push;
+  dataLayer.push = function () {
+    var result = push.apply(dataLayer, arguments);
+    for (var j = 0; j < arguments.length; j++) read(arguments[j]);
+    return result;
+  };
+  window.__b44Consent = {
+    on: function (category, grant, revoke) {
+      var listener = { category: category, grant: grant, revoke: revoke };
+      listeners.push(listener);
+      if (category in state) notify(listener);
+    },
+  };
+})();
+  </script>
+  <meta content="on" data-source="default" name="base44-visitor-tracking">
+  <script id="b44-visitor-tracking">
+   (function () {
+  try {
+    if (window.top !== window) return;
+    var CONSENT_CATEGORY = "analytics_storage";
+    var attributes = "; Path=/; Secure; SameSite=Lax";
+    var keep = "; Max-Age=2592000" + attributes;
+    // Read now: the app's router may drop ?ref= before the visitor consents.
+    var referrerId = new URLSearchParams(window.location.search).get("ref");
+    var referrerOrigin = document.referrer && new URL(document.referrer).origin;
+    function write() {
+      if (referrerId && /^[0-9a-f]{24}$/i.test(referrerId)) {
+        document.cookie = "base44_referrer_id=" + referrerId + keep;
+      }
+      // First touch: a return from a sign-in or checkout page must not replace who sent the visitor.
+      var hasOrigin = /(?:^|;\s*)base44_referrer_origin=/.test(document.cookie);
+      if (!hasOrigin && /^https?:\/\//.test(referrerOrigin) && referrerOrigin !== window.location.origin) {
+        document.cookie = "base44_referrer_origin=" + referrerOrigin + keep;
+      }
+    }
+    function clear() {
+      document.cookie = "base44_referrer_id=; Max-Age=0" + attributes;
+      document.cookie = "base44_referrer_origin=; Max-Age=0" + attributes;
+    }
+    var meta = document.querySelector('meta[name="base44-visitor-tracking"]');
+    var signal = navigator.globalPrivacyControl;
+    // Global Privacy Control opts the visitor out of tracking Base44 turned on by default.
+    var optOut = meta && meta.getAttribute("data-source") === "default" && signal;
+    if (meta && meta.getAttribute("data-privacy-signals") === "honor") {
+      optOut = signal || navigator.doNotTrack === "1";
+    }
+    if (optOut) {
+      clear();
+    } else if (meta && meta.content === "consent") {
+      window.__b44Consent.on(CONSENT_CATEGORY, write, clear);
+    } else {
+      write();
+    }
+  } catch (e) {}
+})();
+  </script>
+  <meta content="yes" name="mobile-web-app-capable">
+  <meta content="black" name="apple-mobile-web-app-status-bar-style">
+  <meta content="VIETSPICES" name="apple-mobile-web-app-title">
+  
+  <link rel="stylesheet" href="../../popup.css">
+  <link rel="stylesheet" href="../../assets/css/vs.css">
+  <meta name="theme-color" content="#05391f">
+  <script>document.documentElement.classList.add("vs-js")</script>
+
+  <meta property="og:url" content="https://viet-spice-link.base44.app/zh/dich-vu/">
+  <link rel="canonical" href="https://viet-spice-link.base44.app/zh/dich-vu/">
+  <link rel="alternate" hreflang="en" href="https://viet-spice-link.base44.app/dich-vu/">
+  <link rel="alternate" hreflang="vi" href="https://viet-spice-link.base44.app/vi/dich-vu/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://viet-spice-link.base44.app/zh/dich-vu/">
+  <link rel="alternate" hreflang="ko" href="https://viet-spice-link.base44.app/ko/dich-vu/">
+  <link rel="alternate" hreflang="ja" href="https://viet-spice-link.base44.app/ja/dich-vu/">
+  <link rel="alternate" hreflang="x-default" href="https://viet-spice-link.base44.app/dich-vu/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&amp;family=Noto+Serif+SC:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script>window.VSP_LANG="zh";window.VSP_I18N={"illustration":"（示意图）","shot1":"藤架上的青胡椒","shot2":"晨光中的梯田山丘","shot3":"原料产区的种植园","shot4":"港口的集装箱船","count":"显示 {n} / {total} 个产品","prevPage":"上一页","page":"第 {n} 页","nextPage":"下一页","zalo":"Zalo 渠道正在更新中。在此期间，请通过热线或 WhatsApp 联系我们，以便尽快获得支持。","formNotice":"感谢您的提交！（当前为本地静态 HTML/CSS/JS 版本——需接入后端或 API 才能实际发送数据。）"};</script>
+</head>
+ <body>
+  <div id="root"><div class="flex min-h-screen flex-col bg-cream font-body text-forest"><a class="vs-skip" href="#main-content">跳到正文</a>
+<header class="vs-header">
+ <div class="vs-wrap vs-header__in">
+  <a class="vs-brand" href="../index.html" aria-label="VIETSPICES – 首页"><img class="vs-brand__mark" src="../../images/logoVietSpices.png" alt="VIETSPICES 标志" width="52" height="52"><span class="vs-brand__name">VIETSPICES</span></a>
+  <nav class="vs-nav" aria-label="主导航"><div class="vs-nav__item"><a class="vs-nav__link" href="../index.html">首页</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../gioi-thieu/index.html">关于我们</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../san-pham/index.html">产品中心<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../san-pham/gung-tuoi/index.html">鲜生姜</a><a href="../san-pham/toi/index.html">大蒜</a><a href="../san-pham/que/index.html">肉桂</a><a href="../san-pham/hoa-hoi/index.html">八角</a><a href="../san-pham/ot/index.html">辣椒</a><a href="../san-pham/nghe/index.html">姜黄</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" aria-current="page" href="../dich-vu/index.html">服务<svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a><div class="vs-drop"><a href="../dich-vu/tim-kiem-nguon-cung-ung/index.html">货源开发</a><a href="../dich-vu/gia-cong-va-dong-goi/index.html">加工与包装</a><a href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html">质量监督与管理</a><a href="../dich-vu/ho-tro-xuat-khau-logistics/index.html">出口与物流支持</a></div></div><div class="vs-nav__item"><a class="vs-nav__link" href="../thi-truong-xuat-khau/index.html">出口市场</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../tin-tuc/index.html">新闻资讯</a></div><div class="vs-nav__item"><a class="vs-nav__link" href="../lien-he/index.html">联系我们</a></div></nav>
+  <div class="vs-tools">
+   <div class="vs-lang">
+            <button type="button" class="vs-lang__btn" aria-expanded="false" aria-label="选择语言"><img src="../../assets/img/flag-cn.webp" alt="" width="24" height="17"><span>ZH</span><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="vs-lang__menu" hidden><ul aria-label="语言列表"><li><a class="vs-lang__opt" href="../../dich-vu/index.html" hreflang="en" lang="en" data-lang="en"><svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" fill="#012169"/><path d="m0 0 24 17M24 0 0 17" stroke="#fff" stroke-width="3.4"/><path d="m0 0 24 17M24 0 0 17" stroke="#C8102E" stroke-width="1.4"/><path d="M12 0v17M0 8.5h24" stroke="#fff" stroke-width="5.4"/><path d="M12 0v17M0 8.5h24" stroke="#C8102E" stroke-width="3.2"/></svg><span>English</span><small>EN</small></a></li><li><a class="vs-lang__opt" href="../../vi/dich-vu/index.html" hreflang="vi" lang="vi" data-lang="vi"><img src="../../assets/img/flag-vn.webp" alt="" width="24" height="17" loading="lazy"><span>Tiếng Việt</span><small>VI</small></a></li><li><a class="vs-lang__opt" href="./index.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="true"><img src="../../assets/img/flag-cn.webp" alt="" width="24" height="17" loading="lazy"><span>中文</span><small>ZH</small></a></li><li><a class="vs-lang__opt" href="../../ko/dich-vu/index.html" hreflang="ko" lang="ko" data-lang="ko"><img src="../../assets/img/flag-kr.webp" alt="" width="24" height="17" loading="lazy"><span>한국어</span><small>KO</small></a></li><li><a class="vs-lang__opt" href="../../ja/dich-vu/index.html" hreflang="ja" lang="ja" data-lang="ja"><img src="../../assets/img/flag-jp.webp" alt="" width="24" height="17" loading="lazy"><span>日本語</span><small>JA</small></a></li></ul></div>
+          </div>
+   <a class="vs-header__cta btn-quote-vs" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>获取报价</a>
+   <button type="button" class="vs-burger" aria-label="打开菜单" aria-expanded="false"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+ </div>
+ <nav class="vs-drawer" aria-label="移动端菜单" hidden><a href="../index.html">首页</a><a href="../gioi-thieu/index.html">关于我们</a><a href="../san-pham/index.html">产品中心</a><div class="vs-drawer__sub"><a href="../san-pham/gung-tuoi/index.html">鲜生姜</a><a href="../san-pham/toi/index.html">大蒜</a><a href="../san-pham/que/index.html">肉桂</a><a href="../san-pham/hoa-hoi/index.html">八角</a><a href="../san-pham/ot/index.html">辣椒</a><a href="../san-pham/nghe/index.html">姜黄</a></div><a href="../dich-vu/index.html" aria-current="page">服务</a><div class="vs-drawer__sub"><a href="../dich-vu/tim-kiem-nguon-cung-ung/index.html">货源开发</a><a href="../dich-vu/gia-cong-va-dong-goi/index.html">加工与包装</a><a href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html">质量监督与管理</a><a href="../dich-vu/ho-tro-xuat-khau-logistics/index.html">出口与物流支持</a></div><a href="../thi-truong-xuat-khau/index.html">出口市场</a><a href="../tin-tuc/index.html">新闻资讯</a><a href="../lien-he/index.html">联系我们</a><a class="vs-btn vs-btn--ivory" data-vsp-open-popup href="../lien-he/index.html"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z" fill="currentColor" stroke="currentColor"/><path d="M22 2 11 13"/></svg>获取报价与产品目录</a></nav>
+</header><main id="main-content" class="flex-1"><section class="relative isolate overflow-hidden bg-forest-deep vs-subbanner vs-subbanner--services"><span class="inline-block absolute inset-0 h-full w-full object-cover vs-subbanner__media" data-base44-image="" data-base44-image-src="../../assets/images/85fbdbd7b_generated_02a04649.p-13ee07d210.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../assets/images/85fbdbd7b_generated_02a04649.p-4b4d3a2410.png" srcset="../../assets/images/85fbdbd7b_generated_02a04649.p-4b4d3a2410.png 1x, ../../assets/images/85fbdbd7b_generated_02a04649.p-13ee07d210.png 2x, ../../assets/images/85fbdbd7b_generated_02a04649.p-13ee07d210.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="服务"></span></span><div class="absolute inset-0 vs-subbanner__overlay"></div><div class="container-page relative py-14 md:py-20 vs-subbanner__content"><nav aria-label="面包屑导航" class="flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.16em]"><a class="text-white/60 transition-colors hover:text-gold-light" href="../index.html" data-discover="true">首页</a><span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-3 w-3 text-white/30"><path d="m9 18 6-6-6-6"></path></svg><span class="text-gold-light">服务</span></span></nav><div class="" style="opacity: 1; transform: none;"><p class="mt-6 text-[10.5px] font-semibold uppercase tracking-[0.3em] text-gold-light">服务</p><h1 class="mt-4 max-w-3xl font-heading text-[28px] leading-[1.18] text-white sm:text-[36px] lg:text-[44px]">一站式供应与出口支持方案</h1><p class="mt-5 max-w-2xl text-[14px] leading-relaxed text-white/70 sm:text-[15px]">除供应农产品外，VIETSPICES 还在越南的寻源、加工、质量控制和出口支持环节与客户并肩合作。</p></div></div></section><section class="section-y bg-cream"><div class="container-page space-y-14 md:space-y-20"><div class="" style="opacity: 1; transform: none;"><div class="grid items-center gap-8 lg:grid-cols-2 lg:gap-14 "><div class="overflow-hidden rounded-2xl"><span class="inline-block relative h-[260px] w-full object-cover sm:h-[360px] lg:h-[400px]" data-base44-image="" data-base44-image-src="../../assets/images/477c04375_generated_88259f25.p-42c989bdf4.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../assets/images/477c04375_generated_88259f25.p-0fdf909635.png" srcset="../../assets/images/477c04375_generated_88259f25.p-0fdf909635.png 1x, ../../assets/images/477c04375_generated_88259f25.p-42c989bdf4.png 2x, ../../assets/images/477c04375_generated_88259f25.p-42c989bdf4.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="VIETSPICES 货源开发服务"></span></span></div><div><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-gold shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search h-5 w-5"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></span><p class="mt-5 text-[10px] font-semibold uppercase tracking-[0.24em] text-gold">服务 01</p><h2 class="mt-2 font-heading text-[24px] leading-snug text-forest sm:text-[30px]">货源开发</h2><p class="mt-4 text-[14px] leading-relaxed text-forest/65">根据产品、规格和数量需求，为客户对接越南合适的农产品供应商。</p><ul class="mt-5 space-y-2"><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">接收需求： </span>明确产品、规格、数量和期望时间。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">货源考察： </span>联系并评估越南的合适供应商。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">提出方案： </span>提出货源、参考价格和供应计划。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">对接与跟进： </span>在下单和备货过程中全程协助。</span></li></ul><a class="btn-outline group mt-7" href="../dich-vu/tim-kiem-nguon-cung-ung/index.html" data-discover="true">了解更多<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div><div class="" style="opacity: 1; transform: none;"><div class="grid items-center gap-8 lg:grid-cols-2 lg:gap-14 lg:[&amp;&gt;*:first-child]:order-2"><div class="overflow-hidden rounded-2xl"><span class="inline-block relative h-[260px] w-full object-cover sm:h-[360px] lg:h-[400px]" data-base44-image="" data-base44-image-src="../../assets/images/0e2168f08_generated_5e5f076d.p-2901c05825.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../assets/images/0e2168f08_generated_5e5f076d.p-152a0e742a.png" srcset="../../assets/images/0e2168f08_generated_5e5f076d.p-152a0e742a.png 1x, ../../assets/images/0e2168f08_generated_5e5f076d.p-2901c05825.png 2x, ../../assets/images/0e2168f08_generated_5e5f076d.p-2901c05825.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="VIETSPICES 加工与包装服务"></span></span></div><div><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-gold shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package h-5 w-5"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path><path d="M12 22V12"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><path d="m7.5 4.27 9 5.15"></path></svg></span><p class="mt-5 text-[10px] font-semibold uppercase tracking-[0.24em] text-gold">服务 02</p><h2 class="mt-2 font-heading text-[24px] leading-snug text-forest sm:text-[30px]">加工与包装</h2><p class="mt-4 text-[14px] leading-relaxed text-forest/65">按每位客户的规格和专属要求，协助加工、初加工与包装。</p><ul class="mt-5 space-y-2"><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">确认规格： </span>商定分级标准、包装和标签。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">准备原料： </span>按要求挑选并清洁原料。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">加工与包装： </span>按约定规格进行初加工和包装。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">成品检查： </span>交付承运方前复核货物。</span></li></ul><a class="btn-outline group mt-7" href="../dich-vu/gia-cong-va-dong-goi/index.html" data-discover="true">了解更多<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div><div class="" style="opacity: 1; transform: none;"><div class="grid items-center gap-8 lg:grid-cols-2 lg:gap-14 "><div class="overflow-hidden rounded-2xl"><span class="inline-block relative h-[260px] w-full object-cover sm:h-[360px] lg:h-[400px]" data-base44-image="" data-base44-image-src="../../assets/images/8a6d64d5e_generated_e34ff6fc.p-691429dd8a.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../assets/images/8a6d64d5e_generated_e34ff6fc.p-64588520f6.png" srcset="../../assets/images/8a6d64d5e_generated_e34ff6fc.p-64588520f6.png 1x, ../../assets/images/8a6d64d5e_generated_e34ff6fc.p-691429dd8a.png 2x, ../../assets/images/8a6d64d5e_generated_e34ff6fc.p-691429dd8a.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="VIETSPICES 质量监督服务"></span></span></div><div><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-gold shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check h-5 w-5"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg></span><p class="mt-5 text-[10px] font-semibold uppercase tracking-[0.24em] text-gold">服务 03</p><h2 class="mt-2 font-heading text-[24px] leading-snug text-forest sm:text-[30px]">质量监督与管理</h2><p class="mt-4 text-[14px] leading-relaxed text-forest/65">在采购、处理和备货过程中协助检验、监督和跟踪货物质量。</p><ul class="mt-5 space-y-2"><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">统一标准： </span>按客户要求确定检验标准。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">原料检验： </span>从原料采购环节开始评估货物。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">加工过程跟踪： </span>监督货物初加工与包装过程。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">发货前复核： </span>货物出口发运前进行最后检查。</span></li></ul><a class="btn-outline group mt-7" href="../dich-vu/giam-sat-quan-ly-chat-luong/index.html" data-discover="true">了解更多<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div><div class="" style="opacity: 1; transform: none;"><div class="grid items-center gap-8 lg:grid-cols-2 lg:gap-14 lg:[&amp;&gt;*:first-child]:order-2"><div class="overflow-hidden rounded-2xl"><span class="inline-block relative h-[260px] w-full object-cover sm:h-[360px] lg:h-[400px]" data-base44-image="" data-base44-image-src="../../assets/images/85fbdbd7b_generated_02a04649.p-13ee07d210.png"><span class="block relative w-full h-full overflow-hidden"><img src="../../assets/images/85fbdbd7b_generated_02a04649.p-efd3101c4c.png" srcset="../../assets/images/85fbdbd7b_generated_02a04649.p-efd3101c4c.png 1x, ../../assets/images/85fbdbd7b_generated_02a04649.p-13ee07d210.png 2x, ../../assets/images/85fbdbd7b_generated_02a04649.p-13ee07d210.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="VIETSPICES 出口与物流服务"></span></span></div><div><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-gold shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ship h-5 w-5"><path d="M12 10.189V14"></path><path d="M12 2v3"></path><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"></path><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-8.188-3.639a2 2 0 0 0-1.624 0L3 14a11.6 11.6 0 0 0 2.81 7.76"></path><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path></svg></span><p class="mt-5 text-[10px] font-semibold uppercase tracking-[0.24em] text-gold">服务 04</p><h2 class="mt-2 font-heading text-[24px] leading-snug text-forest sm:text-[30px]">出口与物流支持</h2><p class="mt-4 text-[14px] leading-relaxed text-forest/65">按需协助备货、出口协调与物流支持。</p><ul class="mt-5 space-y-2"><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">备货： </span>按计划完成包装和货物排载。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">单证协作： </span>协助沟通并准备该批货物所需单证。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">运输协调： </span>按需与运输公司和港口对接。</span></li><li class="flex gap-3 text-[13px] text-forest/70"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span><span class="font-semibold text-forest">货物跟踪： </span>持续更新交货状态直至整批完成。</span></li></ul><a class="btn-outline group mt-7" href="../dich-vu/ho-tro-xuat-khau-logistics/index.html" data-discover="true">了解更多<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></section><section class="bg-cream pb-16 md:pb-20"><div class="container-page"><div class="" style="opacity: 1; transform: none;"><div class="rounded-2xl border border-forest/10 bg-white px-7 py-9 sm:px-10"><div class="flex flex-col text-left items-start " style="opacity: 1; transform: none;"><span class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-gold"><span class="h-px w-8 bg-gold/60"></span>工作流程</span><h2 class="mt-5 max-w-3xl font-heading text-[26px] leading-[1.2] tracking-tight sm:text-[34px] lg:text-[42px] text-forest">一个对接窗口，多环节支持</h2><p class="mt-5 max-w-2xl text-[15px] leading-relaxed text-forest/65">VIETSPICES 接收需求、提出供应方案、协调加工包装，并跟踪货物直至整批备妥出口。</p></div></div></div></div></section><section class="bg-white pb-16 md:pb-24"><div class="container-page"><div class="" style="opacity: 1; transform: none;"><div class="relative overflow-hidden rounded-2xl bg-forest px-7 py-10 sm:px-10 md:py-12"><div class="absolute -right-16 -top-16 h-56 w-56 rounded-full border border-gold/25"></div><div class="absolute -bottom-24 right-10 h-64 w-64 rounded-full border border-gold/15"></div><div class="relative flex flex-col items-start justify-between gap-7 md:flex-row md:items-center"><div class="max-w-2xl"><p class="text-[10px] font-semibold uppercase tracking-[0.24em] text-gold-light">洽谈合作</p><h2 class="mt-3 font-heading text-[22px] leading-snug text-white sm:text-[28px]">正在寻找越南可靠的供应商？</h2><p class="mt-3 text-[13px] leading-relaxed text-white/65">请提交需求，VIETSPICES 将与您沟通产品、包装规格及适合您的供货计划。</p></div><div class="flex flex-col gap-3 sm:flex-row"><a class="btn-gold group" href="../lien-he/index.html" data-discover="true">向我们提交需求<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="tel:0917176828" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 px-6 py-3.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:border-gold hover:text-gold-light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone h-3.5 w-3.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>0917 176 828</a></div></div></div></div></div></section></main><footer class="vs-footer">
+ <div class="vs-wrap vs-footer__grid">
+  <div>
+   <a class="vs-footer__brand" href="../index.html"><img src="../../images/logoVietSpices.png" alt="VIETSPICES 标志" width="76" height="76" loading="lazy"><span><b>VIETSPICES</b><span>Gamma FTA Vietnam</span></span></a>
+   <p>面向国际市场的越南农产品与香料供应伙伴：货源对接、加工、包装、质量管理与出口支持。</p>
+  </div>
+  <div><h3>快速链接</h3><ul><li><a href="../index.html">首页</a></li><li><a href="../gioi-thieu/index.html">关于我们</a></li><li><a href="../san-pham/index.html">产品中心</a></li><li><a href="../dich-vu/index.html">服务</a></li><li><a href="../thi-truong-xuat-khau/index.html">出口市场</a></li><li><a href="../tin-tuc/index.html">新闻资讯</a></li><li><a href="../lien-he/index.html">联系我们</a></li></ul></div>
+  <div><h3>产品中心</h3><ul><li><a href="../san-pham/gung-tuoi/index.html">鲜生姜</a></li><li><a href="../san-pham/toi/index.html">大蒜</a></li><li><a href="../san-pham/que/index.html">肉桂</a></li><li><a href="../san-pham/hoa-hoi/index.html">八角</a></li><li><a href="../san-pham/ot/index.html">辣椒</a></li><li><a href="../san-pham/nghe/index.html">姜黄</a></li></ul></div>
+  <div><h3>联系方式</h3><p class="vs-footer__company">GAMMA FTA VIETNAM 股份公司</p>
+   <ul>
+    <li><a href="mailto:dqt@gammagroup.vn"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>dqt@gammagroup.vn</a></li>
+    <li><a href="tel:0917176828"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>热线：0917 176 828</a></li>
+    <li><a href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer"><svg class="vs-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp: +84 971 337 387</a></li>
+   </ul>
+  </div>
+ </div>
+ <div class="vs-footer__bottom"><div class="vs-wrap"><p>Copyright © 2026 VIETSPICES. 版权所有。</p><p>GAMMA FTA VIETNAM 股份公司</p></div></div>
+</footer><div class="vs-float">
+ <a class="vs-float__phone" href="tel:0917176828" aria-label="拨打热线 0917 176 828"><span class="vs-float__media"><img class="vs-float__img" src="../../images/floating/icon-dien-thoai.png" alt="" width="48" height="48"></span><span class="vs-float__tip">热线 0917 176 828</span></a>
+ <a class="vs-float__wa" href="https://wa.me/84971337387" target="_blank" rel="noopener noreferrer" aria-label="通过 WhatsApp 联系 +84 971 337 387"><span class="vs-float__media"><img class="vs-float__img" src="../../images/floating/icon-whatsapp.png" alt="" width="48" height="48"></span><span class="vs-float__tip">WhatsApp +84 971 337 387</span></a>
+ <button type="button" class="vs-float__zalo" aria-label="通过 Zalo 联系"><img src="../../assets/img/zalo.webp" alt="Zalo" width="50" height="50" loading="lazy"><span class="vs-float__tip">Zalo</span></button>
+</div></div></div>
+
+<script src="../../assets/site.js"></script>
+<script src="../../popup.js"></script>
+<script src="../../assets/js/vs.js"></script>
+</body></html>

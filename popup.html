@@ -1,0 +1,251 @@
+<div class="vsp-popup-overlay" id="vsp-popup-overlay" aria-hidden="true">
+  <div class="vsp-popup-dialog" id="vsp-popup-dialog" role="dialog" aria-modal="true"
+    aria-labelledby="vsp-popup-form-title">
+    <button type="button" class="vsp-popup-close" id="vsp-popup-close" aria-label="Đóng hộp thoại">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M18 6 6 18"></path>
+        <path d="m6 6 12 12"></path>
+      </svg>
+    </button>
+
+    <!-- Left Column: Brand Banner -->
+    <aside class="vsp-popup-left" aria-label="VIETSPICES Brand Banner">
+      <div class="vsp-popup-left-inner">
+        <div class="vsp-popup-brand">
+          <img class="vsp-popup-brand-logo" src="./images/logoVietSpices.png" alt="Logo VIETSPICES" width="46"
+            height="46">
+          <span class="vsp-popup-brand-name">VIETSPICES</span>
+        </div>
+
+        <h2 class="vsp-popup-banner-title">
+          <span class="vsp-popup-banner-line1" data-vsp-i18n="bannerLine1">Tinh hoa gia vị Việt Nam –</span>
+          <span class="vsp-popup-banner-line2" data-vsp-i18n="bannerLine2">Kết nối thị trường toàn cầu</span>
+        </h2>
+
+        <div class="vsp-popup-banner-divider" aria-hidden="true"></div>
+
+        <ul class="vsp-popup-benefits">
+          <li class="vsp-popup-benefit-item">
+            <svg class="vsp-popup-benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="m8.5 12.5 2.5 2.5 4.5-5"></path>
+            </svg>
+            <span data-vsp-i18n="benefit1">Tư vấn sản phẩm phù hợp</span>
+          </li>
+          <li class="vsp-popup-benefit-item">
+            <svg class="vsp-popup-benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="m8.5 12.5 2.5 2.5 4.5-5"></path>
+            </svg>
+            <span data-vsp-i18n="benefit2">Nhận báo giá cạnh tranh</span>
+          </li>
+          <li class="vsp-popup-benefit-item">
+            <svg class="vsp-popup-benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="m8.5 12.5 2.5 2.5 4.5-5"></path>
+            </svg>
+            <span data-vsp-i18n="benefit3">Cung cấp Catalogue sản phẩm</span>
+          </li>
+          <li class="vsp-popup-benefit-item">
+            <svg class="vsp-popup-benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="m8.5 12.5 2.5 2.5 4.5-5"></path>
+            </svg>
+            <span data-vsp-i18n="benefit4">Cơ hội hợp tác xuất khẩu lâu dài</span>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Right Column: Contact Form -->
+    <div class="vsp-popup-right">
+      <h2 class="vsp-popup-form-title" id="vsp-popup-form-title">
+        <span data-vsp-i18n="formTitleLine1">NHẬN BÁO GIÁ &amp;</span><br>
+        <span data-vsp-i18n="formTitleLine2">CATALOGUE SẢN PHẨM</span>
+      </h2>
+
+      <div class="vsp-popup-form-divider" aria-hidden="true"></div>
+
+      <p class="vsp-popup-form-desc" data-vsp-i18n="formDesc">
+        Để lại thông tin để đội ngũ VIETSPICES hỗ trợ tư vấn sản phẩm, gửi catalogue và báo giá phù hợp với nhu cầu của
+        bạn.
+      </p>
+
+      <form class="vsp-popup-form" id="vsp-popup-form" novalidate>
+        <div class="vsp-popup-form-grid">
+          <!-- Row 1: Full Name + Company -->
+          <div class="vsp-popup-field" data-vsp-field="full_name">
+            <label class="vsp-popup-sr-only" for="vsp-popup-full-name" data-vsp-i18n="labelName">Họ và tên *</label>
+            <div class="vsp-popup-input-wrap">
+              <svg class="vsp-popup-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <input id="vsp-popup-full-name" name="full_name" type="text" class="vsp-popup-control" placeholder=" "
+                required autocomplete="name">
+              <span class="vsp-popup-placeholder" aria-hidden="true">
+                <span data-vsp-i18n="phName">Họ và tên</span> <span class="vsp-popup-req">*</span>
+              </span>
+            </div>
+            <p class="vsp-popup-error" id="vsp-popup-err-full_name" role="alert"></p>
+          </div>
+
+          <div class="vsp-popup-field" data-vsp-field="company">
+            <label class="vsp-popup-sr-only" for="vsp-popup-company" data-vsp-i18n="labelCompany">Tên công ty</label>
+            <div class="vsp-popup-input-wrap">
+              <svg class="vsp-popup-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path>
+                <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path>
+                <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path>
+                <path d="M10 6h4"></path>
+                <path d="M10 10h4"></path>
+                <path d="M10 14h4"></path>
+                <path d="M10 18h4"></path>
+              </svg>
+              <input id="vsp-popup-company" name="company" type="text" class="vsp-popup-control" placeholder=" "
+                autocomplete="organization">
+              <span class="vsp-popup-placeholder" aria-hidden="true" data-vsp-i18n="phCompany">Tên công ty</span>
+            </div>
+            <p class="vsp-popup-error" id="vsp-popup-err-company" role="alert"></p>
+          </div>
+
+          <!-- Row 2: Email + Phone -->
+          <div class="vsp-popup-field" data-vsp-field="email">
+            <label class="vsp-popup-sr-only" for="vsp-popup-email" data-vsp-i18n="labelEmail">Email *</label>
+            <div class="vsp-popup-input-wrap">
+              <svg class="vsp-popup-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <input id="vsp-popup-email" name="email" type="email" class="vsp-popup-control" placeholder=" " required
+                autocomplete="email">
+              <span class="vsp-popup-placeholder" aria-hidden="true">
+                <span data-vsp-i18n="phEmail">Email</span> <span class="vsp-popup-req">*</span>
+              </span>
+            </div>
+            <p class="vsp-popup-error" id="vsp-popup-err-email" role="alert"></p>
+          </div>
+
+          <div class="vsp-popup-field" data-vsp-field="phone">
+            <label class="vsp-popup-sr-only" for="vsp-popup-phone" data-vsp-i18n="labelPhone">Số điện thoại /
+              WhatsApp</label>
+            <div class="vsp-popup-input-wrap">
+              <svg class="vsp-popup-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+              <input id="vsp-popup-phone" name="phone" type="tel" class="vsp-popup-control" placeholder=" "
+                autocomplete="tel">
+              <span class="vsp-popup-placeholder" aria-hidden="true" data-vsp-i18n="phPhone">Số điện thoại /
+                WhatsApp</span>
+            </div>
+            <p class="vsp-popup-error" id="vsp-popup-err-phone" role="alert"></p>
+          </div>
+
+          <!-- Row 3: Country -->
+          <div class="vsp-popup-field vsp-popup-field-full" data-vsp-field="country">
+            <label class="vsp-popup-sr-only" for="vsp-popup-country" data-vsp-i18n="labelCountry">Quốc gia</label>
+            <div class="vsp-popup-input-wrap">
+              <svg class="vsp-popup-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+              </svg>
+              <select id="vsp-popup-country" name="country"
+                class="vsp-popup-control vsp-popup-select vsp-popup-is-empty">
+                <option value="" data-vsp-i18n="optCountryDefault">Quốc gia</option>
+              </select>
+              <svg class="vsp-popup-select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </div>
+            <p class="vsp-popup-error" id="vsp-popup-err-country" role="alert"></p>
+          </div>
+
+          <!-- Row 4: Product Interest -->
+          <div class="vsp-popup-field vsp-popup-field-full" data-vsp-field="product_interest">
+            <label class="vsp-popup-sr-only" for="vsp-popup-product" data-vsp-i18n="labelProduct">Sản phẩm quan
+              tâm</label>
+            <div class="vsp-popup-input-wrap">
+              <svg class="vsp-popup-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m7.5 4.27 9 5.15"></path>
+                <path
+                  d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z">
+                </path>
+                <path d="m3.3 7 8.7 5 8.7-5"></path>
+                <path d="M12 22V12"></path>
+              </svg>
+              <select id="vsp-popup-product" name="product_interest"
+                class="vsp-popup-control vsp-popup-select vsp-popup-is-empty">
+                <option value="" data-vsp-i18n="optProductDefault">Sản phẩm quan tâm</option>
+              </select>
+              <svg class="vsp-popup-select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </div>
+            <p class="vsp-popup-error" id="vsp-popup-err-product_interest" role="alert"></p>
+          </div>
+
+          <!-- Row 5: Message / Quantity -->
+          <div class="vsp-popup-field vsp-popup-field-full" data-vsp-field="message">
+            <label class="vsp-popup-sr-only" for="vsp-popup-message" data-vsp-i18n="labelMessage">Nhu cầu / Số lượng dự
+              kiến</label>
+            <div class="vsp-popup-input-wrap vsp-popup-textarea-wrap">
+              <svg class="vsp-popup-field-icon vsp-popup-textarea-icon" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                <path d="M8 10h.01"></path>
+                <path d="M12 10h.01"></path>
+                <path d="M16 10h.01"></path>
+              </svg>
+              <textarea id="vsp-popup-message" name="message" class="vsp-popup-control vsp-popup-textarea" rows="3"
+                placeholder=" "></textarea>
+              <span class="vsp-popup-placeholder vsp-popup-placeholder-textarea" aria-hidden="true"
+                data-vsp-i18n="phMessage">
+                Nhu cầu / Số lượng dự kiến hoặc nội dung yêu cầu
+              </span>
+            </div>
+            <p class="vsp-popup-error" id="vsp-popup-err-message" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="vsp-popup-status" id="vsp-popup-status" role="status" aria-live="polite"></div>
+
+        <!-- Row 6: CTA Submit Button -->
+        <button type="submit" class="vsp-popup-submit" id="vsp-popup-submit">
+          <svg class="vsp-popup-submit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m22 2-7 20-4-9-9-4Z"></path>
+            <path d="M22 2 11 13"></path>
+          </svg>
+          <span class="vsp-popup-spinner" aria-hidden="true"></span>
+          <span class="vsp-popup-submit-text" data-vsp-i18n="submitBtn">GỬI YÊU CẦU BÁO GIÁ &amp; NHẬN CATALOGUE</span>
+        </button>
+
+        <p class="vsp-popup-privacy">
+          <svg class="vsp-popup-privacy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span data-vsp-i18n="privacyNote">Thông tin của bạn chỉ được sử dụng để tư vấn và hỗ trợ theo yêu cầu.</span>
+        </p>
+      </form>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /i18n/
+
+Sitemap: https://viet-spice-link.base44.app/sitemap.xml
